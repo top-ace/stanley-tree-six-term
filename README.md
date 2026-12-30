@@ -82,9 +82,9 @@ Here $p$ is the partition function, with $p(0) = 1$ and $p(x) = 0$ for negative 
 
 Fix $3 \le k < n$ and a rational score $f$ on unrooted $k$-vertex trees, and set
 
-$$
-N_f(T) = \sum_{\substack{S \subseteq V(T),\ |S| = k \\ T[S]\text{ connected}}} f(T[S]).
-$$
+```math
+N_f(T) = \sum_{\substack{S \subseteq V(T),\ \lvert S \rvert = k \\ T[S]\text{ connected}}} f(T[S]).
+```
 
 There exists a rational linear functional $\ell$ with $N_f(T) = \ell(X_T)$ for all $n$-vertex trees $T$ **if and only if** $f$ depends only on the number of leaves of the $k$-vertex subtree. The recoverable space has dimension $k - 2$. Moreover, $f \mapsto N_f$ is injective on the entire score space: the counts of all individual $k$-vertex shapes are linearly independent as functions on $n$-vertex trees. At the full-tree endpoint $k = n$, the recoverable dimension is instead $p(n) - n + 1$.
 
@@ -99,7 +99,7 @@ $$
 Each $Q_{u,v}$ is an integral relation supported on **at most eight caterpillars** after collecting isomorphism classes. For each order $n \ge 1$, one can choose $d_n$ pairs $(u_i, v_i)$ once and for all—independently of the coefficient ring—whose classes form a basis of $K_n(R)/J_n(R)$ over $R/2R$ for every unital commutative ring $R$. At $n = 10$, this compresses the two original representatives (24 and 44 trees) to two 8-caterpillar relations. **Over the integers, both the number $d_n$ of additional rows and the number $d_n$ of additive binary membership tests (Corollary 4.4) are optimal.**
 
 > [!NOTE]
-> These theorems classify linear relations in the tree space and linear readouts of proper-subtree scores; **Stanley's conjecture on distinguishing individual trees remains open here.** Reductions modulo $2$ and arbitrary-ring statements are formulated in the formal cut coordinates $x_j$ (not mod-$p$ power sums).
+> These theorems classify linear relations in the tree space and linear readouts of proper-subtree scores; **Stanley's conjecture on distinguishing individual trees remains open here.** Reductions modulo $2$ and arbitrary-ring statements are formulated in the formal cut coordinates $x_j$ (not modulo $p$ power sums).
 
 ## 19 pure-Mathlib Lean entry points
 
