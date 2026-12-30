@@ -40,4 +40,4 @@ The 19-page PDF builds from `main.tex` alone with Tectonic 0.17.0+20260731. The 
 SOURCE_DATE_EPOCH=1798588800 TZ=UTC tectonic -C --untrusted --keep-logs -k --color never main.tex
 ```
 
-The manuscript, this record and other documentation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The metadata names a planned repository. No DOI for this work has been assigned here.
+The manuscript, this record and other documentation use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This v1.0.0 preprint is published at [https://doi.org/10.5281/zenodo.25787869](https://doi.org/10.5281/zenodo.25787869) (concept DOI [10.5281/zenodo.25787868](https://doi.org/10.5281/zenodo.25787868)) with code repository [https://github.com/top-ace/stanley-tree-six-term](https://github.com/top-ace/stanley-tree-six-term). The frozen v1.0.0 release archives preserve the pre-publication wording verbatim.

@@ -1,7 +1,7 @@
 # Six-term relations for the chromatic symmetric functions of trees
 
 **Shuhao Yan** · Nankai University, Tianjin, China  
-v1.0.0 · December 30, 2026 · [ORCID 0009-0002-6707-6889](https://orcid.org/0009-0002-6707-6889)
+v1.0.0 · December 30, 2026 · [ORCID 0009-0002-6707-6889](https://orcid.org/0009-0002-6707-6889) · [DOI 10.5281/zenodo.25787869](https://doi.org/10.5281/zenodo.25787869) ([All versions](https://doi.org/10.5281/zenodo.25787868))
 
 [Read the paper](main.pdf) · [LaTeX](main.tex) · [Lean project](lean/README.md) · [Finite checks](code/README.md) · [Verification record](VALIDATION.md)
 
@@ -48,7 +48,7 @@ has at most eight caterpillars in its support. In order $n$ a choice of exactly 
 
 ## Citation, roles and licenses
 
-Please cite Shuhao Yan, *Six-term relations for the chromatic symmetric functions of trees*, v1.0.0, December 30, 2026. [CITATION.cff](CITATION.cff) has the metadata. The planned repository address `https://github.com/top-ace/stanley-tree-six-term` is a placeholder. No DOI is assigned here to this preprint.
+Please cite Shuhao Yan, *Six-term relations for the chromatic symmetric functions of trees*, v1.0.0, December 30, 2026, DOI [10.5281/zenodo.25787869](https://doi.org/10.5281/zenodo.25787869) (concept DOI [10.5281/zenodo.25787868](https://doi.org/10.5281/zenodo.25787868)). [CITATION.cff](CITATION.cff) has the machine-readable citation metadata. The official repository is [https://github.com/top-ace/stanley-tree-six-term](https://github.com/top-ace/stanley-tree-six-term).
 
 The author selected the problems, organized the research, directed changes of approach and evaluated the results. ChatGPT and Codex contributed mathematical arguments, checks, literature searches, Lean implementation, verification programs and manuscript preparation. Section 7 records the scope of the formal proofs and this assistance. This preprint has not undergone external peer review.
 
