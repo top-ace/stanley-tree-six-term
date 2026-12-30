@@ -1,0 +1,1524 @@
+% Standalone manuscript. Standard LaTeX (two passes), or tectonic --untrusted main.tex.
+% No shell escape, bibliography processor, external graphics or research data.
+\documentclass[11pt,oneside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[a4paper,textwidth=157mm,textheight=238mm,headheight=15pt,headsep=6mm]{geometry}
+\usepackage{xcolor,microtype}
+\definecolor{ink}{HTML}{183249}
+\definecolor{accent}{HTML}{11685F}
+\usepackage[unicode,bookmarksnumbered,colorlinks,linkcolor=ink,citecolor=accent,urlcolor=accent,
+ pdfauthor={Shuhao Yan},pdftitle={Six-term relations for the chromatic symmetric functions of trees},
+ pdfsubject={Integral relations, a characteristic-two calculation, and subtree statistics}]{hyperref}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\theoremstyle{definition}
+\newtheorem{ex}[thm]{Example}
+\newtheorem{rem}[thm]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\U}{\mathcal U}
+\newcommand{\T}{\mathcal T}
+\newcommand{\A}{\mathcal A}
+\newcommand{\one}{\iota}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\eqdef}{\mathrel{\mathop:}=}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\nolinkurl{#1}}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{1em}
+\setlength{\parindent}{1.4em}
+\clubpenalty=7500
+\widowpenalty=7500
+\makeatletter
+\def\ps@articlehead{\let\@oddfoot\@empty\let\@evenfoot\@empty
+\def\@oddhead{\small\sffamily\color{ink}Six-term relations for trees\hfil
+ \leftmark\hskip 1.6em\textbf{\thepage}}
+\let\@evenhead\@oddhead
+\def\sectionmark##1{\markboth{\thesection\enspace ##1}{}}}
+\makeatother
+\begin{document}
+\pagestyle{articlehead}
+\thispagestyle{empty}
+\noindent{\sffamily\small\color{accent}PREPRINT \quad$\cdot$\quad v1.0.0\hfill 30 DECEMBER 2026}\par
+\vspace{2pt}
+\noindent{\color{accent}\rule{\linewidth}{.8pt}}\par
+\vspace{9pt}
+\begin{center}
+{\LARGE\bfseries\color{ink}Six-term relations for the chromatic\\[3pt]
+symmetric functions of trees\par}
+\par\smallskip
+{\large Shuhao Yan}\par
+{\small Nankai University, Tianjin, China}\\
+{\small\href{https://orcid.org/0009-0002-6707-6889}{ORCID 0009-0002-6707-6889}
+ $\cdot$ \texttt{topaace@gmail.com} $\cdot$ \texttt{2612088@mail.nankai.edu.cn}}
+\end{center}
+\vspace{2pt}
+\begin{abstract}
+Which linear combinations of unlabelled trees have zero chromatic
+symmetric function? We give a generating family supported entirely
+on trees. Over the rationals it suffices to attach three arbitrary
+rooted trees to a two-edge path in six prescribed ways.
+In formal cut coordinates over any commutative ring $R$, the quotient
+of the kernel by these relations is $(R/2R)^{d_n}$. We give a second
+family generating the missing classes and an exact partition formula
+for $d_n$. A single eight-term rule on caterpillars supplies a
+basis of the defect over $R/2R$, chosen uniformly in $R$.
+Over the integers the first defect occurs on ten vertices,
+where the index is four. The calculation uses a derivation in
+characteristic two and an ideal of Hankel minors.
+As an application, fix $3\le k<n$ and score each connected induced
+$k$-vertex subtree of an $n$-vertex tree by its isomorphism type.
+The total score is a rational linear functional of the chromatic
+symmetric function exactly when the score depends only on the number
+of leaves of the subtree. The individual shape counts are linearly
+independent. The accompanying Lean development proves the four
+main theorems.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Let $\T_n$ be the free abelian group on the isomorphism classes of
+finite unrooted trees on $n$ vertices. Our map assigns to a tree $T$
+its ordinary chromatic symmetric function $X_T$. A question of
+Stanley \cite{Stanley} asks whether this map separates the individual
+basis elements. Linear dependence among their images is already
+unavoidable on seven vertices. For example, if $S_{i,j,k}$ is a spider
+with three legs of lengths $i,j,k$ in edges, then
+\begin{equation}\label{eq:spider}
+  2X_{S_{3,2,1}}=X_{S_{4,1,1}}+X_{S_{2,2,2}} .
+\end{equation}
+The three trees have respectively one, two and zero edges cutting
+off three vertices. Thus this relation does not identify a pair of
+trees. Our problem is to describe the whole group of linear relations
+by operations on trees and to use those operations to test linear
+recovery of other statistics.
+
+For indeterminates $x_1,x_2,\ldots$ of weights $1,2,\ldots$, put
+\[
+ U_T=\sum_{A\subseteq E(T)}
+       \prod_{C\in\operatorname{comp}(V(T),A)}x_{|C|}.
+\]
+Here $A$ consists of the retained edges. By inclusion--exclusion on
+monochromatic edges \cite[Theorem~2.5]{Stanley}, replacing $x_j$ by
+$(-1)^{j-1}p_j$ gives $X_T$, where $p_j$ is the $j$th power sum.
+Indeed each connected component on $j$ vertices has $j-1$ retained
+edges. The power sums are algebraically independent over $\Q$.
+Consequently $U$ and $X$ have the same integral and rational
+relations. All reductions modulo a prime in this paper use the
+\emph{formal} coordinates $x_j$. In a symmetric function ring in
+characteristic two one would have $p_2=p_1^2$.
+
+\subsection{The local relation}
+A rooted tree will be denoted by a lower-case letter. Its order is
+$|a|$. Write $ab$ for the rooted tree obtained by identifying the roots
+of $a$ and $b$, with the common vertex as root. The singleton $\one$
+is the identity. Write $Ma$ for the tree with a new root adjacent only
+to the old root, put $s=M\one$, and let $\pi$ forget the root.
+Use $[a,b,c]$ for the unrooted tree obtained by adding edges from the
+root of $b$ to the roots of the two other trees. In particular
+$[a,b,c]=[c,b,a]$. Extend all operations multilinearly.
+
+\begin{equation}\label{eq:six}
+\begin{aligned}
+ R(a,b,c)={}&[c,a,b]-[a,c,b]\\
+             &-[c,\one,ab]+[\one,c,ab]\\
+             &+[bc,\one,a]-[bc,a,\one].
+\end{aligned}
+\end{equation}
+Each term has $|a|+|b|+|c|$ vertices. Repetitions are counted with
+their signs. A singleton argument gives zero as a formal tree vector.
+Taking $a=b=s$ and $c=Ms$ gives \eqref{eq:spider} after cancellation.
+
+Let $K_n=\ker(U: \T_n\to\Z[x_1,x_2,\ldots])$ and let $J_n$ be the
+integer span of \eqref{eq:six} in order $n$. Define two more expressions
+in the algebra of rooted trees by
+\[
+ h(a)=Ma-sa,\qquad
+ B(a,b)=h(a)h^2(b)-h(b)h^2(a).
+\]
+An exponent on $h$ denotes iteration. Each argument in a generating
+family below ranges over actual, unweighted rooted trees.
+
+\begin{thm}[Integral presentation]\label{thm:main}
+For all $n\ge1$,
+\[
+ 2K_n\subseteq J_n\subseteq K_n,\qquad
+ K_n=J_n+\big\langle\pi(cB(a,b)):\ |a|+|b|+|c|+1=n\big\rangle_{\Z}.
+\]
+More generally, over any commutative ring $k$ with identity the two
+families generate the kernel in the formal cut coordinates and twice
+the kernel lies in the span of the first family. If $2$ is a unit in
+$k$, the first family suffices. Thus the two families suffice over
+every field, and the first family alone suffices over every field of
+characteristic different from two. In particular the rational relations among the
+$X_T$ are generated by \eqref{eq:six}.
+\end{thm}
+
+Write $p(j)$ for the partition number, with $p(0)=1$ and $p(j)=0$
+for nonintegral or negative $j$. It has no relation to the power-sum
+symbol $p_j$.
+
+\begin{thm}[Index of the six-term lattice]\label{thm:index}
+The quotient $K_n/J_n$ is an elementary abelian $2$-group of dimension
+$d_1=0$ and, for $n\ge2$,
+\begin{equation}\label{eq:answer}
+ \boxed{\displaystyle
+ d_n=p(n-1)-p(n-2)+p\big((n-2)/2\big)-1
+        -\binom{\lfloor n/2\rfloor}{2}.}
+\end{equation}
+It vanishes for $1\le n\le9$, with $d_{10}=2$ and $d_n>0$ for all
+$n\ge10$. More generally, writing $K_n(k)$ and $J_n(k)$ for the
+formal cut kernel and the span of the six-term rows over any
+commutative ring $k$ with identity, we have a $k$-module isomorphism
+\begin{equation}\label{eq:change}
+                 K_n(k)/J_n(k)\simeq (k/2k)^{d_n}.
+\end{equation}
+\end{thm}
+
+\pagebreak[2]
+\begin{thm}[Linear subtree statistics]\label{thm:sub}
+Fix $3\le k<n$ and a rational score $f$ on unrooted $k$-vertex trees.
+On all $n$-vertex trees let
+\[
+ N_f(T)=\sum_{\substack{S\subseteq V(T),\ |S|=k\\T[S]\ \mathrm{connected}}}
+                      f(T[S]).
+\]
+There is a rational linear functional $\ell$ with $N_f(T)=\ell(X_T)$
+for every such $T$ if and only if $f$ is constant on each class of
+trees with the same number of leaves. The space of these statistics
+has dimension $k-2$. Moreover, the map $f\mapsto N_f$ is injective
+on the entire score space. Equivalently, the vectors of counts of
+all $k$-vertex shapes on $n$-vertex trees span the full rational
+space indexed by those shapes.
+\end{thm}
+
+For instance, the two six-vertex spiders with legs $(1,1,3)$ and
+$(1,2,2)$ have three leaves each. In order seven this obstruction can be seen directly.
+Write $\cS_{7,6}$ for the sum of the six-vertex subtrees of a tree,
+as a formal tree vector. Deleting the three leaves in turn gives
+\[
+ \cS_{7,6}(2S_{3,2,1}-S_{4,1,1}-S_{2,2,2})
+    = S_{1,1,3}-S_{1,2,2}.
+\]
+Thus the count of either shape fails the relation \eqref{eq:spider}.
+Theorem~\ref{thm:sub} gives this conclusion in every order $n>6$.
+The condition $k<n$ is essential. When $k=n$ the statistic is the
+score itself, and the space of recoverable scores has dimension
+$p(n)-n+1$.
+
+
+\subsection{An eight-term correction on caterpillars}
+The second family in Theorem~\ref{thm:main} has three free rooted
+inputs. A single rule on words will suffice in its place. Let $L$
+attach a leaf at the current root, so $L(a)=sa$. A word in $M,L$
+acts on $\one$ from right to left. Write $[w]=\pi(w\one)$.
+The letters $M$ build a path and the letters $L$ attach leaves to
+its vertices. Thus $[w]$ is a caterpillar. That is, it has an induced path,
+possibly a single vertex, to which all other vertices are attached
+as leaves. Extend the brackets linearly to signed sums of words.
+For two words $u,v$, including empty words, put
+\begin{equation}\label{eq:quartic}
+ Q_{u,v}=[u(M-L)(LM-ML)(M-L)v].
+\end{equation}
+These are eight signed terms before collecting repetitions.
+
+\begin{thm}[A common correcting basis]\label{thm:quartic}
+Every $Q_{u,v}$ belongs to $K_{|u|+|v|+5}$. For each $n\ge1$ one can
+choose $d_n$ pairs of words $(u_i,v_i)$ with $|u_i|+|v_i|+5=n$,
+independently of the coefficient ring. Writing $Q_i=Q_{u_i,v_i}$,
+for every commutative ring $k$ with identity we then have
+\[
+ K_n(k)=J_n(k)+\sum_i k Q_i,\qquad
+ \sum_i a_i Q_i\in J_n(k)\quad\Longleftrightarrow\quad
+            a_i\in 2k\ \text{for every }i .
+\]
+\end{thm}
+In particular a basis of the entire integral defect has representatives
+supported on at most eight caterpillars each. The number of additional
+rows is best possible over the integers. Even if $r$ arbitrary
+integral vectors together with $J_n$ are only required to span a
+group \emph{containing} $K_n$, one must have $r\ge d_n$.
+
+\subsection{Relation to previous work}
+Orellana and Scott \cite[Theorem~3.1 and Corollary~3.2]{OS}
+studied identities from triangles.
+Penaguiao \cite[Theorem~2]{Pen} proved that modular and isomorphism
+relations generate the kernel on graphs. A modular relation can
+involve a triangle and disconnected graphs. Intersecting the span of
+these relations with the subspace supported on trees is a separate
+elimination problem. Crew and Spirkl \cite[Definitions~1--2 and
+Corollary~5]{CS} characterize modular relations under extension by
+an arbitrary graph on a common labelled vertex set. Here the
+attachments are rooted trees, and one pair of roots may be identified
+in some summands but kept separate in others. Equation \eqref{eq:six} and
+Theorem~\ref{thm:main} give a presentation inside that subspace.
+
+Gonzalez, Orellana and Tomba \cite[Theorem~6.12]{GOT} determined the
+dimension $p(n)-n+1$ over $\mathbb C$ and gave a caterpillar basis.
+Their Proposition~6.14 contains an exact instance of \eqref{eq:six}.
+Write $C[i,j,k]$ for a three-vertex spine with $i-1,j-1,k-1$
+additional leaves at the respective vertices. With $S_i=s^{i-1}$
+the centre-rooted star of order $i$, the relation
+$R(S_j,S_i,S_k)$ reads
+\begin{align*}
+ X_{C[i,j,k]}-X_{C[j,k,i]}
+ ={}&-X_{C[j,1,i+k-1]}+X_{C[j+1,i+k-1]}\\
+    &+X_{C[k,1,i+j-1]}-X_{C[k+1,i+j-1]} .
+\end{align*}
+The two-entry notation has the same meaning for a two-vertex spine.
+This is their equation~(4), with indices as displayed. We allow
+arbitrary rooted attachments, prove generation in every order and
+measure the failure of integral generation. Relations on the
+\emph{coordinates} of the image, including the star-coefficient
+identities of Orellana and Tom \cite[Corollary~4.13]{OT}, concern
+the other side of the linear map. Their Theorem~4.15 also studies
+which individual tree images are spanned by the other images.
+
+Theorem~\ref{thm:quartic} uses caterpillars to represent classes
+of \emph{relations} modulo $J_n$. The basis of \cite{GOT} consists
+of tree \emph{images}. Aliste-Prieto and Zamora
+\cite[Proposition~2.3]{AZ} use coarsenings of a composition to
+describe the contribution from cuts retaining every leaf edge.
+Their reconstruction result concerns individual proper caterpillars.
+Our words may have successive $M$'s, allowing internal vertices
+without pendant leaves.
+
+Tang \cite[Section~3.3.3, Theorems~3.28 and~3.30]{Tang} gives
+two descriptions of the linear relations among spider chromatic
+symmetric functions by specializing his parameter to zero.
+This includes the setting of \eqref{eq:spider}. His generators stay
+within the indicated family. A presentation for the full tree space
+allows intermediate trees of other shapes, so it does not by itself
+give an internal presentation for every subclass. In particular
+Theorem~\ref{thm:quartic} does not claim that the eight-term rows
+alone generate all relations within the caterpillar space.
+
+Our root component variable is a normalization of the rooted
+$U$-polynomial of Aliste-Prieto, de Mier and Zamora \cite{ADMZ}.
+Martin, Morin and Wagner \cite[Theorem~1]{MMW} already gave the
+positive direction of Theorem~\ref{thm:sub}. Aliste-Prieto, Martin,
+Wagner and Zamora \cite{AMWZ} relate the subtree polynomial to
+connected sets counted by order and boundary. Salcido \cite[pp.~35--40]{Sal}
+studied fork and near-star counts. The computations preceding
+Propositions~3.1.5 and~3.2.5 use trees of order ten and report
+inconsistency of two systems with several right-hand sides.
+Such a test rules out simultaneous recovery of a list. Individual
+columns require separate consideration. We return to these families
+at the end of Section~\ref{sec:sub}. Our criterion covers arbitrary
+cancellations among scores of shapes of the same order, for each
+fixed pair $(n,k)$. Numbered comparisons with preprints refer to the
+versions specified in the bibliography.
+
+The proof of Theorem~\ref{thm:main} uses normal forms and a
+change-of-root identity. Sections~\ref{sec:defect} and~\ref{sec:count}
+compute the index. Corollary~\ref{cor:tests} converts the defect
+calculation into a minimal set of binary tests, chosen once per
+order for all coefficient rings. Section~\ref{sec:sub} uses only the vanishing of
+\eqref{eq:six} and is independent of the index calculation. The
+presentation leaves open whether the rational span can contain the
+difference of two distinct basis trees. Section~\ref{sec:formal}
+explains the graph-level formalization and where its proof routes
+differ from the text.
+
+
+\section{The presentation by trees}\label{sec:pres}
+
+Throughout this section $k$ is any commutative ring with identity. Let
+$\A$ be the free $k$-module on rooted trees with the root-identifying
+product. This is a commutative algebra graded by $|a|-1$. The map $M$
+increases degree by one. Every rooted tree is a product of trees of
+the form $Ma$, one for each branch at its root.
+
+\subsection{Keeping the root component open}
+Put $\Lambda=k[x_1,x_2,\ldots]$, $V=\Lambda[t]$, and define the
+$\Lambda$-linear map $C:V\to\Lambda$ by $C(t^i)=x_{i+1}$ for $i\ge0$.
+Let $F_a$ be the cut polynomial of a rooted tree with the factor for
+its root component of order $j$ replaced by $t^{j-1}$. The exponent
+shift accounts for the identified vertex in a product. Splitting
+according to whether the new edge is retained gives
+\[
+ F_{\one}=1,\qquad F_{ab}=F_a F_b,\qquad
+ F_{Ma}=tF_a+C(F_a),\qquad U_{\pi a}=C(F_a).
+\]
+Write $S=t+x_1=F_s$ and $\partial f=C(f)-x_1f$. Thus
+$F_{h(a)}=\partial F_a$, $C\partial=0$, and
+$\partial^2=-x_1\partial$. The symbol $\partial$ here denotes a
+linear operator. It need not satisfy a product rule.
+
+Set
+\begin{equation}\label{eq:H}
+ H(a,b)=h(a\,h(b))-h(a)h(b)-h^2(ab)+b\,h^2(a).
+\end{equation}
+Since $C(f\partial g)=C(f)C(g)-x_1 C(fg)$, expansion gives
+$\partial(f\partial g)=\partial f\,\partial g+\partial^2(fg)-g\partial^2 f$.
+Consequently $F_{H(a,b)}=0$. Expanding the right side of
+\eqref{eq:H} in tree operations gives
+\begin{equation}\label{eq:expanded}
+ H(a,b)=M(a\,Mb)-(Ma)(Mb)-M^2(ab)+sM(ab)+b M^2 a-b M(sa).
+\end{equation}
+In particular $\pi(cH(a,b))=R(a,b,c)$ and $J_n\subseteq K_n$.
+
+\begin{rem}[Direct cancellation]\label{rem:cancel}
+There is also a cut proof of the forward identity, in the spirit
+of the two-edge exchange of \cite[Corollary~3.2]{OS}. Write
+$U_a=U_{\pi a}$, and let $U_{a,b}$ be the cut polynomial of the
+edge join of $a,b$. In the difference of $[c,a,b]$ and $[a,c,b]$,
+terms retaining the edge between $a$ and $c$ cancel. The other
+terms give $U_cU_{a,b}-U_aU_{c,b}$. Applying the same observation
+to the other two pairs gives the total
+\[
+ U_c(U_{a,b}-U_{\one,ab})-U_a(U_{c,b}-U_{\one,bc})
+                  +x_1(U_{c,ab}-U_{a,bc}).
+\]
+In each parenthesis the terms retaining the joining edge agree,
+since merging the two roots leaves the same branches and the same
+total root mass. The three differences are therefore
+$U_aU_b-x_1U_{ab}$, $U_cU_b-x_1U_{bc}$ and
+$U_cU_{ab}-U_aU_{bc}$, respectively. Substitution gives zero.
+\end{rem}
+
+\subsection{A single division by two}
+Let $\mathcal H$ be the smallest $h$-stable ideal containing all
+$H(a,b)$ and let $\mathcal G$ be the smallest $h$-stable ideal
+containing all $H(a,b)$ and $B(a,b)$. Both are stable under $M$.
+Because $\partial^2=-x_1\partial$, we have
+$\mathcal H\subseteq\mathcal G\subseteq\ker F$.
+
+\begin{lem}\label{lem:move}
+We have $2\mathcal G\subseteq\mathcal H$. In $\A/\mathcal G$,
+for $j\ge1$,
+\begin{align}
+ h(a)h^2(b)&=h(b)h^2(a),\label{eq:swap}\\
+ h(a\,h^{j+1}(b))&=h^2(a\,h^j(b)),\label{eq:raise}\\
+ h^j(a\,h(b))&=h^j(a)h(b)+h^{j+1}(ab)-b\,h^{j+1}(a).
+ \label{eq:extract}
+\end{align}
+\end{lem}
+\begin{proof}
+Work first modulo $\mathcal H$. Subtract the two instances of
+\eqref{eq:H} with arguments interchanged to get
+\begin{equation}\label{eq:skew}
+ h(b\,h(a)-a\,h(b))=b\,h^2(a)-a\,h^2(b).
+\end{equation}
+Keeping the error terms before taking the quotient gives an
+integral certificate in the free algebra.
+\[
+ 2B(a,b)=H(b,h(a))-H(a,h(b))+h\big(H(b,a)-H(a,b)\big).
+\]
+Indeed, expand the two outer occurrences of $H$ by \eqref{eq:H}.
+Their difference is $2B(a,b)$ plus
+$h(bh^2(a)-ah^2(b))-h^2(bh(a)-ah(b))$.
+The final term above cancels this error. Linearity and stability
+give $2\mathcal G\subseteq\mathcal H$.
+
+Now work modulo $\mathcal G$, so \eqref{eq:swap} holds even when two
+is not invertible. In \eqref{eq:H} with second argument $h^j(b)$,
+the terms $h(a)h^{j+1}(b)$ and $h^j(b)h^2(a)$ agree by
+\eqref{eq:swap}. This gives \eqref{eq:raise}. For
+\eqref{eq:extract} start with $j=1$, which is \eqref{eq:H}.
+After applying $h$ to the formula for $j$, expand
+$h(h^j(a)h(b))$ by \eqref{eq:H}. Its term $h^2(bh^j(a))$
+cancels $-h(bh^{j+1}(a))$ by \eqref{eq:raise}. This proves the
+induction step.
+\end{proof}
+
+\begin{prop}[Rooted normal form]\label{prop:normal}
+The kernel of $F$ is $\mathcal G$. A $k$-basis of the quotient
+consists of
+\begin{equation}\label{eq:basis}
+ s^m,\qquad
+ s^m h^{j+1}(s^{i_1}) h(s^{i_2})\cdots h(s^{i_r}),
+ \qquad 1\le i_1\le\cdots\le i_r,
+\end{equation}
+where $m,j\ge0$ and $r\ge1$ in the second family.
+\end{prop}
+\begin{proof}
+Equation~\eqref{eq:swap} moves an extra iteration from one positive
+power of $h$ to another, by substituting iterates for its arguments.
+Thus the span of \eqref{eq:basis} is closed under multiplication.
+
+To check closure under $h$, consider
+$h^d(s^m\prod_{\nu=1}^r h^{e_\nu}(s^{i_\nu}))$ for all $d,e_\nu\ge1$
+simultaneously. Induct on $r$. With $r=0$ the assertion follows
+from $h(\one)=0$ or the second family of \eqref{eq:basis}.
+For $r>0$ write the inner product as $a\,h^e(b)$ with $b=s^i$.
+Repeated use of \eqref{eq:raise} replaces the expression by
+$h^{d+e-1}(a\,h(b))$. Apply \eqref{eq:extract}. Each remaining
+application of an outer iterate to $a$ or $ab$ contains only $r-1$
+positive powers of $h$ inside it. The exponent of the outer iterate
+is unrestricted in the induction hypothesis. This proves closure.
+Since $M=h+s\cdot$, the displayed elements span.
+
+Put $y_i=C(S^i)$ for $i\ge0$, so $y_0=x_1$ and
+\[
+ y_i=\sum_{j=0}^i\binom ij x_1^{i-j}x_{j+1}.
+\]
+This triangular change of variables has diagonal entries one.
+Putting $z_i=y_i-y_0 S^i$ for $i\ge1$ gives free polynomial
+coordinates $S,y_0,z_1,z_2,\ldots$ on $V$. The images of
+\eqref{eq:basis} are precisely
+\[
+ S^m,\qquad (-1)^j S^m y_0^j z_{i_1}\cdots z_{i_r}.
+\]
+The displayed family is a subset of the polynomial monomial
+basis up to signs. Coefficient extraction proves independence over
+$k$, even in the presence of zero divisors. This proves the kernel
+assertion. It also gives
+\begin{equation}\label{eq:image}
+ F(\A)=k[S]\ \oplus\ (z_1,z_2,\ldots)\,V .
+\end{equation}
+\end{proof}
+
+\subsection{Forgetting the root}
+The closure $C$ need not be injective even on $F(\A)$. We identify
+exactly what disappears.
+
+\begin{lem}\label{lem:close}
+As submodules of $V$ one has $F(\ker\pi)=\ker C$.
+\end{lem}
+\begin{proof}
+For rooted combinations $a,b$ define $[a,b]_*=a\,Mb-b\,Ma$.
+The two terms are the same unrooted edge join, rooted at its two ends.
+Thus $\pi[a,b]_*=0$ and
+\begin{equation}\label{eq:bracket}
+ F_{[a,b]_*}=F_a C(F_b)-F_b C(F_a).
+\end{equation}
+Write an element of $V$ as $\sum_i A_i S^i$ with
+$A_i\in\Lambda=k[y_0,y_1,\ldots]$. Its closure is zero precisely when
+$\sum_i A_i y_i=0$. The corresponding kernel is generated over
+$\Lambda$ by $S^i y_j-S^j y_i$. To see this, collect all contributions
+to a fixed monomial $Y$ from the $A_i y_i$. Their coefficients sum
+to zero. Choose one contributing index as reference and subtract
+each of the other contributions at that index. Each difference is
+a scalar multiple of $(Y/(y_i y_j))(S^i y_j-S^j y_i)$ for $i\ne j$.
+
+Taking $a=s^i,b=s^j$ in \eqref{eq:bracket} realizes the generators.
+If $a\in\ker\pi$, then $C(F_a)=0$ and $[a,s^j]_*$ is again in
+$\ker\pi$, with image $y_j F_a$. Iteration realizes every polynomial
+multiple. The reverse inclusion follows from $CF=U\pi$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Root the terms of any relation separately to obtain an element $a$
+with $CF_a=0$. By Lemma~\ref{lem:close} subtract an element of
+$\ker\pi$ to obtain a lift in $\ker F=\mathcal G$. Thus the full
+unrooted kernel is $\pi(\mathcal G)$. Along a single edge,
+\begin{equation}\label{eq:adjoint}
+ \pi((Ma)c)=\pi(a(Mc)),\qquad \pi(h(a)c)=\pi(a h(c)).
+\end{equation}
+An element of either stable ideal is a sum of terms formed from a
+generator by successive multiplications and applications of $h$.
+Move these operations, starting with the outermost, to a second
+factor initially equal to $\one$ in \eqref{eq:adjoint}. This gives
+$\pi(\mathcal H)_n=J_n$ and exactly the two stated families for
+$\pi(\mathcal G)_n$. Multilinearity allows actual trees as arguments,
+and the degree fixes the order in each family. Apply
+Lemma~\ref{lem:move} for the inclusion $2K_n\subseteq J_n$.
+\end{proof}
+
+\begin{cor}[Integral image]\label{cor:image}
+For $n\ge1$ let $\Lambda_n$ denote weight $n$. Over every commutative
+ring $k$ with identity,
+\[
+       \Lambda_n/U(\T_n\otimes k)\simeq k^{n-1}.
+\]
+In particular the integral image is saturated and $U$ has rank
+$p(n)-n+1$ over every field.
+\end{cor}
+\begin{proof}
+With $t$ of weight one, $C:V_{n-1}\to\Lambda_n$ is onto since
+$C(S^i)=y_i$ and every monomial of positive weight contains a $y_i$.
+By Lemma~\ref{lem:close} its kernel lies in $F(\A)$, so it induces
+an isomorphism from $V_{n-1}/F(\A)_{n-1}$ to the stated quotient.
+By \eqref{eq:image} the missing monomials are precisely
+$S^{n-1-j}y_0^j$, $1\le j\le n-1$.
+\end{proof}
+
+
+\section{The defect in characteristic two}\label{sec:defect}
+
+We now determine which of the additional generators survive modulo
+the six-term lattice. The differential model below detects some classes immediately.
+To prove that it detects every class, we must lift its relations
+back to the original tree space.
+
+Let $W=\bigoplus_n(\T_n\otimes\F_2)/\overline J_n$, where
+$\overline J_n$ denotes the image of $J_n$ under reduction modulo two.
+We regard the summand of order $n$ as having weight $n-1$. There is
+an injection
+\begin{equation}\label{eq:inj}
+ K_n/J_n\ \lhook\joinrel\longrightarrow\ W_{n-1}.
+\end{equation}
+Indeed if $v\in K_n$ equals $j+2t$ with $j\in J_n$, then $t\in K_n$
+by torsion-freeness of the target of $U$, and $2t\in J_n$ by
+Theorem~\ref{thm:main}. The image of \eqref{eq:inj} is the span of
+the supplementary generators.
+
+In this section $\A$ is over $\F_2$ and
+$\mathcal R=\A/\mathcal H$. In particular, only $H$ has been
+imposed. Equation~\eqref{eq:adjoint} gives a linear map
+$\tau:\mathcal R\to W$ by forgetting the root. It satisfies
+\begin{equation}\label{eq:tau}
+ \tau(h(a)b)=\tau(a h(b)),\qquad \tau(h(a))=0 .
+\end{equation}
+All plus signs in the following computations are taken in
+characteristic two.
+
+\subsection{The failure of the product rule}
+In $\mathcal R$ write
+\[
+ Q(a,b)=h(ab)+a h(b)+b h(a),\qquad
+ B(a,b)=h(a)h^2(b)+h(b)h^2(a).
+\]
+We will see that $B$ behaves like a derivation in each variable,
+even though $h$ need not be one. Let $L_a$ denote multiplication by
+$a$, and let $\delta_a(b)=Q(a,b)$.
+
+\begin{lem}\label{lem:q}
+The following identities hold in $\mathcal R$.
+\begin{align}
+ h Q(a,b)&=Q(h(a),b)=Q(a,h(b))
+   =h^2(ab)+a h^2(b)+b h^2(a),\label{eq:balance}\\
+ [h,L_{Q(a,b)}]&=\delta_a L_{h(b)}+L_{h(a)}\delta_b,
+       \label{eq:comm}\\
+ h^2(a)Q(b,c)&=h(a)h Q(b,c).\label{eq:ann}
+\end{align}
+Here $[U,V]=UV-VU$ denotes the commutator of operators.
+\end{lem}
+\begin{proof}
+For $Q(a,h(b))$ use \eqref{eq:H}. For $hQ(a,b)$ use
+\eqref{eq:skew}. This proves \eqref{eq:balance}, including its
+symmetry. Equivalently,
+\[
+ [h,L_a]=L_{h(a)}+\delta_a,\qquad
+ [h,\delta_a]=0,\qquad \delta_{h(a)}=h\delta_a .
+\]
+Applying the commutator to $L_a L_b$ gives
+$\delta_{ab}=\delta_a L_b+L_a\delta_b+L_{Q(a,b)}$.
+Commute this equality with $h$. The two copies of
+$\delta_a\delta_b$ cancel, giving \eqref{eq:comm}.
+
+Commute \eqref{eq:comm} once more with $h$. On the left we get
+$[h,L_{hQ(a,b)}]=[h,L_{Q(a,h(b))}]$, which by \eqref{eq:comm} equals
+$\delta_a L_{h^2(b)}+L_{h(a)}h\delta_b$. On the right we get
+$\delta_a L_{h^2(b)}+L_{h^2(a)}\delta_b$, since
+$\delta_a h\delta_b+h\delta_a\delta_b=0$. Cancel the common term
+and evaluate at $c$.
+\end{proof}
+
+\begin{lem}\label{lem:ideal}
+Let $N$ be the ideal generated by all values of $Q$. Then $hN\subseteq N$,
+and
+\begin{align}
+ B(ab,c)&=aB(b,c)+bB(a,c),\label{eq:bider}\\
+ B(N,\mathcal R)&=0,\qquad N B(a,b)=0,\label{eq:NB}\\
+ Q(c,B(a,b))&=0.\label{eq:QB}
+\end{align}
+\end{lem}
+\begin{proof}
+Stability of $N$ follows from the definition of $Q$ and
+\eqref{eq:balance}. In the product rule for $B$ the two error terms
+are $Q(a,b)h^2(c)+hQ(a,b)h(c)$, zero by \eqref{eq:ann}.
+The same identity with $Q(h(a),b)$ in place of $Q(a,b)$ gives
+$B(Q(a,b),c)=0$. Also $Q(c,d)B(a,b)=0$, since transferring the
+second iterate in either summand by \eqref{eq:ann} gives the same
+product $h(a)h(b)hQ(c,d)$. Together with \eqref{eq:bider} this
+proves \eqref{eq:NB}.
+
+For \eqref{eq:QB} it suffices to prove that
+$Q(c,h(a)h^2(b))$ is symmetric in $a,b$. Expand
+\begin{align*}
+ Q(c,h(a)h^2(b))={}&Q(h^2(b),c\,h(a))\\
+       &+cQ(h(a),h^2(b))+h^2(b)Q(c,h(a)).
+\end{align*}
+In the first term put $q=Q(h^2(b),a)$. By \eqref{eq:comm} at
+$(h^2(b),a)$ this term is
+\[
+ Q(q,c)+c h(q)+h^3(b)Q(a,c).
+\]
+The last summand cancels $h^2(b)Q(c,h(a))$ by
+\eqref{eq:balance} and \eqref{eq:ann}. Both $q$ and
+$Q(h(a),h^2(b))$ are symmetric in $a,b$ by \eqref{eq:balance}.
+\end{proof}
+
+\subsection{A polynomial ideal inside the rooted quotient}
+Let
+\[
+ A=\F_2[u_1,u_2,\ldots],\qquad \wt u_i=i,\qquad D u_i=u_{i+1},
+\]
+with $D$ extended as a derivation. Send $\one$ to $1$, interpret root
+identification as multiplication and set $Mf=u_1f+Df$. These rules
+define an evaluation on rooted trees by recursion over the branches.
+Here $h=D$. Since $D^2$ is also a derivation, \eqref{eq:H} holds.
+This gives $\rho:\mathcal R\to A$ vanishing on $N$.
+
+The map $\sigma:A\to\mathcal R$, $u_i\mapsto h^{i-1}(s)$, is a
+multiplicative section of $\rho$. In $\mathcal R/N$ the operator $h$
+is a derivation. As $s$ and its iterates generate this quotient
+under addition and multiplication, $\mathcal R/N\simeq A$ and
+$\ker\rho=N$. We identify $A$ with its image under $\sigma$ when
+multiplying. In this notation $h(f)-Df\in N$ for $f\in A$.
+
+Consider the homogeneous ideal of $A$
+\begin{equation}\label{eq:I}
+ I=(u_i u_{j+1}+u_{i+1}u_j:\ 2\le i<j).
+\end{equation}
+These are the two-row minors of the Hankel matrix with columns
+$(u_i,u_{i+1})^{\top}$, $i\ge2$.
+
+\begin{prop}\label{prop:hankel}
+The span of all $cB(a,b)$ in $\mathcal R$ is exactly $\sigma(I)$.
+Moreover $h(\sigma f)=\sigma(Df)$ for $f\in I$. In particular
+$D I\subseteq I$ and $\tau(D I)=0$.
+\end{prop}
+\begin{proof}
+By \eqref{eq:NB} we may replace each of $a,b,c$ by its projection
+$\sigma\rho$ without changing $cB(a,b)$. The product rule
+\eqref{eq:bider} then reduces $B$ to pairs of generators.
+The minors in \eqref{eq:I} are exactly $B(u_{i-1},u_{j-1})$.
+This proves the span assertion.
+
+Write $b_{ij}=B(u_i,u_j)$ with $i,j\ge1$. Direct expansion gives
+$h(b_{ij})=b_{i+1,j}+b_{i,j+1}=Db_{ij}$. Indeed the two product-rule
+errors $Q(u_{i+1},u_{j+2})$ and $Q(u_{j+1},u_{i+2})$ cancel by
+\eqref{eq:balance}. For $f\in A$, \eqref{eq:QB} now gives
+\[
+ h(f b_{ij})=h(f)b_{ij}+f h(b_{ij})
+            =(Df)b_{ij}+f Db_{ij}.
+\]
+The second equality uses $NB=0$. This proves compatibility on the
+ideal and \eqref{eq:tau} gives the last assertion.
+\end{proof}
+
+\subsection{The exact kernel after forgetting the root}
+The evaluation $\rho$ descends after forgetting the root to
+$W\to A/D A$. In fact the images of $a\,Mb$ and $b\,Ma$ differ by
+$D(\rho(a)\rho(b))$, any rerooting is a sequence of edge moves,
+and \eqref{eq:H} vanishes in the model. Here $D A$ denotes only a
+vector subspace. Thus $\ker(\tau|_I)\subseteq I\cap D A$. The
+opposite inclusion will use both \eqref{eq:tau} and the structure
+of $A/I$.
+
+\begin{lem}[Symmetry after forgetting the root]\label{lem:symmetric}
+The element $\tau(cB(a,b))$ is symmetric in all three arguments.
+In particular $\tau(g^2B(a,b))=0$.
+\end{lem}
+\begin{proof}
+Symmetry in $a,b$ is immediate. To interchange $a,c$, add the two
+expressions and use \eqref{eq:tau}. The sum is
+\[
+ \tau\big(h(b)\big(h(c\,h(a)+a\,h(c))+c h^2(a)+a h^2(c)\big)\big),
+\]
+which vanishes by \eqref{eq:skew}. Finally $B(g^2,b)=0$ by
+\eqref{eq:bider}.
+\end{proof}
+
+\begin{lem}\label{lem:semi}
+The ring $A/I$ is isomorphic to
+$\F_2[s,x,xt,xt^2,\ldots]\subset\F_2[s,x,t]$ via
+$u_1\mapsto s$ and $u_i\mapsto xt^{i-2}$ for $i\ge2$. On this ring
+the induced derivation $\bar D$ is the restriction of the derivation
+given by $\bar D s=x$, $\bar D x=xt$, $\bar D t=0$.
+The following two families form a basis of $\ker\bar D$.
+\[
+\begin{array}{@{}lll@{}}
+ 1.&s^a x^b t^c & a,b\text{ even, with }c=0\text{ if }b=0,\\[2pt]
+ 2.&s^a x^b t^c+s^{a-1}x^{b+1}t^{c-1}
+          & a\text{ odd},\ b\ge2\text{ even},\ c\ge1.
+\end{array}
+\]
+All exponents are nonnegative.
+\end{lem}
+\begin{proof}
+The homomorphism kills $I$. Among indices at least two we can move
+any pair that differs by at least two one step towards each other by
+\eqref{eq:I}. This decreases the sum of squares and preserves both the
+number and sum of these indices. A nonempty terminal multiset is supported on one or two
+consecutive indices. The number and sum determine the terminal
+multiset, including the empty one. Distinct terminal monomials have distinct images, proving
+the asserted isomorphism. The formulas for $\bar D$ follow on
+generators.
+
+For a monomial indexed by $(a,b,c)$ the possible target triples under
+$\bar D$ are $(a-1,b+1,c)$ if $a$ is odd and $(a,b,c+1)$ if $b$ is
+odd. For an odd--odd input the first two exponents of the two targets
+are even--even and odd--odd, respectively. Each has a unique
+predecessor. If exactly one of $a,b$ is odd, the input has a single
+target with first exponent even and second exponent odd. Two such
+targets agree precisely for the pair in part~2. Inputs with both
+exponents even give zero, and all the displayed supports are disjoint.
+\end{proof}
+
+\begin{prop}\label{prop:intersection}
+In weight $n-1$ there are natural isomorphisms of vector spaces
+\[
+ K_n/J_n\simeq \tau(I_{n-1})
+      \simeq \big(I/(I\cap D A)\big)_{n-1}.
+\]
+\end{prop}
+\begin{proof}
+The first assertion follows from \eqref{eq:inj} and
+Proposition~\ref{prop:hankel}. It remains to show $\tau(Df)=0$
+whenever $Df\in I$. The image of $f$ in $A/I$ is then killed by
+$\bar D$. Since $\tau(DI)=0$, it suffices to lift the basis of
+Lemma~\ref{lem:semi} and check the derivative of each lift.
+
+In part~1, if $c$ is even, the monomial lifts to a square. If $c$
+is odd, then $b\ge2$. Take
+$g^2=s^a x^{b-2}$, using $s=u_1,x=u_2$ in $A$. Choose $j\ge2$ with
+$2j-3=c$. A lift is $g^2u_j u_{j+1}$. Its derivative is
+$g^2 B(u_{j-1},u_j)$, killed by Lemma~\ref{lem:symmetric}.
+
+In part~2 put $g^2=s^{a-1}x^{b-2}$ and choose $j,l\ge2$ with
+$j+l-3=c$. A lift is
+$g^2(su_j u_{l+1}+x u_j u_l)$. Its derivative is
+\begin{equation}\label{eq:mixed}
+ g^2\big(s B(u_{j-1},u_l)+u_l B(s,u_{j-1})\big).
+\end{equation}
+By Lemma~\ref{lem:symmetric} the image of the first term is
+$\tau(u_l B(g^2s,u_{j-1}))$. This equals the image of the second
+term, since $B(g^2s,u_{j-1})=g^2B(s,u_{j-1})$.
+Their sum vanishes. This proves the reverse inclusion.
+\end{proof}
+
+
+\section{Counting the missing classes}\label{sec:count}
+
+Write $P=A/I$. Give $s,x,t$ in the semigroup presentation of
+Lemma~\ref{lem:semi} weights $1,2,1$. The letters $x,t$ are local
+coordinates in the semigroup ring, independent of the earlier cut
+variables. Passing to vector-space quotients gives an exact sequence
+\begin{equation}\label{eq:seq}
+ 0\longrightarrow I/(I\cap DA)
+ \longrightarrow A/DA\longrightarrow P/\bar D P\longrightarrow 0.
+\end{equation}
+Indeed, if the image of $f$ in $P$ is $\bar D\bar g$, choose any lift
+$g$ of $\bar g$. Then $f-Dg\in I$. The distinction between
+$I\cap DA$ and $DI$ is essential to this argument.
+
+\begin{proof}[Proof of Theorem~\ref{thm:index}]
+The singleton gives $d_1=0$. Put $m=n-2\ge0$ and
+$l=\lfloor m/2\rfloor$. In $A$ the kernel of $D$ is the subring
+of squares. For if $f$ involves no variable above $u_j$, the
+coefficient of $u_{j+1}$ in $Df$ is the formal derivative of $f$
+with respect to $u_j$. When it vanishes, $f$ is a polynomial in
+$u_j^2$ over the preceding variables. Its coefficients have zero
+derivative under $D$ separately, by comparing the even and odd
+powers of $u_j$ coming from those coefficients. More explicitly, the
+derivative of each coefficient is at most linear in $u_j$, so these
+pairs of powers are disjoint. Descend on $j$. The converse follows
+from the product rule. Hence
+\[
+ \dim(A/DA)_{m+1}=p(m+1)-p(m)+p(m/2).
+\]
+
+The basis triples of $P$ of weight $w$ have $a+2b+c=w$, with only
+$s^w$ when $b=0$. Thus
+\[
+ \dim P_w=1+\sum_{b=1}^{\lfloor w/2\rfloor}(w-2b+1)
+         =1+\lfloor w^2/4\rfloor .
+\]
+For the kernel at weight $m$, the case $b=0$ contributes
+$\mathbf 1_{2\mid m}$. For each positive even $b\le l$ the two
+parts of Lemma~\ref{lem:semi} contribute $l-b+1$ and $l-b$,
+respectively. Their sum over these $b$ is $\binom l2$,
+as is seen by pairing consecutive summands in
+$1+\cdots+(l-1)$. It follows that
+\begin{align*}
+ \dim(P/\bar D P)_{m+1}
+ &=\lfloor(m+1)/2\rfloor+\mathbf 1_{2\mid m}+\binom l2\\
+ &=1+\binom{l+1}2 .
+\end{align*}
+Subtract in \eqref{eq:seq} and use Proposition~\ref{prop:intersection}
+to get \eqref{eq:answer}.
+
+Substitution gives $d_n=0$ through order nine. A direct witness works
+at every larger order. In $A$ let
+$B(u_1,u_2)=u_2u_4+u_3^2$. The coefficient of a monomial
+$\prod u_i^{e_i}$ vanishes on $DA$ if $e_{i-1}$ is odd whenever
+$i\ge2$ and $e_i>0$. Indeed the only possible predecessor at that
+index has exponent $e_{i-1}+1$ and contributes an even multiple.
+For $n=10+2r$ use the coefficient of $u_1^{2r+1}u_2u_3^2$ in
+$u_1^{2r+1}u_2 B(u_1,u_2)$. For $n=11+2r$ use the coefficient of
+$u_1^{2r+1}u_2u_3u_4$ in $u_1^{2r+1}u_3 B(u_1,u_2)$.
+Both coefficients are one and satisfy the criterion.
+
+For \eqref{eq:change}, choose $g_1,\ldots,g_{d_n}\in K_n$ lifting a
+basis of $K_n/J_n$. The quotient $\T_n/K_n$ is free abelian, being
+a subgroup of a free abelian group of finite rank. Choose a retraction
+$\T_n\to K_n$. Compose it with the coordinate maps of $K_n/J_n$
+to obtain binary linear tests on the entire tree lattice. Send their
+values on individual trees to $k/2k$ and extend $k$-linearly. These
+tests kill $J_n(k)$ and send the images of the $g_i$ to the standard
+coordinate vectors. Thus their classes are independent over $k/2k$,
+which acts on the quotient by Theorem~\ref{thm:main}. They also span.
+Indeed each supplementary row is the image of an integral row,
+which modulo $J_n$ is a sum of the $g_i$. Now use the two-family
+presentation over $k$. This argument needs no flatness assumption.
+\end{proof}
+
+\begin{ex}[Two classes in order ten]\label{ex:ten}
+Here $d_{10}=30-22+5-1-10=2$. Representatives in the model are
+$u_1u_2 B(u_1,u_2)$ and $u_3 B(u_1,u_2)$. In addition to the first
+coefficient test above, the functional
+$[u_2u_3u_4]+[u_1u_4^2]$ annihilates $DA$. Each of the two monomials
+has the same sole predecessor with odd coefficient, $u_1u_3u_4$.
+The two tests give the identity matrix. The corresponding integral
+relations are obtained by substituting $s,h(s),h^2(s)$ for
+$u_1,u_2,u_3$ in the arguments and using the signed $B$ of
+Section~\ref{sec:intro}. Explicitly, take $a=s$ and $b=h(s)$.
+The two vectors $\pi(cB(a,b))$ use $c=s h(s)$ and $c=h^2(s)$.
+By Lemma~\ref{lem:move} and \eqref{eq:adjoint} their doubles are
+\[
+ R(b,h(a),c)-R(a,h(b),c)+R(b,a,h(c))-R(a,b,h(c)).
+\]
+This is an equality of integral tree vectors before evaluating $U$.
+\end{ex}
+
+\begin{cor}\label{cor:smith}
+Let $t_n$ be the number of unrooted tree types and
+$r_n=t_n-p(n)+n-1$. In a matrix whose rows are all vectors
+\eqref{eq:six} of order $n$, the nonzero Smith invariant factors are
+$r_n-d_n$ copies of $1$ and $d_n$ copies of $2$.
+\end{cor}
+\begin{proof}
+The saturation of $J_n$ is $K_n$ by Theorem~\ref{thm:main} and
+torsion-freeness of the target. Its rank follows from
+Corollary~\ref{cor:image}. Theorem~\ref{thm:index} gives the
+torsion subgroup of $\T_n/J_n$.
+\end{proof}
+
+
+\begin{cor}[Testing an integral relation]\label{cor:test}
+Let $v=\sum_T c_T T$ be an integral tree vector in order $n\ge2$.
+Root each tree in its support arbitrarily and compute $b_T$ over
+$\F_2$ recursively. A singleton has value one. At a vertex whose
+branches have values $b_1,\ldots,b_r$ use the value
+\[
+                    \prod_{i=1}^r(u_1 b_i+D b_i).
+\]
+Then $v\in J_n$ if and only if $U_v=0$ over $\Z$ and
+$\sum_T (c_T\bmod 2)b_T\in D(A_{n-2})$.
+\end{cor}
+\begin{proof}
+The recursion is the evaluation $\rho$ of Section~\ref{sec:defect}.
+An edge move changes its value by an element of $DA$, so the test
+does not depend on the roots. The induced map from $K_n/J_n$ to
+$(A/DA)_{n-1}$ is injective by Proposition~\ref{prop:intersection}.
+This proves the equivalence. In particular the second test, once
+the integral cut relation is known, uses a binary matrix of size
+$p(n-1)$ by $p(n-2)$ independent of the number of tree types.
+Its column at a partition moves one part up by one with coefficient
+equal to its multiplicity modulo two.
+\end{proof}
+
+\begin{cor}[Uniform binary tests]\label{cor:tests}
+For each $n\ge1$ there are $d_n$ binary linear forms
+$\lambda_i$ on $A_{n-1}$ vanishing on $(DA)_{n-1}$ with the
+following property. For \emph{every} commutative ring $k$ with
+identity, root the terms of $v=\sum c_T T\in\T_n\otimes k$ arbitrarily
+and put
+\[
+ t_i(v)=\sum_{T: \,\lambda_i(b_T)=1}\overline{c_T}\quad\text{in } k/2k.
+\]
+The $t_i$ are independent of the roots. On $K_n(k)$, the map $t$ is
+onto $(k/2k)^{d_n}$ with kernel $J_n(k)$. Even over the integers
+no smaller number of additive binary tests on $K_n$ suffices, even
+if their outputs may be processed by an arbitrary decision rule.
+In fact $t\colon K_n\to\F_2^r$ additive with $\ker t\subseteq J_n$
+already implies $r\ge d_n$.
+\end{cor}
+\begin{proof}
+In $(A/DA)_{n-1}$ take coordinates on the image of $I$ and extend
+them linearly to the whole space. Pull back to $A_{n-1}$. These
+forms give the desired $\lambda_i$. The edge identity proves root
+independence for each tree separately. Over the integers, the
+identification in Proposition~\ref{prop:intersection} makes these
+precisely the coordinates of $K_n/J_n$. Thus they give an explicit
+choice of the extended tests in the proof of \eqref{eq:change},
+using the same basis. The same spanning argument proves the claim
+for every $k$. Finally, any correct decision rule must accept the
+output at zero, so $\ker t\subseteq J_n$. Under this inclusion,
+representatives of distinct cosets of $J_n$ give different outputs,
+since a common output puts their difference in $\ker t$. Hence
+$2^{d_n}\le 2^r$.
+\end{proof}
+
+The tests can be precomputed by column reduction in the partition
+basis. Start with a basis of $(DA)_{n-1}$, append independent
+multiples of the minors in \eqref{eq:I}, and complete to a basis
+of $A_{n-1}$. Read only the coordinates added in the middle step.
+In order ten the two coefficient tests of Example~\ref{ex:ten}
+already suffice, also for coefficients in rings such as $\Z/4\Z$.
+
+
+\subsection{Concentrating the correction on paths}
+
+\begin{proof}[Proof of Theorem~\ref{thm:quartic}]
+Both $M$ and $L$ are self-adjoint for the tree-valued pairing
+$(a,b)\mapsto\pi(ab)$, by \eqref{eq:adjoint} and commutativity.
+Set $a=(\operatorname{rev}u)\one$ and $b=v\one$. Moving $u$ across
+the pairing reverses the word. Since $LM-ML=Lh-hL$ we get
+\begin{equation}\label{eq:quarterB}
+ \begin{aligned}
+ Q_{u,v}
+ &=\pi\big(a\,h(Lh-hL)h(b)\big)\\
+ &=\pi\big(s\,h(a)h^2(b)-s\,h^2(a)h(b)\big)
+   =\pi(s B(a,b)).
+ \end{aligned}
+\end{equation}
+This proves the cut identity integrally and fixes all signs.
+
+For the span work over $\F_2$. Use an overline for a class in the
+vector space $A/DA$. By the product rule,
+$B(y,z)=D((Dy)(Dz))$ in the polynomial model. Therefore
+\[
+ T(x,y,z):=\overline{(Dx)(Dy)(Dz)}
+          =\overline{x B(y,z)} .
+\]
+In particular the classes of all supplements are such triples, with
+$x=\rho(c)$, $y=\rho(a)$ and $z=\rho(b)$. Define $V$ to be the linear
+span in $A$ of all $\rho(w\one)$. It contains $1$ and is stable under
+multiplication by $u_1$ and the operation $D$, since $L$ acts by
+$u_1$ and $h$ acts by $D$. If multiplication by $u_i$ preserves $V$,
+then $u_{i+1}f=D(u_if)-u_iDf$ lies in $V$ for every $f\in V$.
+Consequently $V=A$.
+
+We reduce the first input by two identities.
+\begin{align*}
+ T(Dx,y,z)&=T(x,Dy,z)+T(x,y,Dz),\\
+ T(u_1x,y,z)&=T(x,u_1y,z)+T(u_1,xy,z).
+\end{align*}
+The first follows by differentiating $(Dx)(Dy)(Dz)$. The second
+follows by expanding the three products and cancelling equal terms in
+pairs. These equalities use addition of classes only. No multiplication
+on $A/DA$ is needed. By linearity take $x=\rho(w\one)$. Induct on
+the length of $w$, allowing arbitrary $y,z$. The empty word gives
+zero. A leading $L$ uses the second identity. A leading $M$ uses
+both, since $M$ acts by $D+u_1\cdot$. Thus all triples are spanned
+by $T(u_1,y,z)$. Now write $y,z$ as sums of word values. By
+\eqref{eq:quarterB} each resulting triple is the residue of an
+actual $Q_{u,v}$. We may retain only terms of weight $n-1$, since
+the derivative image is graded and each word reading is homogeneous.
+
+By Proposition~\ref{prop:intersection}, these residues span the
+integral defect. Extract a basis of $d_n$ of them. The chosen integer
+rows can therefore serve as the $g_i$ in the proof of
+\eqref{eq:change}. Choose coordinate tests dual to this selected basis,
+as in that proof. They kill $J_n(k)$ and give the standard vectors on
+these rows. This proves both assertions simultaneously
+over every $k$. Finally the binary tests are additive on the whole
+integral tree space and vanish on $J_n$. If $r$ extra vectors give
+the stated containment, their test vectors span $\F_2^{d_n}$
+by surjectivity on $K_n$, so $r\ge d_n$.
+\end{proof}
+
+For $n=10$ take $Q_{LM,LML}$ and $Q_{LM,MML}$. The two coefficient
+tests of Example~\ref{ex:ten} give columns $(1,0)$ and $(1,1)$,
+respectively. Indeed the common reversed left word $ML$ has value
+$u_1^2+u_2$. The right words have values $u_1^3+u_1u_2$ and
+$u_1^3+u_1u_2+u_3$, respectively. Evaluating the triples gives the
+two columns. For coordinates dual to these particular rows, replace
+the first test by the sum of the two tests.
+
+Here each row has eight distinct terms. To check this directly, split
+each word at its letters $M$ and record the lengths of the runs of $L$,
+including empty runs. In the expansion order of \eqref{eq:quartic}
+we obtain the following sequences.
+\begin{center}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cllllllll@{}}
+\toprule
+ $v$ &\multicolumn{8}{c}{Leaf counts along the path}\\
+\midrule
+ $LML$ &101011&10121&100111&10031&12011&1221&11111&1131\\
+ $MML$ &1010001&101101&1001001&100201&120001&12101&111001&11201\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each digit is a count. Both ends carry leaves, so the path is exactly
+the set of nonleaves. Isomorphism thus permits only reversal, and
+within either row no two entries agree up to reversal.
+
+\section{Which subtree scores are linear?}\label{sec:sub}
+
+The letter $L$ will now denote a map on triples of rooted trees.
+We prove Theorem~\ref{thm:sub} over $\Q$. The idea is to project
+six-term relations in order $n$ onto smaller subtrees. Their images
+generate every difference between two $k$-vertex trees with equally
+many leaves. A filtration will allow us to use a single ambient order
+$n$, however far above $k$ it lies.
+
+\subsection{A move preserving leaves}
+Define
+\[
+ L(a,b,c)=\pi(ab\,Mc-bc\,Ma).
+\]
+This is a difference of trees on $|a|+|b|+|c|-1$ vertices.
+If all three arguments are nonsingletons, the operation moves the
+branches of $b$ across one edge. Both endpoints have another branch
+besides this edge in both trees. Thus the number of leaves is preserved.
+
+Let $V_+$ be the span of nonsingleton rooted trees and let
+$\mathcal V_m\subset V_+^{\otimes3}$ be spanned by triples with sum of orders
+$m$. The operator
+\[
+ P=\id\otimes h\otimes\id-h\otimes\id\otimes\id
+                         -\id\otimes\id\otimes h
+\]
+raises $m$ by one. View $L,R$ as linear maps on the tensor product.
+Then
+\begin{equation}\label{eq:LP}
+ R=LP.
+\end{equation}
+Indeed $L(a,Mb,c)$ gives the first two terms of \eqref{eq:six}.
+The sum $-L(Ma,b,c)-L(a,b,Mc)$ is
+$\pi(bcM^2a-cM^2(ab))$. The three terms using multiplication by $s$
+give $\pi(csM(ab)-bcM(sa))$.
+
+\begin{lem}\label{lem:leaves}
+For $k\ge3$, $L(\mathcal V_{k+1})$ is exactly the span of the
+differences of $k$-vertex trees having the same number of leaves.
+\end{lem}
+\begin{proof}
+It suffices to connect the trees with a given leaf count by these
+moves. Delete the leaves once, calling the remaining vertices internal.
+The internal tree is connected, and if it is a singleton the original
+tree is a star. Otherwise choose, among the trees reachable by moves,
+one whose internal tree has largest diameter. If the internal tree is
+not a path, choose an off-path branch containing an internal vertex
+at a vertex of a longest internal path. Slide it edge by edge to one
+end of that path. At the first move the donor retains the two path
+edges. At intermediate moves the same is true, and the receiving end
+already has a leaf if it is an endpoint of the internal path.
+Every move therefore has three nonsingleton arguments. The internal
+path can now be extended, a contradiction.
+
+When the internal vertices form a path, keep one leaf at each of
+its two ends. Slide every other leaf along the path to the same end,
+one at a time. Each donor remains internal, so these too are allowed
+moves. The result is unique up to isomorphism for each order and
+leaf count. This proves the assertion.
+\end{proof}
+
+\subsection{Tracking connected induced sets}
+For a rooted tree $a$ with root $r$, put
+\[
+ T_z a=\sum_{\substack{S\ni r\\a[S]\ \mathrm{connected}}}
+           z^{|a|-|S|} a[S],\qquad
+ T'_z a=T_z a-z^{|a|-1}\one.
+\]
+Extend linearly, so $T'_z$ discards the singleton. Let $\cS_z$
+be the analogous unrooted operator summing over all nonempty
+connected induced sets. Put
+$E(z)=(T'_z)^{\otimes3}=\sum_{i\ge0}z^i E_i$ on the triple space,
+where $E_0=\id$ and $E_i \mathcal V_m\subseteq \mathcal V_{m-i}$.
+
+\begin{lem}\label{lem:track}
+As identities of polynomial-valued maps,
+\[
+ E(z)P=(P+z\id)E(z),\qquad \cS_z R=L(P+z\id)E(z).
+\]
+\end{lem}
+\begin{proof}
+Root identification gives $T_z(ab)=(T_z a)(T_z b)$. Separating
+the new root alone gives $T_z(Ma)=M(T_z a)+z^{|a|}\one$,
+and $T_z s=s+z\one$. Hence $T'_z h=(h-z\id)T'_z$.
+The three signs in $P$ give the first identity.
+
+For the second, distinguish the three vertices of the path in
+each term of \eqref{eq:six}. A subtree missing all three lies in
+one branch of an attachment, and its contributions cancel. If it
+contains exactly one of the three, the contributions cancel in
+the three displayed pairs of \eqref{eq:six}, since each pair uses
+the same multiset of attachments. A subtree meeting all three
+contributes to $R(T_z a,T_z b,T_z c)=R E(z)(a,b,c)$, since $R$
+vanishes on any singleton argument.
+
+For the remaining case write $A=T_z a,\ B'=T_z b,\ C'=T_z c$,
+and $\alpha=z^{|a|-1}$, $\beta=z^{|b|-1}$,
+$\gamma=z^{|c|-1}$. Use $\langle u,v\rangle=\pi(u\,Mv)$ for an
+edge join of rooted trees. The contributions from subtrees meeting
+two path vertices, divided by $z$, are given by the following table.
+Rows follow the order in \eqref{eq:six}. The columns indicate the omitted end.
+\[
+\begin{array}{c@{\quad}rr}
+\toprule
+\text{pair}&\text{left omitted}&\text{right omitted}\\
+\midrule
+1 &\gamma\langle A,B'\rangle-\alpha\langle C',B'\rangle&0\\
+2 &-\gamma\langle\one,AB'\rangle+\langle C',AB'\rangle&0\\
+3 &0&\alpha\langle B'C',\one\rangle-\langle B'C',A\rangle\\
+\bottomrule
+\end{array}
+\]
+For example, omitting the right end in the second pair removes
+$ab$ in both terms and leaves the same edge join. Adding the entries
+gives
+\[
+ L(A,B',C')+\gamma\pi(A h(B'))-\alpha\pi(C' h(B'))
+ =L(A-\alpha\one,B'-\beta\one,C'-\gamma\one).
+\]
+Here $L(A,\one,C')=0$, and the double endpoint correction is zero.
+Restoring the factor $z$ gives $zL E(z)$. Together with
+\eqref{eq:LP} this proves the lemma.
+\end{proof}
+
+\subsection{Projection from a fixed larger order}
+Let $\cS_{n,k}$ extract the connected induced $k$-vertex subtrees
+of an $n$-vertex tree with their multiplicities. Thus it is the
+coefficient of $z^{n-k}$ in $\cS_z$ on order $n$.
+
+\begin{prop}\label{prop:projection}
+For every $3\le k<n$,
+\[
+ \cS_{n,k}(J_n\otimes\Q)=L(\mathcal V_{k+1}).
+\]
+\end{prop}
+\begin{proof}
+The inclusion from left to right follows from Lemma~\ref{lem:track}.
+For the converse put $d=n-k$. For $x\in \mathcal V_{k+1}$ the vector
+$R P^{d-1}x$ belongs to $J_n\otimes\Q$. Lemma~\ref{lem:track} gives
+\[
+ \cS_{n,k} R P^{d-1}x
+   =L[z^d](P+z\id)^d E(z)x=L A_d x,\qquad
+ A_d=\sum_{i=0}^d\binom di P^iE_i .
+\]
+Consider the decreasing filtration
+$\mathcal F_j=P^j \mathcal V_{k+1-j}$ of $\mathcal V_{k+1}$. It ends because
+$\mathcal V_m=0$ for $m<6$. By the first identity of Lemma~\ref{lem:track},
+\[
+ E_i P^j=\sum_{b=0}^{\min(i,j)}\binom jb P^{j-b}E_{i-b}.
+\]
+After multiplication by $P^i$, all terms with $b<i$ land in
+$\mathcal F_{j+1}$. The term $b=i$ contributes
+$\binom ji P^j$. Thus $A_d$ preserves the filtration and acts on
+each successive quotient by the scalar
+\[
+ \sum_i\binom di\binom ji=\binom{d+j}{j}.
+\]
+It is nonzero over $\Q$. Hence $A_d$ is invertible. This argument
+does not require injectivity of $P$. The reverse inclusion follows.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:sub}]
+If $N_f$ is linear in the cut coefficients then $f$ kills
+$\cS_{n,k}(J_n\otimes\Q)$. By Proposition~\ref{prop:projection} and
+Lemma~\ref{lem:leaves}, $f$ depends only on the number of leaves.
+
+For the converse, let $N_{j,b}$ count connected $j$-sets with $b$
+edges to the complement. Selecting a component of order $j$ and
+then weighting every remaining component by $t$ gives
+\[
+ \left.\frac{\partial U_T}{\partial x_j}\right|_{x_i=t\ \forall i}
+       =\sum_{b=0}^{n-j} N_{j,b} t^b(1+t)^{n-j-b}.
+\]
+Indeed the complement of such a set is a forest with $b$ components.
+The displayed polynomials for the different $b$ are independent by
+their distinct lowest degrees. Hence the $N_{j,b}$ are linearly
+recoverable. If $m_\ell$ counts connected $k$-sets with $\ell$
+induced leaves, then for $0\le r\le k-1$,
+\[
+ \sum_\ell\binom{\ell}{r}m_\ell=\sum_b\binom br N_{k-r,b}.
+\]
+Delete $r$ chosen leaves, or add $r$ chosen boundary edges.
+Acyclicity guarantees distinct, pairwise nonadjacent outside endpoints.
+Binomial inversion recovers the $m_\ell$.
+
+To see independence, suppose a linear combination of these counts
+vanishes on every tree. A path forces the coefficient of $m_2$ to
+vanish. For $\ell=3,\ldots,k-1$ use the $n$-vertex spider with
+$\ell-1$ legs of length one and one leg of length $n-\ell$.
+No connected $k$-set has more than $\ell$ leaves, and one achieves
+$\ell$ by taking all short legs and a suitable initial segment of
+the long leg. Successive substitution forces each coefficient to
+vanish. This gives dimension $k-2$. Finally, if $N_f=0$ for an
+arbitrary score, the zero functional already supplies a linear
+readout. Necessity forces $f$ to be a leaf score. Independence
+then gives $f=0$. The spanning assertion follows by transposition.
+\end{proof}
+
+
+\subsection{Forks and near stars}
+Use Salcido's notation $Y_j$ for the fork with legs $(1,1,j)$ and
+$NS_j$ for the tree obtained by subdividing one edge of the
+$j$-edge star. The parameter $j$ is not the order of the subtree.
+For $j\ge3$ the spider with legs $(1,2,j-1)$ has the same order
+and leaf count as $Y_j$ but a different leg multiset. For $j\ge4$
+the two adjacent internal vertices of $NS_j$ carry $1$ and $j-1$
+leaves. Replacing these numbers by $2$ and $j-2$ changes the degree
+multiset and preserves the leaf count. Theorem~\ref{thm:sub} thus
+rules out each individual count in every ambient order strictly
+larger than the corresponding subtree order.
+
+There is a small exception in the range tested for forks in
+\cite[p.~37]{Sal}. The tree $Y_2=NS_3$ is the unique five-vertex
+tree with three leaves, since its two internal vertices are adjacent
+and have degrees three and two. Its count is therefore linearly
+recoverable. More explicitly, write $K_{a,b}=[x^ay^b]K_T(x,y)$
+for the connector polynomial of Martin, Morin and Wagner
+\cite[Proposition~4 and Theorem~1]{MMW}. The substitution
+$S_T(q,r)=K_T(qr,q(1-r))$ gives
+\[
+  y_2(T)=ns_3(T)=[q^4r^3]S_T(q,r)=K_{3,1}-2K_{2,2}+3K_{1,3}.
+\]
+Thus a columnwise reading of the fork assertion must exclude $j=2$.
+These observations concern linear recovery. The nonlinear question
+raised in \cite[Section~3.3]{Sal} is separate.
+
+\section{Checks and limitations}\label{sec:checks}
+
+Table~\ref{tab:ranks} records finite checks. In the first program
+we generated rooted trees
+by deleting and restoring the largest child in a fixed order of rooted
+types. This gives a unique predecessor. To identify unrooted types,
+move the root towards a component larger than half the tree until
+none exists. In a tie choose the smaller code of the two centroid
+rootings. For each triple the six trees were built as paths, without
+using the polynomial identities in the proof.
+
+\begin{table}[htbp]
+\centering
+\caption{Ranks in the tree space. The last column is computed as the
+difference of the preceding two ranks.}\label{tab:ranks}
+\smallskip
+\begin{tabular}{rrrrrr}
+\toprule
+$n$ & $t_n$ & $\rk U$ & $\rk K_n$ &
+  $\dim_{\F_2}\overline J_n$ & $d_n$\\
+\midrule
+ 7&11&9&2&2&0\\
+ 8&23&15&8&8&0\\
+ 9&47&22&25&25&0\\
+10&106&33&73&71&2\\
+11&235&46&189&188&1\\
+12&551&66&485&480&5\\
+13&1301&89&1212&1207&5\\
+14&3159&122&3037&3024&13\\
+15&7741&162&7579&7567&12\\
+16&19320&216&19104&19077&27\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Through order twelve we enumerated all retained edge subsets,
+checked integer cancellation for both generating families, and
+computed the ranks of the six-term and cut matrices modulo $1009$.
+Their ranks add to $t_n$. These modular ranks are lower bounds on
+the rational ranks, whose sum is at most $t_n$ by cancellation,
+so the finite rank check is exact. For the same orders, forests
+with exactly one nonsingleton component count proper connected
+induced subtrees of each size at least two, provided the full tree
+is excluded. For each $3\le k<n$ we verified zero sums within each
+leaf class and rank $t_k-(k-2)$ for the projected relations modulo
+$1009$.
+
+The binary ranks of the six-term matrices were computed through
+order fifteen by centroid reduction. A second implementation
+worked through order sixteen. It obtains unrooted types by
+quotienting rooted types by the equivalence relation generated by
+edge moves. For every
+pair of rooted pieces it joins their roots and equates the two
+rootings at the endpoints. This suffices because every rerooting
+is a sequence of such moves. It computes $U$ independently by
+retaining or deleting one child edge at a time, keeping the root
+block separate. Both families were tested for zero cut image over
+$\F_2$ before row reduction. At order sixteen there were $235381$
+rooted types, $77343$ choices for the first family and $44403$ for
+the supplement. In a fixed ordering of rooted types we took
+$a<c$ in $R(a,b,c)$ with all three arguments nonsingletons,
+and $a<b$ in $\pi(cB(a,b))$ with $a,b$ nonsingletons and $c$
+arbitrary. This omits the zero diagonal and one of each opposite pair.
+The measured cut rank was $216$. The combined binary rank was
+$19104$, which equals $19320-216$. The defect $27$ is the difference
+between this combined rank and the first family's rank.
+The combined rank and the cut rank added to $t_n$ in every test.
+Corollary~\ref{cor:image} justifies using the same cut rank over
+$\Q$ and over $\F_2$ in the table.
+
+In Example~\ref{ex:ten} the two signed vectors have support sizes
+$24$ and $44$. To see these sizes directly, let $p=h(s)$,
+$q=h^2(s)$, $v=Mp=q+sp$ and $w=Mq$. Then $B(s,p)=pw-qv$.
+Before forgetting the root the vectors expand to
+\[
+ sp^2w-spv^2+s^2p^2v,\qquad
+ pvw-sp^2w-v^3+2spv^2-s^2p^2v.
+\]
+The two terms of $v$ and the four terms of $w$ are distinct single
+branches of orders three and four, respectively. Only branches of
+orders one and two occur in $p$. Grouping by the numbers of branches
+of orders three and four thus gives $12+6+6$ and $16+12+4+6+6$
+distinct terms. Every branch has order below five, so the common
+root is the unique centroid and forgetting it causes no collisions.
+We checked the cut identities and the explicit
+expressions for their doubles over the integers. We also ran
+the test of Corollary~\ref{cor:test} with every rooting of each
+tree in these supports. All choices gave the same classes.
+Independently, in the model $A/DA$ we computed the rank increments on adjoining all products
+$(Df)(Dg)(Dh)$ and on adjoining all monomial multiples of the
+minors \eqref{eq:I}. They agree with \eqref{eq:answer} through
+$n=26$. Indeed $B(f,g)=D((Df)(Dg))$ in $A$, so the classes of the
+triples generate the image of $I$ there. In detail, the product rule
+gives $cB(f,g)\equiv (Dc)(Df)(Dg)\pmod{DA}$.
+
+A separate program constructs the dual tests of
+Corollary~\ref{cor:tests} through order $26$. It checks that they
+kill every derivative column and give the identity on the selected
+minor multiples. In orders $10$ through $13$ we lifted all selected
+multiples to signed tree vectors. We verified zero integral cut
+image, the explicit six-term expression for each double, and the
+test values under every rooting of every support tree. In order ten
+the algorithm returns exactly the two tests in Example~\ref{ex:ten}.
+Through order $16$ we also selected $d_n$ word pairs as in
+Theorem~\ref{thm:quartic} by binary elimination. For each selected row
+we checked \eqref{eq:quarterB} as an identity of integral tree vectors,
+verified its cut image and the certificate for its double, and
+checked the tests under all rootings of the support trees.
+
+Does $K_n$ contain a difference of two distinct trees for some $n$?
+A description of generating relations, even with their invariant
+factors, leaves this question open. One can also ask for the
+integral image under the subtree projections of Section~\ref{sec:sub}.
+The filtration there uses scalars that can be nonunits over $\Z$.
+
+\section{Formalization and verification}\label{sec:formal}
+Lean 4.36.0 verifies Theorems~\ref{thm:main}--\ref{thm:quartic}
+and Corollaries~\ref{cor:image}, \ref{cor:smith}--\ref{cor:tests}
+without proof placeholders. The $109$ modules contain $1\,217$
+explicit theorems ($2\,144$ theorem declarations including generated
+proofs). The $19$ statements in \texttt{VerifyInterface.lean} use
+only Lean and \mbox{Mathlib} constants. Both kernel passes replayed all
+$109$ modules, the second after a clean rebuild. Nanoda separately
+checked the exported declarations and their proof dependencies.
+
+The proof starts with finite simple graphs up to isomorphism. It uses
+graph and coloring code from \cite{YanR,YanM}. Proper colorings are
+counted by monomial on a countable alphabet. A separate rational
+polynomial labels rooted inputs. We prove its rooted classification
+and the interpretation of both operations on labels, without assuming
+that the unrooted invariant distinguishes trees.
+
+In Section~\ref{sec:pres} the formal proof straightens an open
+polynomial and a quotient value together. In
+Sections~\ref{sec:defect}--\ref{sec:count} it corrects two lifted
+derivatives simultaneously and counts the surviving monomials
+directly. For Section~\ref{sec:sub}, it uses the rational presentation
+in Theorem~\ref{thm:main} to prove sufficiency via the projected
+relations. The written proof uses boundary-edge inversion. The finite
+tables, individual examples and named fork and near-star applications
+are separate checks. The independent C++17 program of
+Section~\ref{sec:checks} found binary ranks $19\,077$ and $19\,104$
+on the $19\,320$ trees of order $16$.
+
+\paragraph{Roles and disclosure.}
+Shuhao Yan selected the problems, organized the research, directed
+changes of approach and evaluated the results. OpenAI ChatGPT and
+Codex tools contributed mathematical derivations, proof searches,
+checks of arguments and literature, the Lean implementation,
+verification programs and manuscript preparation. The use of these
+tools was substantial. No claim is made of line-by-line manual
+verification by the author. This preprint has not undergone external
+peer review.
+
+\smallskip
+\noindent\textit{Licensing.} The paper and documentation are licensed
+under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+The Lean sources and verification programs carry the MIT license.
+
+\clearpage
+\begingroup
+\small
+\markboth{References}{}
+\begin{thebibliography}{10}
+\setlength{\itemsep}{3pt}
+\bibitem{ADMZ}
+J.~Aliste-Prieto, A.~de Mier and J.~Zamora,
+On the smallest trees with the same restricted $U$-polynomial and the
+rooted $U$-polynomial,
+\emph{Discrete Math.} \textbf{344} (2021), 112255.
+\doi{10.1016/j.disc.2020.112255}. \arx{2002.08186v1}.
+
+\bibitem{AMWZ}
+J.~Aliste-Prieto, J.~L.~Martin, J.~D.~Wagner and J.~Zamora,
+Chromatic symmetric functions and polynomial invariants of trees,
+\emph{Bull. Lond. Math. Soc.} \textbf{56} (2024), 3452--3476.
+\doi{10.1112/blms.13144}. \arx{2402.10333v2}.
+
+\bibitem{AZ}
+J.~Aliste-Prieto and J.~Zamora,
+Proper caterpillars are distinguished by their chromatic symmetric
+function, \emph{Discrete Math.} \textbf{315} (2014), 158--164.
+\doi{10.1016/j.disc.2013.10.016}. \arx{1208.2267v1}.
+
+\bibitem{CS}
+L.~Crew and S.~Spirkl,
+Modular relations of the Tutte symmetric function,
+\emph{J. Combin. Theory Ser. A} \textbf{187} (2022), 105572.
+\doi{10.1016/j.jcta.2021.105572}. \arx{2103.06335v2}.
+
+\bibitem{GOT}
+M.~Gonzalez, R.~Orellana and M.~Tomba,
+The chromatic symmetric function in the star-basis,
+\emph{Discrete Math.} \textbf{349} (2026), 114691.
+\doi{10.1016/j.disc.2025.114691}. \arx{2404.06002v2}.
+
+\bibitem{MMW}
+J.~L.~Martin, M.~Morin and J.~D.~Wagner,
+On distinguishing trees by their chromatic symmetric functions,
+\emph{J. Combin. Theory Ser. A} \textbf{115} (2008), 237--253.
+\doi{10.1016/j.jcta.2007.05.008}. \arx{math/0609339v3}.
+
+\bibitem{OS}
+R.~Orellana and G.~Scott,
+Graphs with equal chromatic symmetric functions,
+\emph{Discrete Math.} \textbf{320} (2014), 1--14.
+\doi{10.1016/j.disc.2013.12.006}. \arx{1308.6005v1}.
+
+\bibitem{OT}
+R.~Orellana and F.~Tom, Linear relations on star coefficients of
+the chromatic symmetric function, preprint (2026).
+\arx{2601.13390v2}.
+
+\bibitem{Pen}
+R.~Penaguiao,
+The kernel of chromatic quasisymmetric functions on graphs and
+hypergraphic polytopes,
+\emph{J. Combin. Theory Ser. A} \textbf{175} (2020), 105258.
+\doi{10.1016/j.jcta.2020.105258}. \arx{1803.08824v4}.
+
+\bibitem{Sal}
+E.~Salcido, \emph{Counting Subtrees Using the Chromatic Symmetric
+Function}, master's thesis, University of Kansas (2023).
+\href{https://hdl.handle.net/1808/35906}{KU ScholarWorks, 1808/35906}.
+
+\bibitem{Stanley}
+R.~P.~Stanley, A symmetric function generalization of the chromatic
+polynomial of a graph, \emph{Adv. Math.} \textbf{111} (1995), 166--194.
+\doi{10.1006/aima.1995.1020}.
+
+\bibitem{Tang}
+M.~Tang, \emph{On the chromatic symmetric functions of trees},
+Ph.D. dissertation, University of Washington (2026), pp.~25, 41--44.
+\href{https://digital.lib.washington.edu/bitstreams/0f0b5a77-6224-4663-a4bb-1a1ed064edbe/download}{University of Washington Libraries}.
+
+\bibitem{YanR}
+S.~Yan, Four structural reductions for the chromatic symmetric
+function of a tree, preprint and formalization, v1.0.0 (2026).
+\doi{10.5281/zenodo.25647288}.
+
+\bibitem{YanM}
+S.~Yan, Reconstructing trees with at least three edges of maximum
+split size, preprint and formalization, v3.0.0 (2026).
+\doi{10.5281/zenodo.25651282}.
+\end{thebibliography}
+\endgroup
+\end{document}

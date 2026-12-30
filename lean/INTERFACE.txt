@@ -1,0 +1,2978 @@
+REF	Referee.CoefficientChange	Sigma	Init.Core
+REF	Referee.CoefficientChange	Nat	Init.Prelude
+REF	Referee.CoefficientChange	Subtype	Init.Prelude
+REF	Referee.CoefficientChange	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CoefficientChange	Fin	Init.Prelude
+REF	Referee.CoefficientChange	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.CoefficientChange	Nonempty	Init.Prelude
+REF	Referee.CoefficientChange	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.CoefficientChange	Sigma.fst	Init.Core
+REF	Referee.CoefficientChange	Subtype.val	Init.Prelude
+REF	Referee.CoefficientChange	Sigma.snd	Init.Core
+REF	Referee.CoefficientChange	Quot	Init.Prelude
+REF	Referee.CoefficientChange	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.CoefficientChange	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.CoefficientChange	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	Prod	Init.Prelude
+REF	Referee.CoefficientChange	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.CoefficientChange	Rat	Init.Data.Rat.Basic
+REF	Referee.CoefficientChange	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.CoefficientChange	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.CoefficientChange	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.CoefficientChange	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.CoefficientChange	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.CoefficientChange	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.CoefficientChange	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.CoefficientChange	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.CoefficientChange	Classical.propDecidable	Init.Classical
+REF	Referee.CoefficientChange	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.CoefficientChange	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.CoefficientChange	Prod.mk	Init.Prelude
+REF	Referee.CoefficientChange	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.CoefficientChange	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.CoefficientChange	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.CoefficientChange	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.CoefficientChange	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CoefficientChange	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.CoefficientChange	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CoefficientChange	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.CoefficientChange	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.CoefficientChange	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CoefficientChange	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.CoefficientChange	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.CoefficientChange	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.CoefficientChange	instDecidableEqFin	Init.Prelude
+REF	Referee.CoefficientChange	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.CoefficientChange	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.CoefficientChange	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.CoefficientChange	Exists	Init.Core
+REF	Referee.CoefficientChange	Eq	Init.Prelude
+REF	Referee.CoefficientChange	OfNat.ofNat	Init.Prelude
+REF	Referee.CoefficientChange	instOfNatNat	Init.Prelude
+REF	Referee.CoefficientChange	One.toOfNat1	Init.Data.Zero
+REF	Referee.CoefficientChange	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.CoefficientChange	HSub.hSub	Init.Prelude
+REF	Referee.CoefficientChange	instHSub	Init.Prelude
+REF	Referee.CoefficientChange	instSubNat	Init.Prelude
+REF	Referee.CoefficientChange	HAdd.hAdd	Init.Prelude
+REF	Referee.CoefficientChange	instHAdd	Init.Prelude
+REF	Referee.CoefficientChange	instAddNat	Init.Prelude
+REF	Referee.CoefficientChange	Prod.fst	Init.Prelude
+REF	Referee.CoefficientChange	HMul.hMul	Init.Prelude
+REF	Referee.CoefficientChange	instHMul	Init.Prelude
+REF	Referee.CoefficientChange	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CoefficientChange	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.CoefficientChange	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.CoefficientChange	Prod.snd	Init.Prelude
+REF	Referee.CoefficientChange	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.CoefficientChange	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.CoefficientChange	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CoefficientChange	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.CoefficientChange	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.CoefficientChange	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.CoefficientChange	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.CoefficientChange	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.CoefficientChange	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.CoefficientChange	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.CoefficientChange	HPow.hPow	Init.Prelude
+REF	Referee.CoefficientChange	instHPow	Init.Prelude
+REF	Referee.CoefficientChange	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.CoefficientChange	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.CoefficientChange	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.CoefficientChange	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.CoefficientChange	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.CoefficientChange	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CoefficientChange	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.CoefficientChange	dite	Init.Prelude
+REF	Referee.CoefficientChange	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.CoefficientChange	Quot.mk	Init.Prelude
+REF	Referee.CoefficientChange	Exists.choose	Init.Classical
+REF	Referee.CoefficientChange	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.CoefficientChange	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.CoefficientChange	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	Not	Init.Prelude
+REF	Referee.CoefficientChange	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.CoefficientChange	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CoefficientChange	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.CoefficientChange	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.CoefficientChange	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.CoefficientChange	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.CoefficientChange	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CoefficientChange	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.CoefficientChange	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.CoefficientChange	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.CoefficientChange	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.CoefficientChange	And	Init.Prelude
+REF	Referee.CoefficientChange	Quot.out	Mathlib.Data.Quot
+REF	Referee.CoefficientChange	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.CoefficientChange	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.CoefficientChange	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.CoefficientChange	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.CoefficientChange	Min.min	Init.Prelude
+REF	Referee.CoefficientChange	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.CoefficientChange	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.CoefficientChange	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.CoefficientChange	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+REF	Referee.CoefficientChange	Int	Init.Data.Int.Basic
+REF	Referee.CoefficientChange	ite	Init.Prelude
+REF	Referee.CoefficientChange	instDecidableEqNat	Init.Prelude
+REF	Referee.CoefficientChange	instOfNat	Init.Data.Int.Basic
+REF	Referee.CoefficientChange	Int.instSub	Init.Data.Int.Basic
+REF	Referee.CoefficientChange	Int.instAdd	Init.Data.Int.Basic
+REF	Referee.CoefficientChange	Nat.cast	Init.Data.Cast
+REF	Referee.CoefficientChange	instNatCastInt	Init.Data.Int.Basic
+REF	Referee.CoefficientChange	HMod.hMod	Init.Prelude
+REF	Referee.CoefficientChange	instHMod	Init.Prelude
+REF	Referee.CoefficientChange	Nat.instMod	Init.Prelude
+REF	Referee.CoefficientChange	HDiv.hDiv	Init.Prelude
+REF	Referee.CoefficientChange	instHDiv	Init.Prelude
+REF	Referee.CoefficientChange	Nat.instDiv	Init.Prelude
+REF	Referee.CoefficientChange	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+REF	Referee.CoefficientChange	LE.le	Init.Prelude
+REF	Referee.CoefficientChange	instLENat	Init.Prelude
+REF	Referee.CoefficientChange	LinearEquiv	Mathlib.Algebra.Module.Equiv.Defs
+REF	Referee.CoefficientChange	RingHomInvPair.ids	Mathlib.Algebra.Ring.CompTypeclasses
+REF	Referee.CoefficientChange	HasQuotient.Quotient	Mathlib.Algebra.Quotient
+REF	Referee.CoefficientChange	Membership.mem	Init.Prelude
+REF	Referee.CoefficientChange	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.CoefficientChange	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CoefficientChange	Ring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CoefficientChange	AddCommGroup.toAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.CoefficientChange	Submodule.addCommGroup	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CoefficientChange	Finsupp.instAddCommGroup	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CoefficientChange	Submodule.module	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CoefficientChange	Submodule.hasQuotient	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.CoefficientChange	Submodule.comap	Mathlib.Algebra.Module.Submodule.Map
+REF	Referee.CoefficientChange	Submodule.subtype	Mathlib.Algebra.Module.Submodule.LinearMap
+REF	Referee.CoefficientChange	Int.toNat	Init.Data.Int.Basic
+REF	Referee.CoefficientChange	Ideal	Mathlib.RingTheory.Ideal.Defs
+REF	Referee.CoefficientChange	Ideal.instHasQuotient_1	Mathlib.RingTheory.Ideal.Quotient.Defs
+REF	Referee.CoefficientChange	Ideal.span	Mathlib.RingTheory.Ideal.Span
+REF	Referee.CoefficientChange	Singleton.singleton	Init.Core
+REF	Referee.CoefficientChange	Set	Mathlib.Data.Set.Defs
+REF	Referee.CoefficientChange	Set.instSingletonSet	Mathlib.Data.Set.Defs
+REF	Referee.CoefficientChange	instOfNatAtLeastTwo	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.CoefficientChange	AddMonoidWithOne.toNatCast	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.CoefficientChange	Nat.instAtLeastTwoHAddOfNat	Mathlib.Data.Nat.Init
+REF	Referee.CoefficientChange	Nat.instNeZeroSucc	Init.Data.Nat.Basic
+REF	Referee.CoefficientChange	Submodule.Quotient.addCommMonoid	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.CoefficientChange	Pi.addCommMonoid	Mathlib.Algebra.Group.Pi.Basic
+REF	Referee.CoefficientChange	Submodule.Quotient.module	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.CoefficientChange	Pi.Function.module	Mathlib.Algebra.Module.Pi
+TYPE	Referee.CoefficientChange	179	3196676577
+REF	Referee.OverFields	Sigma	Init.Core
+REF	Referee.OverFields	Nat	Init.Prelude
+REF	Referee.OverFields	Subtype	Init.Prelude
+REF	Referee.OverFields	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.OverFields	Fin	Init.Prelude
+REF	Referee.OverFields	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.OverFields	Nonempty	Init.Prelude
+REF	Referee.OverFields	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.OverFields	Sigma.fst	Init.Core
+REF	Referee.OverFields	Subtype.val	Init.Prelude
+REF	Referee.OverFields	Sigma.snd	Init.Core
+REF	Referee.OverFields	Quot	Init.Prelude
+REF	Referee.OverFields	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.OverFields	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.OverFields	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	Prod	Init.Prelude
+REF	Referee.OverFields	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.OverFields	Rat	Init.Data.Rat.Basic
+REF	Referee.OverFields	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.OverFields	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.OverFields	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.OverFields	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.OverFields	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.OverFields	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.OverFields	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.OverFields	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.OverFields	Classical.propDecidable	Init.Classical
+REF	Referee.OverFields	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.OverFields	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.OverFields	Prod.mk	Init.Prelude
+REF	Referee.OverFields	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.OverFields	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.OverFields	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.OverFields	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.OverFields	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.OverFields	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.OverFields	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.OverFields	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.OverFields	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.OverFields	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OverFields	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.OverFields	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.OverFields	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.OverFields	instDecidableEqFin	Init.Prelude
+REF	Referee.OverFields	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.OverFields	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.OverFields	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.OverFields	Exists	Init.Core
+REF	Referee.OverFields	Eq	Init.Prelude
+REF	Referee.OverFields	OfNat.ofNat	Init.Prelude
+REF	Referee.OverFields	instOfNatNat	Init.Prelude
+REF	Referee.OverFields	One.toOfNat1	Init.Data.Zero
+REF	Referee.OverFields	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.OverFields	HSub.hSub	Init.Prelude
+REF	Referee.OverFields	instHSub	Init.Prelude
+REF	Referee.OverFields	instSubNat	Init.Prelude
+REF	Referee.OverFields	HAdd.hAdd	Init.Prelude
+REF	Referee.OverFields	instHAdd	Init.Prelude
+REF	Referee.OverFields	instAddNat	Init.Prelude
+REF	Referee.OverFields	Prod.fst	Init.Prelude
+REF	Referee.OverFields	HMul.hMul	Init.Prelude
+REF	Referee.OverFields	instHMul	Init.Prelude
+REF	Referee.OverFields	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OverFields	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.OverFields	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.OverFields	Prod.snd	Init.Prelude
+REF	Referee.OverFields	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.OverFields	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.OverFields	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OverFields	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.OverFields	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.OverFields	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.OverFields	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.OverFields	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.OverFields	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.OverFields	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.OverFields	HPow.hPow	Init.Prelude
+REF	Referee.OverFields	instHPow	Init.Prelude
+REF	Referee.OverFields	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.OverFields	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.OverFields	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.OverFields	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.OverFields	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.OverFields	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OverFields	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.OverFields	dite	Init.Prelude
+REF	Referee.OverFields	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.OverFields	Quot.mk	Init.Prelude
+REF	Referee.OverFields	Exists.choose	Init.Classical
+REF	Referee.OverFields	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.OverFields	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.OverFields	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	Not	Init.Prelude
+REF	Referee.OverFields	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.OverFields	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OverFields	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.OverFields	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.OverFields	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.OverFields	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.OverFields	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.OverFields	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.OverFields	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.OverFields	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.OverFields	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.OverFields	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.OverFields	And	Init.Prelude
+REF	Referee.OverFields	Quot.out	Mathlib.Data.Quot
+REF	Referee.OverFields	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.OverFields	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.OverFields	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.OverFields	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.OverFields	Min.min	Init.Prelude
+REF	Referee.OverFields	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.OverFields	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.OverFields	Field	Mathlib.Algebra.Field.Defs
+REF	Referee.OverFields	Field.toCommRing	Mathlib.Algebra.Field.Defs
+REF	Referee.OverFields	Max.max	Init.Prelude
+REF	Referee.OverFields	SemilatticeSup.toMax	Mathlib.Order.Defs.Lattice
+REF	Referee.OverFields	Lattice.toSemilatticeSup	Mathlib.Order.Defs.Lattice
+REF	Referee.OverFields	ConditionallyCompleteLattice.toLattice	Mathlib.Order.ConditionallyCompleteLattice.Defs
+REF	Referee.OverFields	CompleteLattice.toConditionallyCompleteLattice	Mathlib.Order.ConditionallyCompleteLattice.Basic
+REF	Referee.OverFields	Submodule.completeLattice	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.OverFields	Ne	Init.Core
+REF	Referee.OverFields	instOfNatAtLeastTwo	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.OverFields	AddMonoidWithOne.toNatCast	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.OverFields	DivisionRing.toRing	Mathlib.Algebra.Field.Defs
+REF	Referee.OverFields	Field.toDivisionRing	Mathlib.Algebra.Field.Defs
+REF	Referee.OverFields	Nat.instAtLeastTwoHAddOfNat	Mathlib.Data.Nat.Init
+REF	Referee.OverFields	Nat.instNeZeroSucc	Init.Data.Nat.Basic
+REF	Referee.OverFields	Semifield.toCommSemiring	Mathlib.Algebra.Field.Defs
+REF	Referee.OverFields	Field.toSemifield	Mathlib.Algebra.Field.Defs
+TYPE	Referee.OverFields	148	4275263735
+REF	Referee.OrdinaryCSF	Nat	Init.Prelude
+REF	Referee.OrdinaryCSF	Sigma	Init.Core
+REF	Referee.OrdinaryCSF	Subtype	Init.Prelude
+REF	Referee.OrdinaryCSF	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.OrdinaryCSF	Fin	Init.Prelude
+REF	Referee.OrdinaryCSF	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.OrdinaryCSF	Nonempty	Init.Prelude
+REF	Referee.OrdinaryCSF	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.OrdinaryCSF	Sigma.fst	Init.Core
+REF	Referee.OrdinaryCSF	Subtype.val	Init.Prelude
+REF	Referee.OrdinaryCSF	Sigma.snd	Init.Core
+REF	Referee.OrdinaryCSF	Quot	Init.Prelude
+REF	Referee.OrdinaryCSF	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.OrdinaryCSF	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.OrdinaryCSF	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	Quot.out	Mathlib.Data.Quot
+REF	Referee.OrdinaryCSF	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.OrdinaryCSF	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OrdinaryCSF	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.OrdinaryCSF	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.OrdinaryCSF	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.OrdinaryCSF	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.OrdinaryCSF	Exists	Init.Core
+REF	Referee.OrdinaryCSF	And	Init.Prelude
+REF	Referee.OrdinaryCSF	Eq	Init.Prelude
+REF	Referee.OrdinaryCSF	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.OrdinaryCSF	OfNat.ofNat	Init.Prelude
+REF	Referee.OrdinaryCSF	One.toOfNat1	Init.Data.Zero
+REF	Referee.OrdinaryCSF	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.OrdinaryCSF	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.OrdinaryCSF	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.OrdinaryCSF	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.OrdinaryCSF	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.OrdinaryCSF	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.OrdinaryCSF	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.OrdinaryCSF	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.OrdinaryCSF	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.OrdinaryCSF	Classical.propDecidable	Init.Classical
+REF	Referee.OrdinaryCSF	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.OrdinaryCSF	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.OrdinaryCSF	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.OrdinaryCSF	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.OrdinaryCSF	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.OrdinaryCSF	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.OrdinaryCSF	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.OrdinaryCSF	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.OrdinaryCSF	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.OrdinaryCSF	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.OrdinaryCSF	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.OrdinaryCSF	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.OrdinaryCSF	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.OrdinaryCSF	instDecidableEqFin	Init.Prelude
+REF	Referee.OrdinaryCSF	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.OrdinaryCSF	HSub.hSub	Init.Prelude
+REF	Referee.OrdinaryCSF	instHSub	Init.Prelude
+REF	Referee.OrdinaryCSF	instSubNat	Init.Prelude
+REF	Referee.OrdinaryCSF	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.OrdinaryCSF	instOfNatNat	Init.Prelude
+REF	Referee.OrdinaryCSF	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.OrdinaryCSF	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.OrdinaryCSF	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.OrdinaryCSF	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.OrdinaryCSF	MvPowerSeries	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.OrdinaryCSF	PNat	Mathlib.Data.PNat.Notation
+REF	Referee.OrdinaryCSF	Rat	Init.Data.Rat.Basic
+REF	Referee.OrdinaryCSF	Nat.cast	Init.Data.Cast
+REF	Referee.OrdinaryCSF	Rat.instNatCast	Init.Data.Rat.Basic
+REF	Referee.OrdinaryCSF	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.OrdinaryCSF	Ne	Init.Core
+REF	Referee.OrdinaryCSF	Rat.semiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.OrdinaryCSF	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.OrdinaryCSF	Rat.addCommMonoid	Mathlib.Data.Rat.Defs
+REF	Referee.OrdinaryCSF	MvPowerSeries.instAddCommMonoid	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.OrdinaryCSF	MvPowerSeries.instModule	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.OrdinaryCSF	Prod	Init.Prelude
+REF	Referee.OrdinaryCSF	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.OrdinaryCSF	Prod.mk	Init.Prelude
+REF	Referee.OrdinaryCSF	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.OrdinaryCSF	HAdd.hAdd	Init.Prelude
+REF	Referee.OrdinaryCSF	instHAdd	Init.Prelude
+REF	Referee.OrdinaryCSF	instAddNat	Init.Prelude
+REF	Referee.OrdinaryCSF	Prod.fst	Init.Prelude
+REF	Referee.OrdinaryCSF	HMul.hMul	Init.Prelude
+REF	Referee.OrdinaryCSF	instHMul	Init.Prelude
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OrdinaryCSF	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.OrdinaryCSF	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.OrdinaryCSF	Prod.snd	Init.Prelude
+REF	Referee.OrdinaryCSF	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.OrdinaryCSF	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.OrdinaryCSF	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.OrdinaryCSF	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.OrdinaryCSF	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.OrdinaryCSF	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.OrdinaryCSF	HPow.hPow	Init.Prelude
+REF	Referee.OrdinaryCSF	instHPow	Init.Prelude
+REF	Referee.OrdinaryCSF	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.OrdinaryCSF	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.OrdinaryCSF	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.OrdinaryCSF	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.OrdinaryCSF	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.OrdinaryCSF	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.OrdinaryCSF	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.OrdinaryCSF	dite	Init.Prelude
+REF	Referee.OrdinaryCSF	Quot.mk	Init.Prelude
+REF	Referee.OrdinaryCSF	Exists.choose	Init.Classical
+REF	Referee.OrdinaryCSF	Not	Init.Prelude
+REF	Referee.OrdinaryCSF	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.OrdinaryCSF	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.OrdinaryCSF	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.OrdinaryCSF	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.OrdinaryCSF	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.OrdinaryCSF	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.OrdinaryCSF	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.OrdinaryCSF	Min.min	Init.Prelude
+REF	Referee.OrdinaryCSF	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.OrdinaryCSF	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.OrdinaryCSF	Iff	Init.Core
+REF	Referee.OrdinaryCSF	LinearMap.instFunLike	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.OrdinaryCSF	MvPowerSeries.instZero	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.OrdinaryCSF	Int	Init.Data.Int.Basic
+REF	Referee.OrdinaryCSF	Int.instCommRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.OrdinaryCSF	Finsupp.mapRange	Mathlib.Data.Finsupp.Defs
+REF	Referee.OrdinaryCSF	Int.instSemiring	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.OrdinaryCSF	Int.cast	Init.Data.Int.Basic
+REF	Referee.OrdinaryCSF	Rat.instIntCast	Init.Data.Rat.Basic
+REF	Referee.OrdinaryCSF	Int.cast_zero	Mathlib.Data.Int.Cast.Basic
+REF	Referee.OrdinaryCSF	DivisionRing.toRing	Mathlib.Algebra.Field.Defs
+REF	Referee.OrdinaryCSF	Rat.instDivisionRing	Mathlib.Algebra.Field.Rat
+TYPE	Referee.OrdinaryCSF	153	859974485
+REF	Referee.TestMinimum	Sigma	Init.Core
+REF	Referee.TestMinimum	Nat	Init.Prelude
+REF	Referee.TestMinimum	Subtype	Init.Prelude
+REF	Referee.TestMinimum	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.TestMinimum	Fin	Init.Prelude
+REF	Referee.TestMinimum	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.TestMinimum	Nonempty	Init.Prelude
+REF	Referee.TestMinimum	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.TestMinimum	Sigma.fst	Init.Core
+REF	Referee.TestMinimum	Subtype.val	Init.Prelude
+REF	Referee.TestMinimum	Sigma.snd	Init.Core
+REF	Referee.TestMinimum	Quot	Init.Prelude
+REF	Referee.TestMinimum	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.TestMinimum	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.TestMinimum	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	Prod	Init.Prelude
+REF	Referee.TestMinimum	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.TestMinimum	Rat	Init.Data.Rat.Basic
+REF	Referee.TestMinimum	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.TestMinimum	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.TestMinimum	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.TestMinimum	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.TestMinimum	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.TestMinimum	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.TestMinimum	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.TestMinimum	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.TestMinimum	Classical.propDecidable	Init.Classical
+REF	Referee.TestMinimum	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.TestMinimum	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.TestMinimum	Prod.mk	Init.Prelude
+REF	Referee.TestMinimum	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.TestMinimum	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.TestMinimum	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.TestMinimum	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.TestMinimum	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.TestMinimum	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.TestMinimum	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.TestMinimum	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.TestMinimum	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.TestMinimum	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.TestMinimum	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.TestMinimum	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.TestMinimum	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.TestMinimum	instDecidableEqFin	Init.Prelude
+REF	Referee.TestMinimum	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.TestMinimum	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.TestMinimum	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.TestMinimum	Exists	Init.Core
+REF	Referee.TestMinimum	Eq	Init.Prelude
+REF	Referee.TestMinimum	OfNat.ofNat	Init.Prelude
+REF	Referee.TestMinimum	instOfNatNat	Init.Prelude
+REF	Referee.TestMinimum	One.toOfNat1	Init.Data.Zero
+REF	Referee.TestMinimum	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.TestMinimum	HSub.hSub	Init.Prelude
+REF	Referee.TestMinimum	instHSub	Init.Prelude
+REF	Referee.TestMinimum	instSubNat	Init.Prelude
+REF	Referee.TestMinimum	HAdd.hAdd	Init.Prelude
+REF	Referee.TestMinimum	instHAdd	Init.Prelude
+REF	Referee.TestMinimum	instAddNat	Init.Prelude
+REF	Referee.TestMinimum	Prod.fst	Init.Prelude
+REF	Referee.TestMinimum	HMul.hMul	Init.Prelude
+REF	Referee.TestMinimum	instHMul	Init.Prelude
+REF	Referee.TestMinimum	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.TestMinimum	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.TestMinimum	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.TestMinimum	Prod.snd	Init.Prelude
+REF	Referee.TestMinimum	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.TestMinimum	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.TestMinimum	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.TestMinimum	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.TestMinimum	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.TestMinimum	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.TestMinimum	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.TestMinimum	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.TestMinimum	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.TestMinimum	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.TestMinimum	HPow.hPow	Init.Prelude
+REF	Referee.TestMinimum	instHPow	Init.Prelude
+REF	Referee.TestMinimum	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.TestMinimum	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.TestMinimum	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.TestMinimum	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.TestMinimum	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.TestMinimum	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.TestMinimum	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.TestMinimum	dite	Init.Prelude
+REF	Referee.TestMinimum	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.TestMinimum	Quot.mk	Init.Prelude
+REF	Referee.TestMinimum	Exists.choose	Init.Classical
+REF	Referee.TestMinimum	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.TestMinimum	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.TestMinimum	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	Not	Init.Prelude
+REF	Referee.TestMinimum	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.TestMinimum	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.TestMinimum	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.TestMinimum	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.TestMinimum	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.TestMinimum	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.TestMinimum	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.TestMinimum	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.TestMinimum	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.TestMinimum	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.TestMinimum	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.TestMinimum	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.TestMinimum	And	Init.Prelude
+REF	Referee.TestMinimum	Quot.out	Mathlib.Data.Quot
+REF	Referee.TestMinimum	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.TestMinimum	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.TestMinimum	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.TestMinimum	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.TestMinimum	Min.min	Init.Prelude
+REF	Referee.TestMinimum	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.TestMinimum	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.TestMinimum	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.TestMinimum	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+REF	Referee.TestMinimum	Int	Init.Data.Int.Basic
+REF	Referee.TestMinimum	ite	Init.Prelude
+REF	Referee.TestMinimum	instDecidableEqNat	Init.Prelude
+REF	Referee.TestMinimum	instOfNat	Init.Data.Int.Basic
+REF	Referee.TestMinimum	Int.instSub	Init.Data.Int.Basic
+REF	Referee.TestMinimum	Int.instAdd	Init.Data.Int.Basic
+REF	Referee.TestMinimum	Nat.cast	Init.Data.Cast
+REF	Referee.TestMinimum	instNatCastInt	Init.Data.Int.Basic
+REF	Referee.TestMinimum	HMod.hMod	Init.Prelude
+REF	Referee.TestMinimum	instHMod	Init.Prelude
+REF	Referee.TestMinimum	Nat.instMod	Init.Prelude
+REF	Referee.TestMinimum	HDiv.hDiv	Init.Prelude
+REF	Referee.TestMinimum	instHDiv	Init.Prelude
+REF	Referee.TestMinimum	Nat.instDiv	Init.Prelude
+REF	Referee.TestMinimum	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+REF	Referee.TestMinimum	LE.le	Init.Prelude
+REF	Referee.TestMinimum	instLENat	Init.Prelude
+REF	Referee.TestMinimum	AddMonoidHom	Mathlib.Algebra.Group.Hom.Defs
+REF	Referee.TestMinimum	Int.instCommRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.TestMinimum	Membership.mem	Init.Prelude
+REF	Referee.TestMinimum	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.TestMinimum	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.TestMinimum	ZMod	Mathlib.Data.ZMod.Defs
+REF	Referee.TestMinimum	AddZeroClass.toAddZero	Mathlib.Algebra.Group.Monoid
+REF	Referee.TestMinimum	AddSubmonoidClass.toAddZeroClass	Mathlib.Algebra.Group.Submonoid.Defs
+REF	Referee.TestMinimum	Finsupp.instAddZeroClass	Mathlib.Algebra.Group.Finsupp
+REF	Referee.TestMinimum	Int.instAddMonoid	Mathlib.Algebra.Group.Int.Defs
+REF	Referee.TestMinimum	Submodule.addSubmonoidClass	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.TestMinimum	Pi.addZeroClass	Mathlib.Algebra.Group.Pi.Basic
+REF	Referee.TestMinimum	DivisionRing.toRing	Mathlib.Algebra.Field.Defs
+REF	Referee.TestMinimum	Field.toDivisionRing	Mathlib.Algebra.Field.Defs
+REF	Referee.TestMinimum	ZMod.instField	Mathlib.Algebra.Field.ZMod
+REF	Referee.TestMinimum	Nat.fact_prime_two	Mathlib.Data.Nat.Prime.Defs
+REF	Referee.TestMinimum	AddMonoidHom.instFunLike	Mathlib.Algebra.Group.Hom.Defs
+REF	Referee.TestMinimum	Pi.instZero	Mathlib.Algebra.Notation.Pi.Defs
+REF	Referee.TestMinimum	Semifield.toCommSemiring	Mathlib.Algebra.Field.Defs
+REF	Referee.TestMinimum	Field.toSemifield	Mathlib.Algebra.Field.Defs
+REF	Referee.TestMinimum	Int.toNat	Init.Data.Int.Basic
+TYPE	Referee.TestMinimum	171	2915327143
+REF	Referee.UniformTests	Nat	Init.Prelude
+REF	Referee.UniformTests	LE.le	Init.Prelude
+REF	Referee.UniformTests	instLENat	Init.Prelude
+REF	Referee.UniformTests	OfNat.ofNat	Init.Prelude
+REF	Referee.UniformTests	instOfNatNat	Init.Prelude
+REF	Referee.UniformTests	Sigma	Init.Core
+REF	Referee.UniformTests	Subtype	Init.Prelude
+REF	Referee.UniformTests	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.UniformTests	Fin	Init.Prelude
+REF	Referee.UniformTests	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.UniformTests	Nonempty	Init.Prelude
+REF	Referee.UniformTests	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.UniformTests	Sigma.fst	Init.Core
+REF	Referee.UniformTests	Subtype.val	Init.Prelude
+REF	Referee.UniformTests	Sigma.snd	Init.Core
+REF	Referee.UniformTests	Quot	Init.Prelude
+REF	Referee.UniformTests	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.UniformTests	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.UniformTests	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	Quot.out	Mathlib.Data.Quot
+REF	Referee.UniformTests	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.UniformTests	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.UniformTests	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.UniformTests	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.UniformTests	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.UniformTests	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.UniformTests	Exists	Init.Core
+REF	Referee.UniformTests	And	Init.Prelude
+REF	Referee.UniformTests	Eq	Init.Prelude
+REF	Referee.UniformTests	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.UniformTests	One.toOfNat1	Init.Data.Zero
+REF	Referee.UniformTests	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.UniformTests	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.UniformTests	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.UniformTests	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.UniformTests	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.UniformTests	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.UniformTests	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.UniformTests	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.UniformTests	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.UniformTests	Classical.propDecidable	Init.Classical
+REF	Referee.UniformTests	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.UniformTests	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.UniformTests	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.UniformTests	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.UniformTests	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.UniformTests	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.UniformTests	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.UniformTests	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.UniformTests	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.UniformTests	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.UniformTests	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.UniformTests	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.UniformTests	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.UniformTests	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.UniformTests	instDecidableEqFin	Init.Prelude
+REF	Referee.UniformTests	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.UniformTests	HSub.hSub	Init.Prelude
+REF	Referee.UniformTests	instHSub	Init.Prelude
+REF	Referee.UniformTests	instSubNat	Init.Prelude
+REF	Referee.UniformTests	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.UniformTests	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.UniformTests	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.UniformTests	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.UniformTests	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.UniformTests	Prod	Init.Prelude
+REF	Referee.UniformTests	Rat	Init.Data.Rat.Basic
+REF	Referee.UniformTests	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.UniformTests	Prod.mk	Init.Prelude
+REF	Referee.UniformTests	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.UniformTests	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.UniformTests	Option	Init.Prelude
+REF	Referee.UniformTests	dite	Init.Prelude
+REF	Referee.UniformTests	Option.some	Init.Prelude
+REF	Referee.UniformTests	Quot.mk	Init.Prelude
+REF	Referee.UniformTests	Exists.choose	Init.Classical
+REF	Referee.UniformTests	Not	Init.Prelude
+REF	Referee.UniformTests	Option.none	Init.Prelude
+REF	Referee.UniformTests	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.UniformTests	HAdd.hAdd	Init.Prelude
+REF	Referee.UniformTests	instHAdd	Init.Prelude
+REF	Referee.UniformTests	instAddNat	Init.Prelude
+REF	Referee.UniformTests	Prod.fst	Init.Prelude
+REF	Referee.UniformTests	HMul.hMul	Init.Prelude
+REF	Referee.UniformTests	instHMul	Init.Prelude
+REF	Referee.UniformTests	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.UniformTests	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.UniformTests	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.UniformTests	Prod.snd	Init.Prelude
+REF	Referee.UniformTests	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.UniformTests	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.UniformTests	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.UniformTests	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.UniformTests	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.UniformTests	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.UniformTests	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.UniformTests	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.UniformTests	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.UniformTests	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.UniformTests	HPow.hPow	Init.Prelude
+REF	Referee.UniformTests	instHPow	Init.Prelude
+REF	Referee.UniformTests	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.UniformTests	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.UniformTests	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.UniformTests	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.UniformTests	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.UniformTests	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.UniformTests	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.UniformTests	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.UniformTests	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.UniformTests	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.UniformTests	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.UniformTests	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.UniformTests	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.UniformTests	Min.min	Init.Prelude
+REF	Referee.UniformTests	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.UniformTests	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.UniformTests	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.UniformTests	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+REF	Referee.UniformTests	Int	Init.Data.Int.Basic
+REF	Referee.UniformTests	ite	Init.Prelude
+REF	Referee.UniformTests	instDecidableEqNat	Init.Prelude
+REF	Referee.UniformTests	instOfNat	Init.Data.Int.Basic
+REF	Referee.UniformTests	Int.instSub	Init.Data.Int.Basic
+REF	Referee.UniformTests	Int.instAdd	Init.Data.Int.Basic
+REF	Referee.UniformTests	Nat.cast	Init.Data.Cast
+REF	Referee.UniformTests	instNatCastInt	Init.Data.Int.Basic
+REF	Referee.UniformTests	HMod.hMod	Init.Prelude
+REF	Referee.UniformTests	instHMod	Init.Prelude
+REF	Referee.UniformTests	Nat.instMod	Init.Prelude
+REF	Referee.UniformTests	HDiv.hDiv	Init.Prelude
+REF	Referee.UniformTests	instHDiv	Init.Prelude
+REF	Referee.UniformTests	Nat.instDiv	Init.Prelude
+REF	Referee.UniformTests	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+REF	Referee.UniformTests	ZMod	Mathlib.Data.ZMod.Defs
+REF	Referee.UniformTests	Semifield.toCommSemiring	Mathlib.Algebra.Field.Defs
+REF	Referee.UniformTests	Field.toSemifield	Mathlib.Algebra.Field.Defs
+REF	Referee.UniformTests	ZMod.instField	Mathlib.Algebra.Field.ZMod
+REF	Referee.UniformTests	Nat.fact_prime_two	Mathlib.Data.Nat.Prime.Defs
+REF	Referee.UniformTests	Derivation.toLinearMap	Mathlib.RingTheory.Derivation.Basic
+REF	Referee.UniformTests	AddCommMonoid.toAddMonoid	Mathlib.Algebra.Group.Monoid
+REF	Referee.UniformTests	MvPolynomial.mkDerivation	Mathlib.Algebra.MvPolynomial.Derivation
+REF	Referee.UniformTests	IsScalarTower.right	Mathlib.Algebra.Algebra.Defs
+REF	Referee.UniformTests	LinearMap.instFunLike	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.UniformTests	Int.toNat	Init.Data.Int.Basic
+REF	Referee.UniformTests	Pi.addCommMonoid	Mathlib.Algebra.Group.Pi.Basic
+REF	Referee.UniformTests	Pi.Function.module	Mathlib.Algebra.Module.Pi
+REF	Referee.UniformTests	Pi.instZero	Mathlib.Algebra.Notation.Pi.Defs
+REF	Referee.UniformTests	HasQuotient.Quotient	Mathlib.Algebra.Quotient
+REF	Referee.UniformTests	Ideal	Mathlib.RingTheory.Ideal.Defs
+REF	Referee.UniformTests	Ring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.UniformTests	Ideal.instHasQuotient	Mathlib.RingTheory.Ideal.Quotient.Defs
+REF	Referee.UniformTests	Ideal.span	Mathlib.RingTheory.Ideal.Span
+REF	Referee.UniformTests	Singleton.singleton	Init.Core
+REF	Referee.UniformTests	Set	Mathlib.Data.Set.Defs
+REF	Referee.UniformTests	Set.instSingletonSet	Mathlib.Data.Set.Defs
+REF	Referee.UniformTests	instOfNatAtLeastTwo	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.UniformTests	AddMonoidWithOne.toNatCast	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.UniformTests	Nat.instAtLeastTwoHAddOfNat	Mathlib.Data.Nat.Init
+REF	Referee.UniformTests	Nat.instNeZeroSucc	Init.Data.Nat.Basic
+REF	Referee.UniformTests	Ideal.Quotient.ring	Mathlib.RingTheory.Ideal.Quotient.Defs
+REF	Referee.UniformTests	Ideal.instIsTwoSided_1	Mathlib.RingTheory.Ideal.Defs
+REF	Referee.UniformTests	Ideal.Quotient.mk	Mathlib.RingTheory.Ideal.Quotient.Defs
+REF	Referee.UniformTests	Ideal.instHasQuotient_1	Mathlib.RingTheory.Ideal.Quotient.Defs
+REF	Referee.UniformTests	Submodule.Quotient.addCommMonoid	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.UniformTests	Submodule.Quotient.module	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.UniformTests	Membership.mem	Init.Prelude
+REF	Referee.UniformTests	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.UniformTests	Finsupp.support	Mathlib.Data.Finsupp.Defs
+REF	Referee.UniformTests	ZMod.decidableEq	Mathlib.Data.ZMod.Defs
+REF	Referee.UniformTests	Submodule.Quotient.instZeroQuotient	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.UniformTests	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.UniformTests	Iff	Init.Core
+TYPE	Referee.UniformTests	192	1043394743
+REF	Referee.RootProduct	Sigma	Init.Core
+REF	Referee.RootProduct	Nat	Init.Prelude
+REF	Referee.RootProduct	Subtype	Init.Prelude
+REF	Referee.RootProduct	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.RootProduct	Fin	Init.Prelude
+REF	Referee.RootProduct	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.RootProduct	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.RootProduct	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.RootProduct	Sigma.fst	Init.Core
+REF	Referee.RootProduct	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.RootProduct	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.RootProduct	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.RootProduct	Subtype.val	Init.Prelude
+REF	Referee.RootProduct	Sigma.snd	Init.Core
+REF	Referee.RootProduct	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.RootProduct	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.RootProduct	Classical.propDecidable	Init.Classical
+REF	Referee.RootProduct	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.RootProduct	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.RootProduct	Prod	Init.Prelude
+REF	Referee.RootProduct	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.RootProduct	Rat	Init.Data.Rat.Basic
+REF	Referee.RootProduct	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.RootProduct	Prod.mk	Init.Prelude
+REF	Referee.RootProduct	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.RootProduct	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RootProduct	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.RootProduct	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.RootProduct	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.RootProduct	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.RootProduct	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.RootProduct	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.RootProduct	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.RootProduct	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.RootProduct	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.RootProduct	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.RootProduct	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.RootProduct	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RootProduct	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.RootProduct	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.RootProduct	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.RootProduct	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.RootProduct	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.RootProduct	instDecidableEqFin	Init.Prelude
+REF	Referee.RootProduct	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.RootProduct	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.RootProduct	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.RootProduct	HSub.hSub	Init.Prelude
+REF	Referee.RootProduct	instHSub	Init.Prelude
+REF	Referee.RootProduct	instSubNat	Init.Prelude
+REF	Referee.RootProduct	HAdd.hAdd	Init.Prelude
+REF	Referee.RootProduct	instHAdd	Init.Prelude
+REF	Referee.RootProduct	instAddNat	Init.Prelude
+REF	Referee.RootProduct	Prod.fst	Init.Prelude
+REF	Referee.RootProduct	OfNat.ofNat	Init.Prelude
+REF	Referee.RootProduct	instOfNatNat	Init.Prelude
+REF	Referee.RootProduct	HMul.hMul	Init.Prelude
+REF	Referee.RootProduct	instHMul	Init.Prelude
+REF	Referee.RootProduct	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RootProduct	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.RootProduct	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.RootProduct	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.RootProduct	Prod.snd	Init.Prelude
+REF	Referee.RootProduct	Exists	Init.Core
+REF	Referee.RootProduct	And	Init.Prelude
+REF	Referee.RootProduct	Function.Injective	Init.Data.Function
+REF	Referee.RootProduct	Eq	Init.Prelude
+REF	Referee.RootProduct	Or	Init.Prelude
+REF	Referee.RootProduct	Iff	Init.Core
+REF	Referee.RootProduct	Ne	Init.Core
+REF	Referee.RootProduct	Not	Init.Prelude
+TYPE	Referee.RootProduct	71	3796212672
+REF	Referee.CutRank	Sigma	Init.Core
+REF	Referee.CutRank	Nat	Init.Prelude
+REF	Referee.CutRank	Subtype	Init.Prelude
+REF	Referee.CutRank	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CutRank	Fin	Init.Prelude
+REF	Referee.CutRank	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.CutRank	Nonempty	Init.Prelude
+REF	Referee.CutRank	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.CutRank	Sigma.fst	Init.Core
+REF	Referee.CutRank	Subtype.val	Init.Prelude
+REF	Referee.CutRank	Sigma.snd	Init.Core
+REF	Referee.CutRank	Quot	Init.Prelude
+REF	Referee.CutRank	Quot.out	Mathlib.Data.Quot
+REF	Referee.CutRank	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.CutRank	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.CutRank	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CutRank	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CutRank	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.CutRank	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.CutRank	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.CutRank	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.CutRank	Exists	Init.Core
+REF	Referee.CutRank	And	Init.Prelude
+REF	Referee.CutRank	Eq	Init.Prelude
+REF	Referee.CutRank	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.CutRank	OfNat.ofNat	Init.Prelude
+REF	Referee.CutRank	One.toOfNat1	Init.Data.Zero
+REF	Referee.CutRank	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.CutRank	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.CutRank	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.CutRank	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.CutRank	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.CutRank	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.CutRank	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.CutRank	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.CutRank	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.CutRank	Classical.propDecidable	Init.Classical
+REF	Referee.CutRank	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.CutRank	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.CutRank	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.CutRank	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.CutRank	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CutRank	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.CutRank	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.CutRank	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.CutRank	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CutRank	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.CutRank	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CutRank	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.CutRank	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CutRank	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.CutRank	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.CutRank	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.CutRank	instDecidableEqFin	Init.Prelude
+REF	Referee.CutRank	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.CutRank	HSub.hSub	Init.Prelude
+REF	Referee.CutRank	instHSub	Init.Prelude
+REF	Referee.CutRank	instSubNat	Init.Prelude
+REF	Referee.CutRank	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.CutRank	instOfNatNat	Init.Prelude
+REF	Referee.CutRank	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.CutRank	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.CutRank	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.CutRank	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.CutRank	IsDomain	Mathlib.Algebra.Ring.Defs
+REF	Referee.CutRank	LE.le	Init.Prelude
+REF	Referee.CutRank	instLENat	Init.Prelude
+REF	Referee.CutRank	HAdd.hAdd	Init.Prelude
+REF	Referee.CutRank	instHAdd	Init.Prelude
+REF	Referee.CutRank	instAddNat	Init.Prelude
+REF	Referee.CutRank	Module.finrank	Mathlib.LinearAlgebra.Dimension.Finrank
+REF	Referee.CutRank	Membership.mem	Init.Prelude
+REF	Referee.CutRank	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.CutRank	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CutRank	Submodule.map	Mathlib.Algebra.Module.Submodule.Map
+REF	Referee.CutRank	RingHomSurjective.ids	Mathlib.Algebra.Ring.CompTypeclasses
+REF	Referee.CutRank	Submodule.addCommMonoid	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CutRank	Submodule.module	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.CutRank	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.CutRank	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+TYPE	Referee.CutRank	89	3334178615
+REF	Referee.WordBasis	Nat	Init.Prelude
+REF	Referee.WordBasis	LE.le	Init.Prelude
+REF	Referee.WordBasis	instLENat	Init.Prelude
+REF	Referee.WordBasis	OfNat.ofNat	Init.Prelude
+REF	Referee.WordBasis	instOfNatNat	Init.Prelude
+REF	Referee.WordBasis	Sigma	Init.Core
+REF	Referee.WordBasis	Subtype	Init.Prelude
+REF	Referee.WordBasis	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.WordBasis	Fin	Init.Prelude
+REF	Referee.WordBasis	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.WordBasis	Nonempty	Init.Prelude
+REF	Referee.WordBasis	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.WordBasis	Sigma.fst	Init.Core
+REF	Referee.WordBasis	Subtype.val	Init.Prelude
+REF	Referee.WordBasis	Sigma.snd	Init.Core
+REF	Referee.WordBasis	Quot	Init.Prelude
+REF	Referee.WordBasis	Quot.out	Mathlib.Data.Quot
+REF	Referee.WordBasis	Prod	Init.Prelude
+REF	Referee.WordBasis	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.WordBasis	Rat	Init.Data.Rat.Basic
+REF	Referee.WordBasis	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.WordBasis	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.WordBasis	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.WordBasis	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.WordBasis	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.WordBasis	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.WordBasis	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.WordBasis	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.WordBasis	Classical.propDecidable	Init.Classical
+REF	Referee.WordBasis	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.WordBasis	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.WordBasis	Prod.mk	Init.Prelude
+REF	Referee.WordBasis	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.WordBasis	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.WordBasis	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.WordBasis	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.WordBasis	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.WordBasis	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.WordBasis	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.WordBasis	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.WordBasis	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.WordBasis	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.WordBasis	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.WordBasis	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.WordBasis	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.WordBasis	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.WordBasis	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.WordBasis	instDecidableEqFin	Init.Prelude
+REF	Referee.WordBasis	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.WordBasis	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.WordBasis	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.WordBasis	Exists	Init.Core
+REF	Referee.WordBasis	Eq	Init.Prelude
+REF	Referee.WordBasis	One.toOfNat1	Init.Data.Zero
+REF	Referee.WordBasis	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.WordBasis	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.WordBasis	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.WordBasis	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.WordBasis	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.WordBasis	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.WordBasis	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.WordBasis	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.WordBasis	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	HMul.hMul	Init.Prelude
+REF	Referee.WordBasis	instHMul	Init.Prelude
+REF	Referee.WordBasis	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	instAddNat	Init.Prelude
+REF	Referee.WordBasis	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.WordBasis	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.WordBasis	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.WordBasis	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.WordBasis	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.WordBasis	HPow.hPow	Init.Prelude
+REF	Referee.WordBasis	instHPow	Init.Prelude
+REF	Referee.WordBasis	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.WordBasis	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.WordBasis	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.WordBasis	HAdd.hAdd	Init.Prelude
+REF	Referee.WordBasis	instHAdd	Init.Prelude
+REF	Referee.WordBasis	Prod.fst	Init.Prelude
+REF	Referee.WordBasis	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Prod.snd	Init.Prelude
+REF	Referee.WordBasis	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.WordBasis	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.WordBasis	HSub.hSub	Init.Prelude
+REF	Referee.WordBasis	instHSub	Init.Prelude
+REF	Referee.WordBasis	instSubNat	Init.Prelude
+REF	Referee.WordBasis	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.WordBasis	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.WordBasis	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.WordBasis	Option	Init.Prelude
+REF	Referee.WordBasis	dite	Init.Prelude
+REF	Referee.WordBasis	Option.some	Init.Prelude
+REF	Referee.WordBasis	Quot.mk	Init.Prelude
+REF	Referee.WordBasis	Exists.choose	Init.Classical
+REF	Referee.WordBasis	Not	Init.Prelude
+REF	Referee.WordBasis	Option.none	Init.Prelude
+REF	Referee.WordBasis	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.WordBasis	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.WordBasis	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.WordBasis	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.WordBasis	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.WordBasis	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.WordBasis	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.WordBasis	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.WordBasis	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.WordBasis	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.WordBasis	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.WordBasis	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.WordBasis	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.WordBasis	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.WordBasis	And	Init.Prelude
+REF	Referee.WordBasis	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.WordBasis	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.WordBasis	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.WordBasis	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.WordBasis	Min.min	Init.Prelude
+REF	Referee.WordBasis	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.WordBasis	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.WordBasis	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.WordBasis	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+REF	Referee.WordBasis	Int	Init.Data.Int.Basic
+REF	Referee.WordBasis	ite	Init.Prelude
+REF	Referee.WordBasis	instDecidableEqNat	Init.Prelude
+REF	Referee.WordBasis	instOfNat	Init.Data.Int.Basic
+REF	Referee.WordBasis	Int.instSub	Init.Data.Int.Basic
+REF	Referee.WordBasis	Int.instAdd	Init.Data.Int.Basic
+REF	Referee.WordBasis	Nat.cast	Init.Data.Cast
+REF	Referee.WordBasis	instNatCastInt	Init.Data.Int.Basic
+REF	Referee.WordBasis	HMod.hMod	Init.Prelude
+REF	Referee.WordBasis	instHMod	Init.Prelude
+REF	Referee.WordBasis	Nat.instMod	Init.Prelude
+REF	Referee.WordBasis	HDiv.hDiv	Init.Prelude
+REF	Referee.WordBasis	instHDiv	Init.Prelude
+REF	Referee.WordBasis	Nat.instDiv	Init.Prelude
+REF	Referee.WordBasis	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+REF	Referee.WordBasis	List	Init.Prelude
+REF	Referee.WordBasis	Bool	Init.Prelude
+REF	Referee.WordBasis	List.foldr	Init.Data.List.Basic
+REF	Referee.WordBasis	Bool.true	Init.Prelude
+REF	Referee.WordBasis	instDecidableEqBool	Init.Prelude
+REF	Referee.WordBasis	HAppend.hAppend	Init.Prelude
+REF	Referee.WordBasis	instHAppendOfAppend	Init.Prelude
+REF	Referee.WordBasis	List.instAppend	Init.Data.List.Basic
+REF	Referee.WordBasis	List.cons	Init.Prelude
+REF	Referee.WordBasis	Bool.false	Init.Prelude
+REF	Referee.WordBasis	List.nil	Init.Prelude
+REF	Referee.WordBasis	List.length	Init.Prelude
+REF	Referee.WordBasis	List.reverse	Init.Data.List.Basic
+REF	Referee.WordBasis	Membership.mem	Init.Prelude
+REF	Referee.WordBasis	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.WordBasis	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.WordBasis	Int.toNat	Init.Data.Int.Basic
+REF	Referee.WordBasis	Function.Injective	Init.Data.Function
+REF	Referee.WordBasis	Max.max	Init.Prelude
+REF	Referee.WordBasis	SemilatticeSup.toMax	Mathlib.Order.Defs.Lattice
+REF	Referee.WordBasis	Lattice.toSemilatticeSup	Mathlib.Order.Defs.Lattice
+REF	Referee.WordBasis	ConditionallyCompleteLattice.toLattice	Mathlib.Order.ConditionallyCompleteLattice.Defs
+REF	Referee.WordBasis	CompleteLattice.toConditionallyCompleteLattice	Mathlib.Order.ConditionallyCompleteLattice.Basic
+REF	Referee.WordBasis	Submodule.completeLattice	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.WordBasis	Set.range	Mathlib.Data.Set.Operations
+REF	Referee.WordBasis	Iff	Init.Core
+REF	Referee.WordBasis	HSMul.hSMul	Init.Prelude
+REF	Referee.WordBasis	instHSMul	Init.Prelude
+REF	Referee.WordBasis	SMulZeroClass.toSMul	Mathlib.Algebra.GroupWithZero.Action.Defs
+REF	Referee.WordBasis	Finsupp.smulZeroClass	Mathlib.Data.Finsupp.SMulWithZero
+REF	Referee.WordBasis	DistribSMul.toSMulZeroClass	Mathlib.Algebra.GroupWithZero.Action.Defs
+REF	Referee.WordBasis	NonUnitalNonAssocSemiring.toDistribSMul	Mathlib.GroupTheory.GroupAction.Ring
+REF	Referee.WordBasis	NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	NonUnitalCommRing.toNonUnitalNonAssocCommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	CommRing.toNonUnitalCommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	Dvd.dvd	Init.Prelude
+REF	Referee.WordBasis	semigroupDvd	Mathlib.Algebra.Divisibility.Basic
+REF	Referee.WordBasis	SemigroupWithZero.toSemigroup	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.WordBasis	NonUnitalSemiring.toSemigroupWithZero	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	NonUnitalCommSemiring.toNonUnitalSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	NonUnitalCommRing.toNonUnitalCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WordBasis	instOfNatAtLeastTwo	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.WordBasis	AddMonoidWithOne.toNatCast	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.WordBasis	Nat.instAtLeastTwoHAddOfNat	Mathlib.Data.Nat.Init
+REF	Referee.WordBasis	Nat.instNeZeroSucc	Init.Data.Nat.Basic
+TYPE	Referee.WordBasis	199	3816667832
+REF	Referee.Membership	Nat	Init.Prelude
+REF	Referee.Membership	LE.le	Init.Prelude
+REF	Referee.Membership	instLENat	Init.Prelude
+REF	Referee.Membership	OfNat.ofNat	Init.Prelude
+REF	Referee.Membership	instOfNatNat	Init.Prelude
+REF	Referee.Membership	Sigma	Init.Core
+REF	Referee.Membership	Subtype	Init.Prelude
+REF	Referee.Membership	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Membership	Fin	Init.Prelude
+REF	Referee.Membership	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.Membership	Nonempty	Init.Prelude
+REF	Referee.Membership	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.Membership	Sigma.fst	Init.Core
+REF	Referee.Membership	Subtype.val	Init.Prelude
+REF	Referee.Membership	Sigma.snd	Init.Core
+REF	Referee.Membership	Quot	Init.Prelude
+REF	Referee.Membership	Quot.out	Mathlib.Data.Quot
+REF	Referee.Membership	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.Membership	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.Membership	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Membership	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Membership	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.Membership	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.Membership	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.Membership	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.Membership	Exists	Init.Core
+REF	Referee.Membership	And	Init.Prelude
+REF	Referee.Membership	Eq	Init.Prelude
+REF	Referee.Membership	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.Membership	One.toOfNat1	Init.Data.Zero
+REF	Referee.Membership	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Membership	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.Membership	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.Membership	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.Membership	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.Membership	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.Membership	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.Membership	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.Membership	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.Membership	Classical.propDecidable	Init.Classical
+REF	Referee.Membership	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.Membership	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.Membership	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Membership	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Membership	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.Membership	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.Membership	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.Membership	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Membership	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.Membership	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Membership	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Membership	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Membership	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.Membership	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.Membership	instDecidableEqFin	Init.Prelude
+REF	Referee.Membership	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Membership	HSub.hSub	Init.Prelude
+REF	Referee.Membership	instHSub	Init.Prelude
+REF	Referee.Membership	instSubNat	Init.Prelude
+REF	Referee.Membership	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.Membership	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.Membership	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Membership	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.Membership	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.Membership	Prod	Init.Prelude
+REF	Referee.Membership	Rat	Init.Data.Rat.Basic
+REF	Referee.Membership	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.Membership	Prod.mk	Init.Prelude
+REF	Referee.Membership	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.Membership	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.Membership	Option	Init.Prelude
+REF	Referee.Membership	dite	Init.Prelude
+REF	Referee.Membership	Option.some	Init.Prelude
+REF	Referee.Membership	Quot.mk	Init.Prelude
+REF	Referee.Membership	Exists.choose	Init.Classical
+REF	Referee.Membership	Not	Init.Prelude
+REF	Referee.Membership	Option.none	Init.Prelude
+REF	Referee.Membership	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.Membership	HAdd.hAdd	Init.Prelude
+REF	Referee.Membership	instHAdd	Init.Prelude
+REF	Referee.Membership	instAddNat	Init.Prelude
+REF	Referee.Membership	Prod.fst	Init.Prelude
+REF	Referee.Membership	HMul.hMul	Init.Prelude
+REF	Referee.Membership	instHMul	Init.Prelude
+REF	Referee.Membership	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Membership	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.Membership	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Membership	Prod.snd	Init.Prelude
+REF	Referee.Membership	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Membership	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Membership	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Membership	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.Membership	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.Membership	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.Membership	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.Membership	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Membership	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Membership	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Membership	HPow.hPow	Init.Prelude
+REF	Referee.Membership	instHPow	Init.Prelude
+REF	Referee.Membership	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Membership	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Membership	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Membership	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.Membership	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.Membership	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Membership	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Membership	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.Membership	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Membership	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.Membership	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.Membership	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.Membership	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.Membership	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Membership	ZMod	Mathlib.Data.ZMod.Defs
+REF	Referee.Membership	Semifield.toCommSemiring	Mathlib.Algebra.Field.Defs
+REF	Referee.Membership	Field.toSemifield	Mathlib.Algebra.Field.Defs
+REF	Referee.Membership	ZMod.instField	Mathlib.Algebra.Field.ZMod
+REF	Referee.Membership	Nat.fact_prime_two	Mathlib.Data.Nat.Prime.Defs
+REF	Referee.Membership	Derivation.toLinearMap	Mathlib.RingTheory.Derivation.Basic
+REF	Referee.Membership	AddCommMonoid.toAddMonoid	Mathlib.Algebra.Group.Monoid
+REF	Referee.Membership	MvPolynomial.mkDerivation	Mathlib.Algebra.MvPolynomial.Derivation
+REF	Referee.Membership	IsScalarTower.right	Mathlib.Algebra.Algebra.Defs
+REF	Referee.Membership	LinearMap.instFunLike	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.Membership	Int	Init.Data.Int.Basic
+REF	Referee.Membership	Int.instCommRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.Membership	Membership.mem	Init.Prelude
+REF	Referee.Membership	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.Membership	Finsupp.support	Mathlib.Data.Finsupp.Defs
+REF	Referee.Membership	HSMul.hSMul	Init.Prelude
+REF	Referee.Membership	instHSMul	Init.Prelude
+REF	Referee.Membership	Algebra.toSMul	Mathlib.Algebra.Algebra.Defs
+REF	Referee.Membership	Int.cast	Init.Data.Int.Basic
+REF	Referee.Membership	AddGroupWithOne.toIntCast	Mathlib.Data.Int.Cast.Defs
+REF	Referee.Membership	DivisionRing.toRing	Mathlib.Algebra.Field.Defs
+REF	Referee.Membership	Field.toDivisionRing	Mathlib.Algebra.Field.Defs
+REF	Referee.Membership	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Membership	Iff	Init.Core
+REF	Referee.Membership	MvPolynomial.IsWeightedHomogeneous	Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+REF	Referee.Membership	Nat.succ	Init.Prelude
+REF	Referee.Membership	SubNegMonoid.toSub	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.Membership	AddGroup.toSubNegMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.Membership	AddGroupWithOne.toAddGroup	Mathlib.Data.Int.Cast.Defs
+REF	Referee.Membership	AddMonoidAlgebra.ring	Mathlib.Algebra.MonoidAlgebra.Defs
+TYPE	Referee.Membership	163	1528111083
+REF	Referee.CaterpillarSupport	Sigma	Init.Core
+REF	Referee.CaterpillarSupport	Nat	Init.Prelude
+REF	Referee.CaterpillarSupport	Subtype	Init.Prelude
+REF	Referee.CaterpillarSupport	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CaterpillarSupport	Fin	Init.Prelude
+REF	Referee.CaterpillarSupport	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.CaterpillarSupport	Nonempty	Init.Prelude
+REF	Referee.CaterpillarSupport	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.CaterpillarSupport	Sigma.fst	Init.Core
+REF	Referee.CaterpillarSupport	Subtype.val	Init.Prelude
+REF	Referee.CaterpillarSupport	Sigma.snd	Init.Core
+REF	Referee.CaterpillarSupport	Quot	Init.Prelude
+REF	Referee.CaterpillarSupport	Quot.out	Mathlib.Data.Quot
+REF	Referee.CaterpillarSupport	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.CaterpillarSupport	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.CaterpillarSupport	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	Prod	Init.Prelude
+REF	Referee.CaterpillarSupport	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.CaterpillarSupport	Rat	Init.Data.Rat.Basic
+REF	Referee.CaterpillarSupport	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.CaterpillarSupport	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.CaterpillarSupport	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.CaterpillarSupport	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.CaterpillarSupport	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.CaterpillarSupport	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.CaterpillarSupport	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.CaterpillarSupport	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.CaterpillarSupport	Classical.propDecidable	Init.Classical
+REF	Referee.CaterpillarSupport	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.CaterpillarSupport	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.CaterpillarSupport	Prod.mk	Init.Prelude
+REF	Referee.CaterpillarSupport	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.CaterpillarSupport	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.CaterpillarSupport	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.CaterpillarSupport	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CaterpillarSupport	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.CaterpillarSupport	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.CaterpillarSupport	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.CaterpillarSupport	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.CaterpillarSupport	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CaterpillarSupport	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.CaterpillarSupport	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.CaterpillarSupport	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.CaterpillarSupport	instDecidableEqFin	Init.Prelude
+REF	Referee.CaterpillarSupport	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.CaterpillarSupport	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.CaterpillarSupport	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.CaterpillarSupport	Exists	Init.Core
+REF	Referee.CaterpillarSupport	Eq	Init.Prelude
+REF	Referee.CaterpillarSupport	dite	Init.Prelude
+REF	Referee.CaterpillarSupport	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.CaterpillarSupport	Quot.mk	Init.Prelude
+REF	Referee.CaterpillarSupport	Exists.choose	Init.Classical
+REF	Referee.CaterpillarSupport	OfNat.ofNat	Init.Prelude
+REF	Referee.CaterpillarSupport	One.toOfNat1	Init.Data.Zero
+REF	Referee.CaterpillarSupport	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.CaterpillarSupport	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.CaterpillarSupport	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	Not	Init.Prelude
+REF	Referee.CaterpillarSupport	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.CaterpillarSupport	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.CaterpillarSupport	instOfNatNat	Init.Prelude
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	HSub.hSub	Init.Prelude
+REF	Referee.CaterpillarSupport	instHSub	Init.Prelude
+REF	Referee.CaterpillarSupport	instSubNat	Init.Prelude
+REF	Referee.CaterpillarSupport	HAdd.hAdd	Init.Prelude
+REF	Referee.CaterpillarSupport	instHAdd	Init.Prelude
+REF	Referee.CaterpillarSupport	instAddNat	Init.Prelude
+REF	Referee.CaterpillarSupport	Prod.fst	Init.Prelude
+REF	Referee.CaterpillarSupport	HMul.hMul	Init.Prelude
+REF	Referee.CaterpillarSupport	instHMul	Init.Prelude
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CaterpillarSupport	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.CaterpillarSupport	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.CaterpillarSupport	Prod.snd	Init.Prelude
+REF	Referee.CaterpillarSupport	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.CaterpillarSupport	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.CaterpillarSupport	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.CaterpillarSupport	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.CaterpillarSupport	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.CaterpillarSupport	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.CaterpillarSupport	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.CaterpillarSupport	HPow.hPow	Init.Prelude
+REF	Referee.CaterpillarSupport	instHPow	Init.Prelude
+REF	Referee.CaterpillarSupport	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.CaterpillarSupport	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.CaterpillarSupport	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.CaterpillarSupport	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.CaterpillarSupport	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.CaterpillarSupport	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.CaterpillarSupport	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.CaterpillarSupport	List	Init.Prelude
+REF	Referee.CaterpillarSupport	Bool	Init.Prelude
+REF	Referee.CaterpillarSupport	List.foldr	Init.Data.List.Basic
+REF	Referee.CaterpillarSupport	ite	Init.Prelude
+REF	Referee.CaterpillarSupport	Bool.true	Init.Prelude
+REF	Referee.CaterpillarSupport	instDecidableEqBool	Init.Prelude
+REF	Referee.CaterpillarSupport	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.CaterpillarSupport	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.CaterpillarSupport	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.CaterpillarSupport	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.CaterpillarSupport	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.CaterpillarSupport	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.CaterpillarSupport	HAppend.hAppend	Init.Prelude
+REF	Referee.CaterpillarSupport	instHAppendOfAppend	Init.Prelude
+REF	Referee.CaterpillarSupport	List.instAppend	Init.Data.List.Basic
+REF	Referee.CaterpillarSupport	List.cons	Init.Prelude
+REF	Referee.CaterpillarSupport	Bool.false	Init.Prelude
+REF	Referee.CaterpillarSupport	List.nil	Init.Prelude
+REF	Referee.CaterpillarSupport	And	Init.Prelude
+REF	Referee.CaterpillarSupport	Fin.instOfNat	Init.Data.Fin.Basic
+REF	Referee.CaterpillarSupport	instNeZeroNatHAdd_1	Init.Data.NeZero
+REF	Referee.CaterpillarSupport	Nat.instNeZeroSucc	Init.Data.Nat.Basic
+REF	Referee.CaterpillarSupport	Function.Injective	Init.Data.Function
+REF	Referee.CaterpillarSupport	Iff	Init.Core
+REF	Referee.CaterpillarSupport	Or	Init.Prelude
+REF	Referee.CaterpillarSupport	Fin.val	Init.Prelude
+REF	Referee.CaterpillarSupport	Membership.mem	Init.Prelude
+REF	Referee.CaterpillarSupport	Set	Mathlib.Data.Set.Defs
+REF	Referee.CaterpillarSupport	Set.instMembership	Mathlib.Data.Set.Defs
+REF	Referee.CaterpillarSupport	Set.range	Mathlib.Data.Set.Operations
+REF	Referee.CaterpillarSupport	LE.le	Init.Prelude
+REF	Referee.CaterpillarSupport	instLENat	Init.Prelude
+REF	Referee.CaterpillarSupport	Finsupp.support	Mathlib.Data.Finsupp.Defs
+REF	Referee.CaterpillarSupport	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.CaterpillarSupport	List.length	Init.Prelude
+TYPE	Referee.CaterpillarSupport	146	3668784550
+REF	Referee.NewParent	Sigma	Init.Core
+REF	Referee.NewParent	Nat	Init.Prelude
+REF	Referee.NewParent	Subtype	Init.Prelude
+REF	Referee.NewParent	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.NewParent	Fin	Init.Prelude
+REF	Referee.NewParent	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.NewParent	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.NewParent	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.NewParent	Sigma.fst	Init.Core
+REF	Referee.NewParent	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.NewParent	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.NewParent	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.NewParent	Subtype.val	Init.Prelude
+REF	Referee.NewParent	Sigma.snd	Init.Core
+REF	Referee.NewParent	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.NewParent	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.NewParent	Classical.propDecidable	Init.Classical
+REF	Referee.NewParent	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.NewParent	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.NewParent	Prod	Init.Prelude
+REF	Referee.NewParent	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.NewParent	Rat	Init.Data.Rat.Basic
+REF	Referee.NewParent	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.NewParent	Prod.mk	Init.Prelude
+REF	Referee.NewParent	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.NewParent	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.NewParent	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.NewParent	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.NewParent	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.NewParent	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.NewParent	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.NewParent	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.NewParent	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.NewParent	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.NewParent	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.NewParent	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.NewParent	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.NewParent	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.NewParent	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.NewParent	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.NewParent	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.NewParent	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.NewParent	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.NewParent	instDecidableEqFin	Init.Prelude
+REF	Referee.NewParent	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.NewParent	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.NewParent	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.NewParent	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.NewParent	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.NewParent	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.NewParent	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.NewParent	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.NewParent	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.NewParent	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.NewParent	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.NewParent	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.NewParent	HMul.hMul	Init.Prelude
+REF	Referee.NewParent	instHMul	Init.Prelude
+REF	Referee.NewParent	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.NewParent	instAddNat	Init.Prelude
+REF	Referee.NewParent	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.NewParent	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.NewParent	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.NewParent	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.NewParent	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.NewParent	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.NewParent	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.NewParent	HPow.hPow	Init.Prelude
+REF	Referee.NewParent	instHPow	Init.Prelude
+REF	Referee.NewParent	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.NewParent	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.NewParent	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.NewParent	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.NewParent	HAdd.hAdd	Init.Prelude
+REF	Referee.NewParent	instHAdd	Init.Prelude
+REF	Referee.NewParent	Prod.fst	Init.Prelude
+REF	Referee.NewParent	OfNat.ofNat	Init.Prelude
+REF	Referee.NewParent	instOfNatNat	Init.Prelude
+REF	Referee.NewParent	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.NewParent	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.NewParent	Prod.snd	Init.Prelude
+REF	Referee.NewParent	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.NewParent	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.NewParent	HSub.hSub	Init.Prelude
+REF	Referee.NewParent	instHSub	Init.Prelude
+REF	Referee.NewParent	instSubNat	Init.Prelude
+REF	Referee.NewParent	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.NewParent	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.NewParent	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.NewParent	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.NewParent	Exists	Init.Core
+REF	Referee.NewParent	And	Init.Prelude
+REF	Referee.NewParent	Function.Injective	Init.Data.Function
+REF	Referee.NewParent	Ne	Init.Core
+REF	Referee.NewParent	Or	Init.Prelude
+REF	Referee.NewParent	Eq	Init.Prelude
+REF	Referee.NewParent	Iff	Init.Core
+TYPE	Referee.NewParent	97	2793143323
+REF	Referee.Presentation	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	Nat	Init.Prelude
+REF	Referee.Presentation	Sigma	Init.Core
+REF	Referee.Presentation	Subtype	Init.Prelude
+REF	Referee.Presentation	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Presentation	Fin	Init.Prelude
+REF	Referee.Presentation	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.Presentation	Nonempty	Init.Prelude
+REF	Referee.Presentation	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.Presentation	Sigma.fst	Init.Core
+REF	Referee.Presentation	Subtype.val	Init.Prelude
+REF	Referee.Presentation	Sigma.snd	Init.Core
+REF	Referee.Presentation	Quot	Init.Prelude
+REF	Referee.Presentation	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.Presentation	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.Presentation	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	Prod	Init.Prelude
+REF	Referee.Presentation	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Presentation	Rat	Init.Data.Rat.Basic
+REF	Referee.Presentation	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.Presentation	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.Presentation	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.Presentation	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.Presentation	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.Presentation	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.Presentation	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.Presentation	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.Presentation	Classical.propDecidable	Init.Classical
+REF	Referee.Presentation	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.Presentation	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.Presentation	Prod.mk	Init.Prelude
+REF	Referee.Presentation	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Presentation	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.Presentation	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.Presentation	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.Presentation	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Presentation	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.Presentation	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Presentation	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Presentation	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.Presentation	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Presentation	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Presentation	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.Presentation	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.Presentation	instDecidableEqFin	Init.Prelude
+REF	Referee.Presentation	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.Presentation	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Presentation	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.Presentation	Exists	Init.Core
+REF	Referee.Presentation	Eq	Init.Prelude
+REF	Referee.Presentation	OfNat.ofNat	Init.Prelude
+REF	Referee.Presentation	instOfNatNat	Init.Prelude
+REF	Referee.Presentation	One.toOfNat1	Init.Data.Zero
+REF	Referee.Presentation	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.Presentation	HSub.hSub	Init.Prelude
+REF	Referee.Presentation	instHSub	Init.Prelude
+REF	Referee.Presentation	instSubNat	Init.Prelude
+REF	Referee.Presentation	HAdd.hAdd	Init.Prelude
+REF	Referee.Presentation	instHAdd	Init.Prelude
+REF	Referee.Presentation	instAddNat	Init.Prelude
+REF	Referee.Presentation	Prod.fst	Init.Prelude
+REF	Referee.Presentation	HMul.hMul	Init.Prelude
+REF	Referee.Presentation	instHMul	Init.Prelude
+REF	Referee.Presentation	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Presentation	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.Presentation	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Presentation	Prod.snd	Init.Prelude
+REF	Referee.Presentation	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Presentation	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Presentation	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Presentation	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.Presentation	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.Presentation	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.Presentation	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.Presentation	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Presentation	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Presentation	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Presentation	HPow.hPow	Init.Prelude
+REF	Referee.Presentation	instHPow	Init.Prelude
+REF	Referee.Presentation	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Presentation	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Presentation	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Presentation	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.Presentation	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.Presentation	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Presentation	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Presentation	dite	Init.Prelude
+REF	Referee.Presentation	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.Presentation	Quot.mk	Init.Prelude
+REF	Referee.Presentation	Exists.choose	Init.Classical
+REF	Referee.Presentation	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Presentation	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.Presentation	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	Not	Init.Prelude
+REF	Referee.Presentation	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.Presentation	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Presentation	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.Presentation	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.Presentation	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.Presentation	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Presentation	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Presentation	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Presentation	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.Presentation	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.Presentation	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.Presentation	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.Presentation	And	Init.Prelude
+REF	Referee.Presentation	Quot.out	Mathlib.Data.Quot
+REF	Referee.Presentation	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.Presentation	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Presentation	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.Presentation	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.Presentation	Min.min	Init.Prelude
+REF	Referee.Presentation	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.Presentation	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.Presentation	Membership.mem	Init.Prelude
+REF	Referee.Presentation	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.Presentation	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Presentation	LE.le	Init.Prelude
+REF	Referee.Presentation	Preorder.toLE	Mathlib.Order.Defs.PartialOrder
+REF	Referee.Presentation	PartialOrder.toPreorder	Mathlib.Order.Defs.PartialOrder
+REF	Referee.Presentation	Submodule.instPartialOrder	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Presentation	Max.max	Init.Prelude
+REF	Referee.Presentation	SemilatticeSup.toMax	Mathlib.Order.Defs.Lattice
+REF	Referee.Presentation	Lattice.toSemilatticeSup	Mathlib.Order.Defs.Lattice
+REF	Referee.Presentation	ConditionallyCompleteLattice.toLattice	Mathlib.Order.ConditionallyCompleteLattice.Defs
+REF	Referee.Presentation	CompleteLattice.toConditionallyCompleteLattice	Mathlib.Order.ConditionallyCompleteLattice.Basic
+REF	Referee.Presentation	Submodule.completeLattice	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.Presentation	IsUnit	Mathlib.Algebra.Group.Units.Defs
+REF	Referee.Presentation	instOfNatAtLeastTwo	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Presentation	AddMonoidWithOne.toNatCast	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Presentation	Nat.instAtLeastTwoHAddOfNat	Mathlib.Data.Nat.Init
+REF	Referee.Presentation	Nat.instNeZeroSucc	Init.Data.Nat.Basic
+TYPE	Referee.Presentation	149	246590568
+REF	Referee.FreeCokernel	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	Nat	Init.Prelude
+REF	Referee.FreeCokernel	LE.le	Init.Prelude
+REF	Referee.FreeCokernel	instLENat	Init.Prelude
+REF	Referee.FreeCokernel	OfNat.ofNat	Init.Prelude
+REF	Referee.FreeCokernel	instOfNatNat	Init.Prelude
+REF	Referee.FreeCokernel	Sigma	Init.Core
+REF	Referee.FreeCokernel	Subtype	Init.Prelude
+REF	Referee.FreeCokernel	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.FreeCokernel	Fin	Init.Prelude
+REF	Referee.FreeCokernel	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.FreeCokernel	Nonempty	Init.Prelude
+REF	Referee.FreeCokernel	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.FreeCokernel	Sigma.fst	Init.Core
+REF	Referee.FreeCokernel	Subtype.val	Init.Prelude
+REF	Referee.FreeCokernel	Sigma.snd	Init.Core
+REF	Referee.FreeCokernel	Quot	Init.Prelude
+REF	Referee.FreeCokernel	Quot.out	Mathlib.Data.Quot
+REF	Referee.FreeCokernel	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.FreeCokernel	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.FreeCokernel	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.FreeCokernel	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.FreeCokernel	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.FreeCokernel	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.FreeCokernel	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.FreeCokernel	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.FreeCokernel	Exists	Init.Core
+REF	Referee.FreeCokernel	And	Init.Prelude
+REF	Referee.FreeCokernel	Eq	Init.Prelude
+REF	Referee.FreeCokernel	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.FreeCokernel	One.toOfNat1	Init.Data.Zero
+REF	Referee.FreeCokernel	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.FreeCokernel	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.FreeCokernel	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.FreeCokernel	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.FreeCokernel	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.FreeCokernel	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.FreeCokernel	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.FreeCokernel	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.FreeCokernel	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.FreeCokernel	Classical.propDecidable	Init.Classical
+REF	Referee.FreeCokernel	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.FreeCokernel	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.FreeCokernel	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.FreeCokernel	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.FreeCokernel	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.FreeCokernel	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.FreeCokernel	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.FreeCokernel	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.FreeCokernel	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.FreeCokernel	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.FreeCokernel	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.FreeCokernel	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.FreeCokernel	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.FreeCokernel	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.FreeCokernel	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.FreeCokernel	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.FreeCokernel	instDecidableEqFin	Init.Prelude
+REF	Referee.FreeCokernel	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.FreeCokernel	HSub.hSub	Init.Prelude
+REF	Referee.FreeCokernel	instHSub	Init.Prelude
+REF	Referee.FreeCokernel	instSubNat	Init.Prelude
+REF	Referee.FreeCokernel	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.FreeCokernel	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.FreeCokernel	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.FreeCokernel	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.FreeCokernel	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.FreeCokernel	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.FreeCokernel	MvPolynomial.weightedHomogeneousSubmodule	Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+REF	Referee.FreeCokernel	Nat.succ	Init.Prelude
+REF	Referee.FreeCokernel	Submodule.map	Mathlib.Algebra.Module.Submodule.Map
+REF	Referee.FreeCokernel	RingHomSurjective.ids	Mathlib.Algebra.Ring.CompTypeclasses
+REF	Referee.FreeCokernel	Preorder.toLE	Mathlib.Order.Defs.PartialOrder
+REF	Referee.FreeCokernel	PartialOrder.toPreorder	Mathlib.Order.Defs.PartialOrder
+REF	Referee.FreeCokernel	Submodule.instPartialOrder	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.FreeCokernel	LinearEquiv	Mathlib.Algebra.Module.Equiv.Defs
+REF	Referee.FreeCokernel	RingHomInvPair.ids	Mathlib.Algebra.Ring.CompTypeclasses
+REF	Referee.FreeCokernel	HasQuotient.Quotient	Mathlib.Algebra.Quotient
+REF	Referee.FreeCokernel	Membership.mem	Init.Prelude
+REF	Referee.FreeCokernel	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.FreeCokernel	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.FreeCokernel	Submodule.addCommMonoid	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.FreeCokernel	Submodule.module	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.FreeCokernel	Submodule.hasQuotient	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.FreeCokernel	Submodule.addCommGroup	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.FreeCokernel	AddMonoidAlgebra.addCommGroup	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.FreeCokernel	Submodule.comap	Mathlib.Algebra.Module.Submodule.Map
+REF	Referee.FreeCokernel	Submodule.subtype	Mathlib.Algebra.Module.Submodule.LinearMap
+REF	Referee.FreeCokernel	Submodule.Quotient.addCommMonoid	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.FreeCokernel	Pi.addCommMonoid	Mathlib.Algebra.Group.Pi.Basic
+REF	Referee.FreeCokernel	Submodule.Quotient.module	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.FreeCokernel	Pi.Function.module	Mathlib.Algebra.Module.Pi
+TYPE	Referee.FreeCokernel	99	1442191865
+REF	Referee.Index	Nat	Init.Prelude
+REF	Referee.Index	LE.le	Init.Prelude
+REF	Referee.Index	instLENat	Init.Prelude
+REF	Referee.Index	OfNat.ofNat	Init.Prelude
+REF	Referee.Index	instOfNatNat	Init.Prelude
+REF	Referee.Index	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.Index	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+REF	Referee.Index	Int	Init.Data.Int.Basic
+REF	Referee.Index	ite	Init.Prelude
+REF	Referee.Index	Eq	Init.Prelude
+REF	Referee.Index	instDecidableEqNat	Init.Prelude
+REF	Referee.Index	instOfNat	Init.Data.Int.Basic
+REF	Referee.Index	HSub.hSub	Init.Prelude
+REF	Referee.Index	instHSub	Init.Prelude
+REF	Referee.Index	Int.instSub	Init.Data.Int.Basic
+REF	Referee.Index	HAdd.hAdd	Init.Prelude
+REF	Referee.Index	instHAdd	Init.Prelude
+REF	Referee.Index	Int.instAdd	Init.Data.Int.Basic
+REF	Referee.Index	Nat.cast	Init.Data.Cast
+REF	Referee.Index	instNatCastInt	Init.Data.Int.Basic
+REF	Referee.Index	instSubNat	Init.Prelude
+REF	Referee.Index	HMod.hMod	Init.Prelude
+REF	Referee.Index	instHMod	Init.Prelude
+REF	Referee.Index	Nat.instMod	Init.Prelude
+REF	Referee.Index	HDiv.hDiv	Init.Prelude
+REF	Referee.Index	instHDiv	Init.Prelude
+REF	Referee.Index	Nat.instDiv	Init.Prelude
+REF	Referee.Index	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+REF	Referee.Index	Sigma	Init.Core
+REF	Referee.Index	Subtype	Init.Prelude
+REF	Referee.Index	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Index	Fin	Init.Prelude
+REF	Referee.Index	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.Index	Nonempty	Init.Prelude
+REF	Referee.Index	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.Index	Sigma.fst	Init.Core
+REF	Referee.Index	Subtype.val	Init.Prelude
+REF	Referee.Index	Sigma.snd	Init.Core
+REF	Referee.Index	Quot	Init.Prelude
+REF	Referee.Index	Quot.out	Mathlib.Data.Quot
+REF	Referee.Index	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.Index	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.Index	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Index	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Index	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.Index	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.Index	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.Index	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.Index	Exists	Init.Core
+REF	Referee.Index	And	Init.Prelude
+REF	Referee.Index	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.Index	One.toOfNat1	Init.Data.Zero
+REF	Referee.Index	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Index	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.Index	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.Index	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.Index	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.Index	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.Index	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.Index	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.Index	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.Index	Classical.propDecidable	Init.Classical
+REF	Referee.Index	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.Index	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.Index	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Index	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Index	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.Index	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.Index	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.Index	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Index	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.Index	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Index	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Index	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Index	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.Index	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.Index	instDecidableEqFin	Init.Prelude
+REF	Referee.Index	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Index	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.Index	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.Index	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Index	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.Index	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.Index	Min.min	Init.Prelude
+REF	Referee.Index	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.Index	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.Index	Prod	Init.Prelude
+REF	Referee.Index	Rat	Init.Data.Rat.Basic
+REF	Referee.Index	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.Index	Prod.mk	Init.Prelude
+REF	Referee.Index	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.Index	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.Index	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.Index	instAddNat	Init.Prelude
+REF	Referee.Index	Prod.fst	Init.Prelude
+REF	Referee.Index	HMul.hMul	Init.Prelude
+REF	Referee.Index	instHMul	Init.Prelude
+REF	Referee.Index	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Index	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.Index	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Index	Prod.snd	Init.Prelude
+REF	Referee.Index	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Index	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Index	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Index	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.Index	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.Index	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.Index	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.Index	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Index	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Index	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Index	HPow.hPow	Init.Prelude
+REF	Referee.Index	instHPow	Init.Prelude
+REF	Referee.Index	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Index	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Index	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Index	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.Index	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.Index	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Index	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Index	dite	Init.Prelude
+REF	Referee.Index	Quot.mk	Init.Prelude
+REF	Referee.Index	Exists.choose	Init.Classical
+REF	Referee.Index	Not	Init.Prelude
+REF	Referee.Index	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.Index	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Index	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.Index	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.Index	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.Index	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.Index	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Index	Int.instCommRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.Index	Membership.mem	Init.Prelude
+REF	Referee.Index	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.Index	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Index	Submodule.addCommMonoid	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Index	Submodule.module	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Index	Submodule.comap	Mathlib.Algebra.Module.Submodule.Map
+REF	Referee.Index	Submodule.subtype	Mathlib.Algebra.Module.Submodule.LinearMap
+REF	Referee.Index	HasQuotient.Quotient	Mathlib.Algebra.Quotient
+REF	Referee.Index	Submodule.hasQuotient	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.Index	Int.instRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.Index	Submodule.addCommGroup	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Index	Finsupp.instAddCommGroup	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Index	Int.instAddCommGroup	Mathlib.Algebra.Group.Int.Defs
+REF	Referee.Index	Int.instLEInt	Init.Data.Int.Basic
+REF	Referee.Index	AddEquiv	Mathlib.Algebra.Group.Equiv.Defs
+REF	Referee.Index	Int.toNat	Init.Data.Int.Basic
+REF	Referee.Index	ZMod	Mathlib.Data.ZMod.Defs
+REF	Referee.Index	AddCommMagma.toAdd	Mathlib.Algebra.Group.Semigroup
+REF	Referee.Index	AddCommSemigroup.toAddCommMagma	Mathlib.Algebra.Group.Semigroup
+REF	Referee.Index	AddCommMonoid.toAddCommSemigroup	Mathlib.Algebra.Group.Monoid
+REF	Referee.Index	Submodule.Quotient.addCommMonoid	Mathlib.LinearAlgebra.Quotient.Defs
+REF	Referee.Index	Pi.instAdd	Mathlib.Algebra.Notation.Pi.Defs
+REF	Referee.Index	Semifield.toCommSemiring	Mathlib.Algebra.Field.Defs
+REF	Referee.Index	Field.toSemifield	Mathlib.Algebra.Field.Defs
+REF	Referee.Index	ZMod.instField	Mathlib.Algebra.Field.ZMod
+REF	Referee.Index	Nat.fact_prime_two	Mathlib.Data.Nat.Prime.Defs
+REF	Referee.Index	Nat.instMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Index	Iff	Init.Core
+REF	Referee.Index	LT.lt	Init.Prelude
+REF	Referee.Index	Int.instLTInt	Init.Data.Int.Basic
+TYPE	Referee.Index	181	2163453447
+REF	Referee.GraphNames	Sigma	Init.Core
+REF	Referee.GraphNames	Nat	Init.Prelude
+REF	Referee.GraphNames	Subtype	Init.Prelude
+REF	Referee.GraphNames	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.GraphNames	Fin	Init.Prelude
+REF	Referee.GraphNames	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.GraphNames	Nonempty	Init.Prelude
+REF	Referee.GraphNames	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.GraphNames	Sigma.fst	Init.Core
+REF	Referee.GraphNames	Subtype.val	Init.Prelude
+REF	Referee.GraphNames	Sigma.snd	Init.Core
+REF	Referee.GraphNames	Quot	Init.Prelude
+REF	Referee.GraphNames	Quot.out	Mathlib.Data.Quot
+REF	Referee.GraphNames	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.GraphNames	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.GraphNames	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.GraphNames	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.GraphNames	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.GraphNames	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.GraphNames	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.GraphNames	Classical.propDecidable	Init.Classical
+REF	Referee.GraphNames	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.GraphNames	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.GraphNames	Prod	Init.Prelude
+REF	Referee.GraphNames	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.GraphNames	Rat	Init.Data.Rat.Basic
+REF	Referee.GraphNames	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.GraphNames	Prod.mk	Init.Prelude
+REF	Referee.GraphNames	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.GraphNames	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.GraphNames	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.GraphNames	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.GraphNames	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.GraphNames	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.GraphNames	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.GraphNames	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.GraphNames	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.GraphNames	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.GraphNames	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.GraphNames	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.GraphNames	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.GraphNames	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.GraphNames	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.GraphNames	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.GraphNames	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.GraphNames	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.GraphNames	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.GraphNames	instDecidableEqFin	Init.Prelude
+REF	Referee.GraphNames	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.GraphNames	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.GraphNames	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.GraphNames	OfNat.ofNat	Init.Prelude
+REF	Referee.GraphNames	instOfNatNat	Init.Prelude
+REF	Referee.GraphNames	One.toOfNat1	Init.Data.Zero
+REF	Referee.GraphNames	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.GraphNames	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.GraphNames	Exists	Init.Core
+REF	Referee.GraphNames	Eq	Init.Prelude
+REF	Referee.GraphNames	Option	Init.Prelude
+REF	Referee.GraphNames	dite	Init.Prelude
+REF	Referee.GraphNames	Option.some	Init.Prelude
+REF	Referee.GraphNames	Quot.mk	Init.Prelude
+REF	Referee.GraphNames	Exists.choose	Init.Classical
+REF	Referee.GraphNames	Not	Init.Prelude
+REF	Referee.GraphNames	Option.none	Init.Prelude
+REF	Referee.GraphNames	And	Init.Prelude
+REF	Referee.GraphNames	Iff	Init.Core
+REF	Referee.GraphNames	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.GraphNames	RelIso.instFunLike	Mathlib.Order.RelIso.Basic
+TYPE	Referee.GraphNames	69	3544897506
+REF	Referee.WholeTree	Nat	Init.Prelude
+REF	Referee.WholeTree	LE.le	Init.Prelude
+REF	Referee.WholeTree	instLENat	Init.Prelude
+REF	Referee.WholeTree	OfNat.ofNat	Init.Prelude
+REF	Referee.WholeTree	instOfNatNat	Init.Prelude
+REF	Referee.WholeTree	Sigma	Init.Core
+REF	Referee.WholeTree	Subtype	Init.Prelude
+REF	Referee.WholeTree	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.WholeTree	Fin	Init.Prelude
+REF	Referee.WholeTree	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.WholeTree	Nonempty	Init.Prelude
+REF	Referee.WholeTree	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.WholeTree	Sigma.fst	Init.Core
+REF	Referee.WholeTree	Subtype.val	Init.Prelude
+REF	Referee.WholeTree	Sigma.snd	Init.Core
+REF	Referee.WholeTree	Quot	Init.Prelude
+REF	Referee.WholeTree	Quot.out	Mathlib.Data.Quot
+REF	Referee.WholeTree	Eq	Init.Prelude
+REF	Referee.WholeTree	Fintype	Mathlib.Data.Fintype.Defs
+REF	Referee.WholeTree	Fintype.card	Mathlib.Data.Fintype.Card
+REF	Referee.WholeTree	SimpleGraph.map	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.WholeTree	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.WholeTree	Equiv	Mathlib.Logic.Equiv.Defs
+REF	Referee.WholeTree	EquivLike.toFunLike	Mathlib.Basic.FunLike.Equiv
+REF	Referee.WholeTree	Equiv.instEquivLike	Mathlib.Logic.Equiv.Defs
+REF	Referee.WholeTree	Fintype.equivFin	Mathlib.Data.Fintype.EquivFin
+REF	Referee.WholeTree	SimpleGraph.Iso.map	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.WholeTree	Quot.mk	Init.Prelude
+REF	Referee.WholeTree	Sigma.mk	Init.Core
+REF	Referee.WholeTree	Subtype.mk	Init.Prelude
+REF	Referee.WholeTree	Iff.mp	Init.Core
+REF	Referee.WholeTree	SimpleGraph.Iso.isTree_iff	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.WholeTree	Rat	Init.Data.Rat.Basic
+REF	Referee.WholeTree	dite	Init.Prelude
+REF	Referee.WholeTree	instDecidableEqNat	Init.Prelude
+REF	Referee.WholeTree	Not	Init.Prelude
+REF	Referee.WholeTree	Rat.instOfNat	Init.Data.Rat.Basic
+REF	Referee.WholeTree	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.WholeTree	Set	Mathlib.Data.Set.Defs
+REF	Referee.WholeTree	Set.Elem	Mathlib.Data.Set.CoeSort
+REF	Referee.WholeTree	SimpleGraph.induce	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.WholeTree	Rat.addCommMonoid	Mathlib.Data.Rat.Defs
+REF	Referee.WholeTree	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.WholeTree	Subtype.fintype	Mathlib.Data.Fintype.Sets
+REF	Referee.WholeTree	Classical.propDecidable	Init.Classical
+REF	Referee.WholeTree	Set.fintype	Mathlib.Data.Fintype.Powerset
+REF	Referee.WholeTree	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.WholeTree	Membership.mem	Init.Prelude
+REF	Referee.WholeTree	Set.instMembership	Mathlib.Data.Set.Defs
+REF	Referee.WholeTree	Subtype.property	Init.Prelude
+REF	Referee.WholeTree	MvPowerSeries	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.WholeTree	PNat	Mathlib.Data.PNat.Notation
+REF	Referee.WholeTree	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.WholeTree	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.WholeTree	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.WholeTree	Nat.cast	Init.Data.Cast
+REF	Referee.WholeTree	Rat.instNatCast	Init.Data.Rat.Basic
+REF	Referee.WholeTree	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.WholeTree	And	Init.Prelude
+REF	Referee.WholeTree	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.WholeTree	Ne	Init.Core
+REF	Referee.WholeTree	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.WholeTree	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.WholeTree	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.WholeTree	Exists	Init.Core
+REF	Referee.WholeTree	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.WholeTree	Rat.semiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.WholeTree	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.WholeTree	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.WholeTree	MvPowerSeries.instAddCommMonoid	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.WholeTree	MvPowerSeries.instModule	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.WholeTree	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.WholeTree	LinearMap.instFunLike	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.WholeTree	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.WholeTree	HAdd.hAdd	Init.Prelude
+REF	Referee.WholeTree	instHAdd	Init.Prelude
+REF	Referee.WholeTree	instAddNat	Init.Prelude
+REF	Referee.WholeTree	Module.finrank	Mathlib.LinearAlgebra.Dimension.Finrank
+REF	Referee.WholeTree	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.WholeTree	Pi.addCommMonoid	Mathlib.Algebra.Group.Pi.Basic
+REF	Referee.WholeTree	Pi.Function.module	Mathlib.Algebra.Module.Pi
+REF	Referee.WholeTree	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.WholeTree	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.WholeTree	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.WholeTree	Submodule.addCommMonoid	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.WholeTree	Submodule.module	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.WholeTree	HSub.hSub	Init.Prelude
+REF	Referee.WholeTree	instHSub	Init.Prelude
+REF	Referee.WholeTree	instSubNat	Init.Prelude
+REF	Referee.WholeTree	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+TYPE	Referee.WholeTree	90	2540260296
+REF	Referee.RowMinimum	Sigma	Init.Core
+REF	Referee.RowMinimum	Nat	Init.Prelude
+REF	Referee.RowMinimum	Subtype	Init.Prelude
+REF	Referee.RowMinimum	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.RowMinimum	Fin	Init.Prelude
+REF	Referee.RowMinimum	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.RowMinimum	Nonempty	Init.Prelude
+REF	Referee.RowMinimum	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.RowMinimum	Sigma.fst	Init.Core
+REF	Referee.RowMinimum	Subtype.val	Init.Prelude
+REF	Referee.RowMinimum	Sigma.snd	Init.Core
+REF	Referee.RowMinimum	Quot	Init.Prelude
+REF	Referee.RowMinimum	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.RowMinimum	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.RowMinimum	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	Prod	Init.Prelude
+REF	Referee.RowMinimum	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.RowMinimum	Rat	Init.Data.Rat.Basic
+REF	Referee.RowMinimum	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.RowMinimum	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.RowMinimum	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.RowMinimum	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.RowMinimum	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.RowMinimum	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.RowMinimum	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.RowMinimum	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.RowMinimum	Classical.propDecidable	Init.Classical
+REF	Referee.RowMinimum	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.RowMinimum	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.RowMinimum	Prod.mk	Init.Prelude
+REF	Referee.RowMinimum	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.RowMinimum	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.RowMinimum	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.RowMinimum	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.RowMinimum	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.RowMinimum	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.RowMinimum	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.RowMinimum	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.RowMinimum	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.RowMinimum	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.RowMinimum	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.RowMinimum	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.RowMinimum	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.RowMinimum	instDecidableEqFin	Init.Prelude
+REF	Referee.RowMinimum	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.RowMinimum	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.RowMinimum	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.RowMinimum	Exists	Init.Core
+REF	Referee.RowMinimum	Eq	Init.Prelude
+REF	Referee.RowMinimum	OfNat.ofNat	Init.Prelude
+REF	Referee.RowMinimum	instOfNatNat	Init.Prelude
+REF	Referee.RowMinimum	One.toOfNat1	Init.Data.Zero
+REF	Referee.RowMinimum	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.RowMinimum	HSub.hSub	Init.Prelude
+REF	Referee.RowMinimum	instHSub	Init.Prelude
+REF	Referee.RowMinimum	instSubNat	Init.Prelude
+REF	Referee.RowMinimum	HAdd.hAdd	Init.Prelude
+REF	Referee.RowMinimum	instHAdd	Init.Prelude
+REF	Referee.RowMinimum	instAddNat	Init.Prelude
+REF	Referee.RowMinimum	Prod.fst	Init.Prelude
+REF	Referee.RowMinimum	HMul.hMul	Init.Prelude
+REF	Referee.RowMinimum	instHMul	Init.Prelude
+REF	Referee.RowMinimum	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.RowMinimum	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.RowMinimum	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.RowMinimum	Prod.snd	Init.Prelude
+REF	Referee.RowMinimum	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.RowMinimum	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.RowMinimum	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.RowMinimum	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.RowMinimum	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.RowMinimum	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.RowMinimum	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.RowMinimum	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.RowMinimum	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.RowMinimum	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.RowMinimum	HPow.hPow	Init.Prelude
+REF	Referee.RowMinimum	instHPow	Init.Prelude
+REF	Referee.RowMinimum	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.RowMinimum	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.RowMinimum	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.RowMinimum	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.RowMinimum	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.RowMinimum	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.RowMinimum	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.RowMinimum	dite	Init.Prelude
+REF	Referee.RowMinimum	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.RowMinimum	Quot.mk	Init.Prelude
+REF	Referee.RowMinimum	Exists.choose	Init.Classical
+REF	Referee.RowMinimum	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.RowMinimum	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.RowMinimum	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	Not	Init.Prelude
+REF	Referee.RowMinimum	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.RowMinimum	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.RowMinimum	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.RowMinimum	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.RowMinimum	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.RowMinimum	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.RowMinimum	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.RowMinimum	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.RowMinimum	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.RowMinimum	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.RowMinimum	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.RowMinimum	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.RowMinimum	And	Init.Prelude
+REF	Referee.RowMinimum	Quot.out	Mathlib.Data.Quot
+REF	Referee.RowMinimum	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.RowMinimum	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.RowMinimum	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.RowMinimum	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.RowMinimum	Min.min	Init.Prelude
+REF	Referee.RowMinimum	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.RowMinimum	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.RowMinimum	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.RowMinimum	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+REF	Referee.RowMinimum	Int	Init.Data.Int.Basic
+REF	Referee.RowMinimum	ite	Init.Prelude
+REF	Referee.RowMinimum	instDecidableEqNat	Init.Prelude
+REF	Referee.RowMinimum	instOfNat	Init.Data.Int.Basic
+REF	Referee.RowMinimum	Int.instSub	Init.Data.Int.Basic
+REF	Referee.RowMinimum	Int.instAdd	Init.Data.Int.Basic
+REF	Referee.RowMinimum	Nat.cast	Init.Data.Cast
+REF	Referee.RowMinimum	instNatCastInt	Init.Data.Int.Basic
+REF	Referee.RowMinimum	HMod.hMod	Init.Prelude
+REF	Referee.RowMinimum	instHMod	Init.Prelude
+REF	Referee.RowMinimum	Nat.instMod	Init.Prelude
+REF	Referee.RowMinimum	HDiv.hDiv	Init.Prelude
+REF	Referee.RowMinimum	instHDiv	Init.Prelude
+REF	Referee.RowMinimum	Nat.instDiv	Init.Prelude
+REF	Referee.RowMinimum	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+REF	Referee.RowMinimum	LE.le	Init.Prelude
+REF	Referee.RowMinimum	instLENat	Init.Prelude
+REF	Referee.RowMinimum	Int.instCommRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.RowMinimum	Preorder.toLE	Mathlib.Order.Defs.PartialOrder
+REF	Referee.RowMinimum	PartialOrder.toPreorder	Mathlib.Order.Defs.PartialOrder
+REF	Referee.RowMinimum	Submodule.instPartialOrder	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.RowMinimum	Max.max	Init.Prelude
+REF	Referee.RowMinimum	SemilatticeSup.toMax	Mathlib.Order.Defs.Lattice
+REF	Referee.RowMinimum	Lattice.toSemilatticeSup	Mathlib.Order.Defs.Lattice
+REF	Referee.RowMinimum	ConditionallyCompleteLattice.toLattice	Mathlib.Order.ConditionallyCompleteLattice.Defs
+REF	Referee.RowMinimum	CompleteLattice.toConditionallyCompleteLattice	Mathlib.Order.ConditionallyCompleteLattice.Basic
+REF	Referee.RowMinimum	Submodule.completeLattice	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.RowMinimum	Int.instSemiring	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.RowMinimum	Set.range	Mathlib.Data.Set.Operations
+REF	Referee.RowMinimum	Int.toNat	Init.Data.Int.Basic
+TYPE	Referee.RowMinimum	163	2086904057
+REF	Referee.ProperSubtrees	Nat	Init.Prelude
+REF	Referee.ProperSubtrees	LE.le	Init.Prelude
+REF	Referee.ProperSubtrees	instLENat	Init.Prelude
+REF	Referee.ProperSubtrees	OfNat.ofNat	Init.Prelude
+REF	Referee.ProperSubtrees	instOfNatNat	Init.Prelude
+REF	Referee.ProperSubtrees	LT.lt	Init.Prelude
+REF	Referee.ProperSubtrees	instLTNat	Init.Prelude
+REF	Referee.ProperSubtrees	Sigma	Init.Core
+REF	Referee.ProperSubtrees	Subtype	Init.Prelude
+REF	Referee.ProperSubtrees	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.ProperSubtrees	Fin	Init.Prelude
+REF	Referee.ProperSubtrees	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.ProperSubtrees	Nonempty	Init.Prelude
+REF	Referee.ProperSubtrees	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.ProperSubtrees	Sigma.fst	Init.Core
+REF	Referee.ProperSubtrees	Subtype.val	Init.Prelude
+REF	Referee.ProperSubtrees	Sigma.snd	Init.Core
+REF	Referee.ProperSubtrees	Quot	Init.Prelude
+REF	Referee.ProperSubtrees	Quot.out	Mathlib.Data.Quot
+REF	Referee.ProperSubtrees	Eq	Init.Prelude
+REF	Referee.ProperSubtrees	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.ProperSubtrees	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.ProperSubtrees	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.ProperSubtrees	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.ProperSubtrees	ite	Init.Prelude
+REF	Referee.ProperSubtrees	SimpleGraph.degree	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.ProperSubtrees	Subtype.fintype	Mathlib.Data.Fintype.Sets
+REF	Referee.ProperSubtrees	Membership.mem	Init.Prelude
+REF	Referee.ProperSubtrees	Set	Mathlib.Data.Set.Defs
+REF	Referee.ProperSubtrees	Set.instMembership	Mathlib.Data.Set.Defs
+REF	Referee.ProperSubtrees	SimpleGraph.neighborSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.ProperSubtrees	SimpleGraph.neighborSet.memDecidable	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.ProperSubtrees	Classical.propDecidable	Init.Classical
+REF	Referee.ProperSubtrees	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.ProperSubtrees	instDecidableEqNat	Init.Prelude
+REF	Referee.ProperSubtrees	Fintype	Mathlib.Data.Fintype.Defs
+REF	Referee.ProperSubtrees	Fintype.card	Mathlib.Data.Fintype.Card
+REF	Referee.ProperSubtrees	SimpleGraph.map	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.ProperSubtrees	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.ProperSubtrees	Equiv	Mathlib.Logic.Equiv.Defs
+REF	Referee.ProperSubtrees	EquivLike.toFunLike	Mathlib.Basic.FunLike.Equiv
+REF	Referee.ProperSubtrees	Equiv.instEquivLike	Mathlib.Logic.Equiv.Defs
+REF	Referee.ProperSubtrees	Fintype.equivFin	Mathlib.Data.Fintype.EquivFin
+REF	Referee.ProperSubtrees	SimpleGraph.Iso.map	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.ProperSubtrees	Quot.mk	Init.Prelude
+REF	Referee.ProperSubtrees	Sigma.mk	Init.Core
+REF	Referee.ProperSubtrees	Subtype.mk	Init.Prelude
+REF	Referee.ProperSubtrees	Iff.mp	Init.Core
+REF	Referee.ProperSubtrees	SimpleGraph.Iso.isTree_iff	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.ProperSubtrees	Rat	Init.Data.Rat.Basic
+REF	Referee.ProperSubtrees	dite	Init.Prelude
+REF	Referee.ProperSubtrees	Not	Init.Prelude
+REF	Referee.ProperSubtrees	Rat.instOfNat	Init.Data.Rat.Basic
+REF	Referee.ProperSubtrees	Set.Elem	Mathlib.Data.Set.CoeSort
+REF	Referee.ProperSubtrees	SimpleGraph.induce	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.ProperSubtrees	Rat.addCommMonoid	Mathlib.Data.Rat.Defs
+REF	Referee.ProperSubtrees	Set.fintype	Mathlib.Data.Fintype.Powerset
+REF	Referee.ProperSubtrees	Subtype.property	Init.Prelude
+REF	Referee.ProperSubtrees	MvPowerSeries	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.ProperSubtrees	PNat	Mathlib.Data.PNat.Notation
+REF	Referee.ProperSubtrees	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.ProperSubtrees	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.ProperSubtrees	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.ProperSubtrees	Nat.cast	Init.Data.Cast
+REF	Referee.ProperSubtrees	Rat.instNatCast	Init.Data.Rat.Basic
+REF	Referee.ProperSubtrees	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.ProperSubtrees	And	Init.Prelude
+REF	Referee.ProperSubtrees	Ne	Init.Core
+REF	Referee.ProperSubtrees	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.ProperSubtrees	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.ProperSubtrees	Exists	Init.Core
+REF	Referee.ProperSubtrees	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.ProperSubtrees	Rat.semiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.ProperSubtrees	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.ProperSubtrees	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.ProperSubtrees	MvPowerSeries.instAddCommMonoid	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.ProperSubtrees	MvPowerSeries.instModule	Mathlib.RingTheory.MvPowerSeries.Basic
+REF	Referee.ProperSubtrees	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.ProperSubtrees	LinearMap.instFunLike	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.ProperSubtrees	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.ProperSubtrees	Iff	Init.Core
+REF	Referee.ProperSubtrees	Function.Injective	Init.Data.Function
+REF	Referee.ProperSubtrees	Module.finrank	Mathlib.LinearAlgebra.Dimension.Finrank
+REF	Referee.ProperSubtrees	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.ProperSubtrees	Pi.addCommMonoid	Mathlib.Algebra.Group.Pi.Basic
+REF	Referee.ProperSubtrees	Pi.Function.module	Mathlib.Algebra.Module.Pi
+REF	Referee.ProperSubtrees	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.ProperSubtrees	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.ProperSubtrees	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.ProperSubtrees	Submodule.addCommMonoid	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.ProperSubtrees	Submodule.module	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.ProperSubtrees	HSub.hSub	Init.Prelude
+REF	Referee.ProperSubtrees	instHSub	Init.Prelude
+REF	Referee.ProperSubtrees	instSubNat	Init.Prelude
+TYPE	Referee.ProperSubtrees	94	3718002938
+REF	Referee.Smith	Nat	Init.Prelude
+REF	Referee.Smith	LE.le	Init.Prelude
+REF	Referee.Smith	instLENat	Init.Prelude
+REF	Referee.Smith	OfNat.ofNat	Init.Prelude
+REF	Referee.Smith	instOfNatNat	Init.Prelude
+REF	Referee.Smith	Sigma	Init.Core
+REF	Referee.Smith	Subtype	Init.Prelude
+REF	Referee.Smith	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Smith	Fin	Init.Prelude
+REF	Referee.Smith	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+REF	Referee.Smith	Nonempty	Init.Prelude
+REF	Referee.Smith	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+REF	Referee.Smith	Sigma.fst	Init.Core
+REF	Referee.Smith	Subtype.val	Init.Prelude
+REF	Referee.Smith	Sigma.snd	Init.Core
+REF	Referee.Smith	Quot	Init.Prelude
+REF	Referee.Smith	Quot.out	Mathlib.Data.Quot
+REF	Referee.Smith	Eq	Init.Prelude
+REF	Referee.Smith	CommRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	Finsupp	Mathlib.Data.Finsupp.Defs
+REF	Referee.Smith	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+REF	Referee.Smith	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Smith	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Smith	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	Finsupp.module	Mathlib.Data.Finsupp.SMul
+REF	Referee.Smith	Semiring.toModule	Mathlib.Algebra.Module.Defs
+REF	Referee.Smith	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+REF	Referee.Smith	Set.ofPred	Mathlib.Data.Set.Defs
+REF	Referee.Smith	Exists	Init.Core
+REF	Referee.Smith	And	Init.Prelude
+REF	Referee.Smith	Finsupp.single	Mathlib.Data.Finsupp.Single
+REF	Referee.Smith	One.toOfNat1	Init.Data.Zero
+REF	Referee.Smith	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Smith	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+REF	Referee.Smith	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	Prod	Init.Prelude
+REF	Referee.Smith	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Smith	Rat	Init.Data.Rat.Basic
+REF	Referee.Smith	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+REF	Referee.Smith	Finset	Mathlib.Data.Finset.Defs
+REF	Referee.Smith	Sym2	Mathlib.Data.Sym.Sym2
+REF	Referee.Smith	Finset.filter	Mathlib.Data.Finset.Filter
+REF	Referee.Smith	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+REF	Referee.Smith	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+REF	Referee.Smith	SetLike.coe	Mathlib.Basic.SetLike.Basic
+REF	Referee.Smith	Finset.instSetLike	Mathlib.Data.Finset.Defs
+REF	Referee.Smith	Classical.propDecidable	Init.Classical
+REF	Referee.Smith	Finset.univ	Mathlib.Data.Fintype.Defs
+REF	Referee.Smith	Fin.fintype	Mathlib.Data.Fintype.Basic
+REF	Referee.Smith	Prod.mk	Init.Prelude
+REF	Referee.Smith	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Smith	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+REF	Referee.Smith	Finset.powerset	Mathlib.Data.Finset.Powerset
+REF	Referee.Smith	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+REF	Referee.Smith	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Smith	Sym2.instFintype	Mathlib.Data.Finset.Sym
+REF	Referee.Smith	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+REF	Referee.Smith	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+REF	Referee.Smith	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	Rat.commRing	Mathlib.Algebra.Ring.Rat
+REF	Referee.Smith	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Smith	Finset.erase	Mathlib.Data.Finset.Erase
+REF	Referee.Smith	Finset.decidableEq	Mathlib.Data.Finset.Defs
+REF	Referee.Smith	instDecidableEqFin	Init.Prelude
+REF	Referee.Smith	Finset.image	Mathlib.Data.Finset.Image
+REF	Referee.Smith	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+REF	Referee.Smith	Finset.card	Mathlib.Data.Finset.Card
+REF	Referee.Smith	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+REF	Referee.Smith	HSub.hSub	Init.Prelude
+REF	Referee.Smith	instHSub	Init.Prelude
+REF	Referee.Smith	instSubNat	Init.Prelude
+REF	Referee.Smith	HAdd.hAdd	Init.Prelude
+REF	Referee.Smith	instHAdd	Init.Prelude
+REF	Referee.Smith	instAddNat	Init.Prelude
+REF	Referee.Smith	Prod.fst	Init.Prelude
+REF	Referee.Smith	HMul.hMul	Init.Prelude
+REF	Referee.Smith	instHMul	Init.Prelude
+REF	Referee.Smith	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Smith	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+REF	Referee.Smith	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+REF	Referee.Smith	Prod.snd	Init.Prelude
+REF	Referee.Smith	AlgHom	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Smith	Polynomial	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Smith	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Smith	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+REF	Referee.Smith	Algebra.id	Mathlib.Algebra.Algebra.Defs
+REF	Referee.Smith	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+REF	Referee.Smith	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+REF	Referee.Smith	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Smith	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Smith	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Smith	HPow.hPow	Init.Prelude
+REF	Referee.Smith	instHPow	Init.Prelude
+REF	Referee.Smith	NPow.toPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Smith	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+REF	Referee.Smith	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+REF	Referee.Smith	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	Finset.range	Mathlib.Data.Finset.Range
+REF	Referee.Smith	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+REF	Referee.Smith	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+REF	Referee.Smith	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+REF	Referee.Smith	dite	Init.Prelude
+REF	Referee.Smith	Quot.mk	Init.Prelude
+REF	Referee.Smith	Exists.choose	Init.Classical
+REF	Referee.Smith	Not	Init.Prelude
+REF	Referee.Smith	Zero.toOfNat0	Init.Data.Zero
+REF	Referee.Smith	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Smith	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+REF	Referee.Smith	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+REF	Referee.Smith	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+REF	Referee.Smith	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+REF	Referee.Smith	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+REF	Referee.Smith	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.Smith	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+REF	Referee.Smith	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+REF	Referee.Smith	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+REF	Referee.Smith	Min.min	Init.Prelude
+REF	Referee.Smith	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+REF	Referee.Smith	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+REF	Referee.Smith	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+REF	Referee.Smith	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+REF	Referee.Smith	Int	Init.Data.Int.Basic
+REF	Referee.Smith	ite	Init.Prelude
+REF	Referee.Smith	instDecidableEqNat	Init.Prelude
+REF	Referee.Smith	instOfNat	Init.Data.Int.Basic
+REF	Referee.Smith	Int.instSub	Init.Data.Int.Basic
+REF	Referee.Smith	Int.instAdd	Init.Data.Int.Basic
+REF	Referee.Smith	Nat.cast	Init.Data.Cast
+REF	Referee.Smith	instNatCastInt	Init.Data.Int.Basic
+REF	Referee.Smith	HMod.hMod	Init.Prelude
+REF	Referee.Smith	instHMod	Init.Prelude
+REF	Referee.Smith	Nat.instMod	Init.Prelude
+REF	Referee.Smith	HDiv.hDiv	Init.Prelude
+REF	Referee.Smith	instHDiv	Init.Prelude
+REF	Referee.Smith	Nat.instDiv	Init.Prelude
+REF	Referee.Smith	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+REF	Referee.Smith	Int.instSemiring	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.Smith	Int.instCommRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.Smith	Membership.mem	Init.Prelude
+REF	Referee.Smith	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+REF	Referee.Smith	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Smith	Int.instAddCommMonoid	Mathlib.Algebra.Group.Int.Defs
+REF	Referee.Smith	Submodule.addCommMonoid	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Smith	AddCommGroup.toIntModule	Mathlib.Algebra.Module.NatInt
+REF	Referee.Smith	Finsupp.instAddCommGroup	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Smith	Int.instAddCommGroup	Mathlib.Algebra.Group.Int.Defs
+REF	Referee.Smith	Submodule.addCommGroup	Mathlib.Algebra.Module.Submodule.Defs
+REF	Referee.Smith	Int.instRing	Mathlib.Algebra.Ring.Int.Defs
+REF	Referee.Smith	LinearMap.instFunLike	Mathlib.Algebra.Module.LinearMap.Defs
+REF	Referee.Smith	Iff	Init.Core
+REF	Referee.Smith	Ne	Init.Core
+REF	Referee.Smith	HSMul.hSMul	Init.Prelude
+REF	Referee.Smith	instHSMul	Init.Prelude
+REF	Referee.Smith	Finsupp.instIntSMul	Mathlib.Algebra.Group.Finsupp
+REF	Referee.Smith	Int.instAddGroup	Mathlib.Algebra.Group.Int.Defs
+REF	Referee.Smith	Module.Basis	Mathlib.LinearAlgebra.Basis.Defs
+REF	Referee.Smith	Module.Basis.instFunLike	Mathlib.LinearAlgebra.Basis.Defs
+REF	Referee.Smith	Or	Init.Prelude
+REF	Referee.Smith	Int.natAbs	Init.Data.Int.Basic
+REF	Referee.Smith	Int.toNat	Init.Data.Int.Basic
+TYPE	Referee.Smith	174	1812338915
+CONST	Finsupp.instIntSMul	Mathlib.Algebra.Group.Finsupp
+CONST	Int.instAddCommGroup	Mathlib.Algebra.Group.Int.Defs
+CONST	Rat.addCommMonoid	Mathlib.Data.Rat.Defs
+CONST	SimpleGraph.deleteEdges	Mathlib.Combinatorics.SimpleGraph.DeleteEdges
+CONST	Finsupp.instAddZeroClass	Mathlib.Algebra.Group.Finsupp
+CONST	Finsupp.instFunLike	Mathlib.Data.Finsupp.Defs
+CONST	Rat.instOfNat	Init.Data.Rat.Basic
+CONST	Int.cast	Init.Data.Int.Basic
+CONST	Pi.Function.module	Mathlib.Algebra.Module.Pi
+CONST	Polynomial.C	Mathlib.Algebra.Polynomial.Basic
+CONST	Finsupp.smulZeroClass	Mathlib.Data.Finsupp.SMulWithZero
+CONST	Int.instAddCommMonoid	Mathlib.Algebra.Group.Int.Defs
+CONST	Submodule	Mathlib.Algebra.Module.Submodule.Defs
+CONST	instNeZeroNatHAdd_1	Init.Data.NeZero
+CONST	IsDomain	Mathlib.Algebra.Ring.Defs
+CONST	Derivation.toLinearMap	Mathlib.RingTheory.Derivation.Basic
+CONST	Submodule.Quotient.instZeroQuotient	Mathlib.LinearAlgebra.Quotient.Defs
+CONST	RingHomSurjective.ids	Mathlib.Algebra.Ring.CompTypeclasses
+CONST	Submodule.Quotient.addCommMonoid	Mathlib.LinearAlgebra.Quotient.Defs
+CONST	Nat.instMulZeroClass	Mathlib.Algebra.GroupWithZero.Nat
+CONST	AddMonoidAlgebra.semiring	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	Submodule.addSubmonoidClass	Mathlib.Algebra.Module.Submodule.Defs
+CONST	CommRing	Mathlib.Algebra.Ring.Defs
+CONST	instHSMul	Init.Prelude
+CONST	MvPolynomial.weightedHomogeneousSubmodule	Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+CONST	Dvd.dvd	Init.Prelude
+CONST	Nat.choose	Mathlib.Data.Nat.Choose.Basic
+CONST	Lattice.toSemilatticeSup	Mathlib.Order.Defs.Lattice
+CONST	MvPowerSeries.instZero	Mathlib.RingTheory.MvPowerSeries.Basic
+CONST	instHDiv	Init.Prelude
+CONST	NonUnitalCommRing.toNonUnitalNonAssocCommRing	Mathlib.Algebra.Ring.Defs
+CONST	Semiring.toModule	Mathlib.Algebra.Module.Defs
+CONST	Pi.addCommMonoid	Mathlib.Algebra.Group.Pi.Basic
+CONST	Equiv.instEquivLike	Mathlib.Logic.Equiv.Defs
+CONST	Finsupp.module	Mathlib.Data.Finsupp.SMul
+CONST	HMul.hMul	Init.Prelude
+CONST	IsScalarTower.right	Mathlib.Algebra.Algebra.Defs
+CONST	CommRing.toNonUnitalCommRing	Mathlib.Algebra.Ring.Defs
+CONST	Finset.univ	Mathlib.Data.Fintype.Defs
+CONST	MvPolynomial.aeval	Mathlib.Algebra.MvPolynomial.Eval
+CONST	Quot.out	Mathlib.Data.Quot
+CONST	SimpleGraph.Iso	Mathlib.Combinatorics.SimpleGraph.Maps
+CONST	AddGroupWithOne.toAddGroup	Mathlib.Data.Int.Cast.Defs
+CONST	AddMonoidAlgebra.commRing	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	CommSemiring.toSemiring	Mathlib.Algebra.Ring.Defs
+CONST	AddSubmonoidClass.toAddZeroClass	Mathlib.Algebra.Group.Submonoid.Defs
+CONST	Set.ofPred	Mathlib.Data.Set.Defs
+CONST	Ideal.Quotient.mk	Mathlib.RingTheory.Ideal.Quotient.Defs
+CONST	SimpleGraph.Iso.isTree_iff	Mathlib.Combinatorics.SimpleGraph.Acyclic
+CONST	AddCommGroup.toAddCommMonoid	Mathlib.Algebra.Group.Defs
+CONST	AlgHom	Mathlib.Algebra.Algebra.Hom
+CONST	Int.cast_zero	Mathlib.Data.Int.Cast.Basic
+CONST	Finset	Mathlib.Data.Finset.Defs
+CONST	Nat.instMonoid	Mathlib.Algebra.Group.Nat.Defs
+CONST	Submodule.addCommMonoid	Mathlib.Algebra.Module.Submodule.Defs
+CONST	SimpleGraph.Adj	Mathlib.Combinatorics.SimpleGraph.Basic
+CONST	Submodule.completeLattice	Mathlib.Algebra.Module.Submodule.Lattice
+CONST	AlgHom.funLike	Mathlib.Algebra.Algebra.Hom
+CONST	AddMonoid.toAddZeroClass	Mathlib.Algebra.Group.Monoid
+CONST	AddMonoidAlgebra.algebra	Mathlib.Algebra.MonoidAlgebra.Basic
+CONST	SimpleGraph.fintypeEdgeSet	Mathlib.Combinatorics.SimpleGraph.Basic
+CONST	Rat	Init.Data.Rat.Basic
+CONST	PartialOrder.toPreorder	Mathlib.Order.Defs.PartialOrder
+CONST	instDecidableEqFin	Init.Prelude
+CONST	Nat.instAtLeastTwoHAddOfNat	Mathlib.Data.Nat.Init
+CONST	semigroupDvd	Mathlib.Algebra.Divisibility.Basic
+CONST	ZMod.decidableEq	Mathlib.Data.ZMod.Defs
+CONST	LinearMap.ker	Mathlib.Algebra.Module.Submodule.Ker
+CONST	AddGroupWithOne.toAddMonoidWithOne	Mathlib.Data.Int.Cast.Defs
+CONST	SimpleGraph.Iso.map	Mathlib.Combinatorics.SimpleGraph.Maps
+CONST	LinearMap.instFunLike	Mathlib.Algebra.Module.LinearMap.Defs
+CONST	HSub.hSub	Init.Prelude
+CONST	Finsupp.instAddMonoid	Mathlib.Algebra.Group.Finsupp
+CONST	MvPolynomial.X	Mathlib.Algebra.MvPolynomial.Basic
+CONST	NonUnitalNonAssocSemiring.toDistribSMul	Mathlib.GroupTheory.GroupAction.Ring
+CONST	AddMonoidAlgebra.commSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	IsUnit	Mathlib.Algebra.Group.Units.Defs
+CONST	Classical.propDecidable	Init.Classical
+CONST	Preorder.toLE	Mathlib.Order.Defs.PartialOrder
+CONST	Nat.instAddMonoid	Mathlib.Algebra.Group.Nat.Defs
+CONST	MvPowerSeries	Mathlib.RingTheory.MvPowerSeries.Basic
+CONST	RingHom	Mathlib.Algebra.Ring.Hom.Defs
+CONST	Rat.commSemiring	Mathlib.Algebra.Ring.Rat
+CONST	Finsupp.support	Mathlib.Data.Finsupp.Defs
+CONST	Option.some	Init.Prelude
+CONST	Algebra.toSMul	Mathlib.Algebra.Algebra.Defs
+CONST	Submodule.hasQuotient	Mathlib.LinearAlgebra.Quotient.Defs
+CONST	SimpleGraph.IsTree	Mathlib.Combinatorics.SimpleGraph.Acyclic
+CONST	Membership.mem	Init.Prelude
+CONST	SimpleGraph.neighborSet	Mathlib.Combinatorics.SimpleGraph.Basic
+CONST	Exists	Init.Core
+CONST	Field.toDivisionRing	Mathlib.Algebra.Field.Defs
+CONST	Subtype.fintype	Mathlib.Data.Fintype.Sets
+CONST	SemigroupWithZero.toSemigroup	Mathlib.Algebra.GroupWithZero.Defs
+CONST	CompleteLattice.toConditionallyCompleteLattice	Mathlib.Order.ConditionallyCompleteLattice.Basic
+CONST	AddZeroClass.toAddZero	Mathlib.Algebra.Group.Monoid
+CONST	SemilatticeSup.toMax	Mathlib.Order.Defs.Lattice
+CONST	Set.Elem	Mathlib.Data.Set.CoeSort
+CONST	Algebra.id	Mathlib.Algebra.Algebra.Defs
+CONST	Fintype.card	Mathlib.Data.Fintype.Card
+CONST	Set.instSingletonSet	Mathlib.Data.Set.Defs
+CONST	Rat.instIntCast	Init.Data.Rat.Basic
+CONST	AddMonoidAlgebra.coeff	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	Fin.instOfNat	Init.Data.Fin.Basic
+CONST	Equiv	Mathlib.Logic.Equiv.Defs
+CONST	Subtype	Init.Prelude
+CONST	Distrib.toAdd	Mathlib.Algebra.Ring.Defs
+CONST	HDiv.hDiv	Init.Prelude
+CONST	Nat.instMod	Init.Prelude
+CONST	Nat.card	Mathlib.SetTheory.Cardinal.Finite
+CONST	NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+CONST	DistribSMul.toSMulZeroClass	Mathlib.Algebra.GroupWithZero.Action.Defs
+CONST	instDecidableEqBool	Init.Prelude
+CONST	instHMod	Init.Prelude
+CONST	Pi.instZero	Mathlib.Algebra.Notation.Pi.Defs
+CONST	Prod.mk	Init.Prelude
+CONST	AddMonoidWithOne.toNatCast	Mathlib.Data.Nat.Cast.Defs
+CONST	instSubNat	Init.Prelude
+CONST	Rat.instDivisionRing	Mathlib.Algebra.Field.Rat
+CONST	Ne	Init.Core
+CONST	Sigma.fst	Init.Core
+CONST	DivisionRing.toRing	Mathlib.Algebra.Field.Defs
+CONST	Submodule.instPartialOrder	Mathlib.Algebra.Module.Submodule.Defs
+CONST	SubtractionMonoid.toSubNegZeroMonoid	Mathlib.Algebra.Group.Basic
+CONST	instOfNatNat	Init.Prelude
+CONST	Int	Init.Data.Int.Basic
+CONST	Int.instAddMonoid	Mathlib.Algebra.Group.Int.Defs
+CONST	MvPowerSeries.instModule	Mathlib.RingTheory.MvPowerSeries.Basic
+CONST	AddGroupWithOne.toIntCast	Mathlib.Data.Int.Cast.Defs
+CONST	Finset.decidableEq	Mathlib.Data.Finset.Defs
+CONST	Submodule.module	Mathlib.Algebra.Module.Submodule.Defs
+CONST	LE.le	Init.Prelude
+CONST	NonUnitalSemiring.toSemigroupWithZero	Mathlib.Algebra.Ring.Defs
+CONST	Module.Basis.instFunLike	Mathlib.LinearAlgebra.Basis.Defs
+CONST	Submodule.Quotient.module	Mathlib.LinearAlgebra.Quotient.Defs
+CONST	instLENat	Init.Prelude
+CONST	AddMonoidAlgebra.ring	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	Ideal	Mathlib.RingTheory.Ideal.Defs
+CONST	Fin.val	Init.Prelude
+CONST	SubtractionCommMonoid.toSubtractionMonoid	Mathlib.Algebra.Group.DivInvMonoid
+CONST	Nat.cast	Init.Data.Cast
+CONST	Field.toSemifield	Mathlib.Algebra.Field.Defs
+CONST	ZMod	Mathlib.Data.ZMod.Defs
+CONST	LinearMap	Mathlib.Algebra.Module.LinearMap.Defs
+CONST	Field.toCommRing	Mathlib.Algebra.Field.Defs
+CONST	Prod.fst	Init.Prelude
+CONST	Polynomial	Mathlib.Algebra.Polynomial.Basic
+CONST	NPow.toPow	Mathlib.Algebra.Group.Monoid
+CONST	dite	Init.Prelude
+CONST	Fin.fintype	Mathlib.Data.Fintype.Basic
+CONST	MvPowerSeries.instAddCommMonoid	Mathlib.RingTheory.MvPowerSeries.Basic
+CONST	List.cons	Init.Prelude
+CONST	Fintype.equivFin	Mathlib.Data.Fintype.EquivFin
+CONST	instDistribOfSemiring	Mathlib.Algebra.Ring.Defs
+CONST	Finsupp.instAddCommMonoid	Mathlib.Algebra.Group.Finsupp
+CONST	Finset.prod	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+CONST	Subtype.mk	Init.Prelude
+CONST	SimpleGraph.edgeFinset	Mathlib.Combinatorics.SimpleGraph.Finite
+CONST	SimpleGraph	Mathlib.Combinatorics.SimpleGraph.Basic
+CONST	NonUnitalCommSemiring.toNonUnitalSemiring	Mathlib.Algebra.Ring.Defs
+CONST	Finset.range	Mathlib.Data.Finset.Range
+CONST	SubNegMonoid.toSub	Mathlib.Algebra.Group.DivInvMonoid
+CONST	Int.instLTInt	Init.Data.Int.Basic
+CONST	AddMonoidWithOne.toOne	Mathlib.Data.Nat.Cast.Defs
+CONST	AddMonoidAlgebra.instMul	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	Bool.true	Init.Prelude
+CONST	HasQuotient.Quotient	Mathlib.Algebra.Quotient
+CONST	Option.none	Init.Prelude
+CONST	Ideal.Quotient.ring	Mathlib.RingTheory.Ideal.Quotient.Defs
+CONST	instHAppendOfAppend	Init.Prelude
+CONST	List	Init.Prelude
+CONST	instHAdd	Init.Prelude
+CONST	Finsupp.instAdd	Mathlib.Algebra.Group.Finsupp
+CONST	HMod.hMod	Init.Prelude
+CONST	And	Init.Prelude
+CONST	Module.Basis	Mathlib.LinearAlgebra.Basis.Defs
+CONST	ZMod.instField	Mathlib.Algebra.Field.ZMod
+CONST	Ideal.instIsTwoSided_1	Mathlib.RingTheory.Ideal.Defs
+CONST	CommRing.toCommSemiring	Mathlib.Algebra.Ring.Defs
+CONST	Iff	Init.Core
+CONST	Pi.instAdd	Mathlib.Algebra.Notation.Pi.Defs
+CONST	RingHom.instFunLike	Mathlib.Algebra.Ring.Hom.Defs
+CONST	instHSub	Init.Prelude
+CONST	Fintype	Mathlib.Data.Fintype.Defs
+CONST	AddGroup.toSubNegMonoid	Mathlib.Algebra.Group.Defs
+CONST	SetLike.coe	Mathlib.Basic.SetLike.Basic
+CONST	HPow.hPow	Init.Prelude
+CONST	Int.instCommRing	Mathlib.Algebra.Ring.Int.Defs
+CONST	Submodule.comap	Mathlib.Algebra.Module.Submodule.Map
+CONST	instOfNat	Init.Data.Int.Basic
+CONST	Finset.instSetLike	Mathlib.Data.Finset.Defs
+CONST	HAdd.hAdd	Init.Prelude
+CONST	Ideal.instHasQuotient	Mathlib.RingTheory.Ideal.Quotient.Defs
+CONST	NonUnitalCommRing.toNonUnitalCommSemiring	Mathlib.Algebra.Ring.Defs
+CONST	Nat.instNeZeroSucc	Init.Data.Nat.Basic
+CONST	Max.max	Init.Prelude
+CONST	Sym2.instFintype	Mathlib.Data.Finset.Sym
+CONST	Pi.addZeroClass	Mathlib.Algebra.Group.Pi.Basic
+CONST	AddMonoidAlgebra.zero	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	Submodule.addCommGroup	Mathlib.Algebra.Module.Submodule.Defs
+CONST	Nat.fact_prime_two	Mathlib.Data.Nat.Prime.Defs
+CONST	Ring.toAddCommGroup	Mathlib.Algebra.Ring.Defs
+CONST	AddMonoidAlgebra.instAddCommMonoid	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	RelIso.instFunLike	Mathlib.Order.RelIso.Basic
+CONST	Nat.Partition	Mathlib.Combinatorics.Enumerative.Partition.Basic
+CONST	Int.instRing	Mathlib.Algebra.Ring.Int.Defs
+CONST	Nat	Init.Prelude
+CONST	RingHomInvPair.ids	Mathlib.Algebra.Ring.CompTypeclasses
+CONST	Submodule.instMin	Mathlib.Algebra.Module.Submodule.Lattice
+CONST	Submodule.setLike	Mathlib.Algebra.Module.Submodule.Defs
+CONST	NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing	Mathlib.Algebra.Ring.Defs
+CONST	LT.lt	Init.Prelude
+CONST	LinearEquiv	Mathlib.Algebra.Module.Equiv.Defs
+CONST	MvPolynomial.mkDerivation	Mathlib.Algebra.MvPolynomial.Derivation
+CONST	Int.natAbs	Init.Data.Int.Basic
+CONST	MvPolynomial	Mathlib.Algebra.MvPolynomial.Basic
+CONST	Nat.instDiv	Init.Prelude
+CONST	Semiring.toMonoid	Mathlib.Algebra.Ring.Defs
+CONST	List.reverse	Init.Data.List.Basic
+CONST	Submodule.span	Mathlib.LinearAlgebra.Span.Defs
+CONST	Set.fintype	Mathlib.Data.Fintype.Powerset
+CONST	Iff.mp	Init.Core
+CONST	AddCommGroup.toIntModule	Mathlib.Algebra.Module.NatInt
+CONST	Submodule.subtype	Mathlib.Algebra.Module.Submodule.LinearMap
+CONST	Finset.card	Mathlib.Data.Finset.Card
+CONST	Bool	Init.Prelude
+CONST	Int.instAdd	Init.Data.Int.Basic
+CONST	Int.instAddGroup	Mathlib.Algebra.Group.Int.Defs
+CONST	One.toOfNat1	Init.Data.Zero
+CONST	AddEquiv	Mathlib.Algebra.Group.Equiv.Defs
+CONST	Nonempty	Init.Prelude
+CONST	instAddNat	Init.Prelude
+CONST	Finset.powerset	Mathlib.Data.Finset.Powerset
+CONST	Nat.instAddCommMonoid	Mathlib.Algebra.Group.Nat.Defs
+CONST	Zero.toOfNat0	Init.Data.Zero
+CONST	MvPolynomial.IsWeightedHomogeneous	Mathlib.RingTheory.MvPolynomial.WeightedHomogeneous
+CONST	HSMul.hSMul	Init.Prelude
+CONST	Int.instSub	Init.Data.Int.Basic
+CONST	Ideal.span	Mathlib.RingTheory.Ideal.Span
+CONST	SimpleGraph.induce	Mathlib.Combinatorics.SimpleGraph.Maps
+CONST	SMulZeroClass.toSMul	Mathlib.Algebra.GroupWithZero.Action.Defs
+CONST	AddMonoidAlgebra.nonAssocSemiring	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	Int.toNat	Init.Data.Int.Basic
+CONST	AddCommMonoid.toAddMonoid	Mathlib.Algebra.Group.Monoid
+CONST	Exists.choose	Init.Classical
+CONST	Finsupp.instAddCommGroup	Mathlib.Algebra.Group.Finsupp
+CONST	instDecidableEqNat	Init.Prelude
+CONST	Semifield.toCommSemiring	Mathlib.Algebra.Field.Defs
+CONST	Or	Init.Prelude
+CONST	AddCommSemigroup.toAddCommMagma	Mathlib.Algebra.Group.Semigroup
+CONST	instNatCastInt	Init.Data.Int.Basic
+CONST	Sigma.mk	Init.Core
+CONST	instHPow	Init.Prelude
+CONST	Quot	Init.Prelude
+CONST	Set.range	Mathlib.Data.Set.Operations
+CONST	Function.Injective	Init.Data.Function
+CONST	AddMonoidWithOne.toAddMonoid	Mathlib.Data.Nat.Cast.Defs
+CONST	ConditionallyCompleteLattice.toLattice	Mathlib.Order.ConditionallyCompleteLattice.Defs
+CONST	instLTNat	Init.Prelude
+CONST	SimpleGraph.neighborSet.memDecidable	Mathlib.Combinatorics.SimpleGraph.Basic
+CONST	CommRing.toRing	Mathlib.Algebra.Ring.Defs
+CONST	Submodule.map	Mathlib.Algebra.Module.Submodule.Map
+CONST	List.instAppend	Init.Data.List.Basic
+CONST	AddCommGroup.toDivisionAddCommMonoid	Mathlib.Algebra.Group.Defs
+CONST	CommRing.toCommMonoid	Mathlib.Algebra.Ring.Defs
+CONST	AddMonoidHom	Mathlib.Algebra.Group.Hom.Defs
+CONST	Finsupp.mapRange	Mathlib.Data.Finsupp.Defs
+CONST	Finsupp.instZero	Mathlib.Data.Finsupp.Defs
+CONST	Prod	Init.Prelude
+CONST	SimpleGraph.degree	Mathlib.Combinatorics.SimpleGraph.Finite
+CONST	Singleton.singleton	Init.Core
+CONST	AddMonoidHom.instFunLike	Mathlib.Algebra.Group.Hom.Defs
+CONST	OfNat.ofNat	Init.Prelude
+CONST	AddCommMonoid.toAddCommSemigroup	Mathlib.Algebra.Group.Monoid
+CONST	Finsupp.linearCombination	Mathlib.LinearAlgebra.Finsupp.LinearCombination
+CONST	Finset.erase	Mathlib.Data.Finset.Erase
+CONST	Bool.false	Init.Prelude
+CONST	Sigma.snd	Init.Core
+CONST	Fin	Init.Prelude
+CONST	Subtype.val	Init.Prelude
+CONST	Polynomial.X	Mathlib.Algebra.Polynomial.Basic
+CONST	Finset.filter	Mathlib.Data.Finset.Filter
+CONST	RingHom.id	Mathlib.Algebra.Ring.Hom.Defs
+CONST	List.foldr	Init.Data.List.Basic
+CONST	Semiring.toNonAssocSemiring	Mathlib.Algebra.Ring.Defs
+CONST	Ring.toSemiring	Mathlib.Algebra.Ring.Defs
+CONST	Nat.succ	Init.Prelude
+CONST	Eq	Init.Prelude
+CONST	Set.instMembership	Mathlib.Data.Set.Defs
+CONST	Field	Mathlib.Algebra.Field.Defs
+CONST	Prod.snd	Init.Prelude
+CONST	List.length	Init.Prelude
+CONST	DFunLike.coe	Mathlib.Basic.FunLike.Basic
+CONST	Finset.image	Mathlib.Data.Finset.Image
+CONST	Sym2	Mathlib.Data.Sym.Sym2
+CONST	Rat.semiring	Mathlib.Algebra.Ring.Rat
+CONST	Semiring.toAddCommMonoid	Mathlib.Algebra.Ring.Defs
+CONST	Ring.toAddGroupWithOne	Mathlib.Algebra.Ring.Defs
+CONST	instOfNatAtLeastTwo	Mathlib.Data.Nat.Cast.Defs
+CONST	Not	Init.Prelude
+CONST	Monoid.toNPow	Mathlib.Algebra.Group.Monoid
+CONST	SetLike.instMembership	Mathlib.Basic.SetLike.Basic
+CONST	HAppend.hAppend	Init.Prelude
+CONST	Finset.sum	Mathlib.Algebra.BigOperators.Group.Finset.Defs
+CONST	Finsupp	Mathlib.Data.Finsupp.Defs
+CONST	Rat.commRing	Mathlib.Algebra.Ring.Rat
+CONST	Sigma	Init.Core
+CONST	Min.min	Init.Prelude
+CONST	Module.finrank	Mathlib.LinearAlgebra.Dimension.Finrank
+CONST	Ideal.instHasQuotient_1	Mathlib.RingTheory.Ideal.Quotient.Defs
+CONST	Finsupp.instSub	Mathlib.Algebra.Group.Finsupp
+CONST	Int.instLEInt	Init.Data.Int.Basic
+CONST	SimpleGraph.map	Mathlib.Combinatorics.SimpleGraph.Maps
+CONST	Rat.instNatCast	Init.Data.Rat.Basic
+CONST	SimpleGraph.Reachable	Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected
+CONST	MulZeroClass.toZero	Mathlib.Algebra.GroupWithZero.Defs
+CONST	AddCommMagma.toAdd	Mathlib.Algebra.Group.Semigroup
+CONST	EquivLike.toFunLike	Mathlib.Basic.FunLike.Equiv
+CONST	Subtype.property	Init.Prelude
+CONST	AddMonoidAlgebra.instModule	Mathlib.Algebra.MonoidAlgebra.Module
+CONST	Int.instSemiring	Mathlib.Algebra.Ring.Int.Defs
+CONST	Quot.mk	Init.Prelude
+CONST	instMulZeroClassOfSemiring	Mathlib.Algebra.Ring.Defs
+CONST	AddMonoidAlgebra.addCommGroup	Mathlib.Algebra.MonoidAlgebra.Defs
+CONST	instHMul	Init.Prelude
+CONST	List.nil	Init.Prelude
+CONST	Option	Init.Prelude
+CONST	Finsupp.single	Mathlib.Data.Finsupp.Single
+CONST	PNat	Mathlib.Data.PNat.Notation
+CONST	ite	Init.Prelude
+CONST	Set	Mathlib.Data.Set.Defs
+PASS statements=19 direct=331 recursive=11287 projectConstants=0

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Please cite the versioned preprint when using its results, proofs or verification code."
+type: software
+title: "Six-term relations for the chromatic symmetric functions of trees"
+authors:
+  - family-names: Yan
+    given-names: Shuhao
+    affiliation: "Nankai University, Tianjin, China"
+    orcid: "https://orcid.org/0009-0002-6707-6889"
+    email: "topaace@gmail.com"
+contact:
+  - family-names: Yan
+    given-names: Shuhao
+    affiliation: "Nankai University, Tianjin, China"
+    orcid: "https://orcid.org/0009-0002-6707-6889"
+    email: "2612088@mail.nankai.edu.cn"
+version: "v1.0.0"
+# Date of the local preprint edition.
+date-released: "2026-12-30"
+# Planned repository. The address is a placeholder pending publication.
+repository-code: "https://github.com/top-ace/stanley-tree-six-term"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - chromatic symmetric functions
+  - trees
+  - integral relations
+  - Smith normal form
+  - subtree counts
+  - Lean 4
+preferred-citation:
+  type: generic
+  title: "Six-term relations for the chromatic symmetric functions of trees"
+  authors:
+    - family-names: Yan
+      given-names: Shuhao
+      affiliation: "Nankai University, Tianjin, China"
+      orcid: "https://orcid.org/0009-0002-6707-6889"
+  year: 2026
+  month: 12
+  version: "v1.0.0"

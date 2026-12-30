@@ -1,0 +1,21 @@
+PASS propositions with only standard imports 19
+CHECKED Referee.GraphNames
+CHECKED Referee.RootProduct
+CHECKED Referee.NewParent
+CHECKED Referee.Presentation
+CHECKED Referee.OverFields
+CHECKED Referee.OrdinaryCSF
+CHECKED Referee.FreeCokernel
+CHECKED Referee.CutRank
+CHECKED Referee.Index
+CHECKED Referee.Smith
+CHECKED Referee.Membership
+CHECKED Referee.ProperSubtrees
+CHECKED Referee.CoefficientChange
+CHECKED Referee.UniformTests
+CHECKED Referee.TestMinimum
+CHECKED Referee.WholeTree
+CHECKED Referee.WordBasis
+CHECKED Referee.RowMinimum
+CHECKED Referee.CaterpillarSupport
+PASS original proofs at independently elaborated types 19

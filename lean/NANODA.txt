@@ -1,0 +1,10 @@
+leanexport SHA256 8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5
+nanoda_bin SHA256 8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+Export SHA256 e5d8c06471372f9d7bfc3bf73ff13118a2e2c7ae8eae6b0f5e9b8f6e1cf24c3b
+Axioms ['Classical.choice', 'Quot.sound', 'propext']
+By declaration kind [('axiom', 3), ('ctors', 702), ('def', 7128), ('opaque', 2), ('quot', 4), ('recs', 624), ('thm', 21074), ('types', 622)]
+PASS declarations 2729 theorems 2144 including all referee roots 19
+Nanoda exit 0 stdout '' stderr ''
+Negative control exit 1 unpermitted axiom "Classical.choice"
+PASS complete project export and external replay
