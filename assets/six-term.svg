@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="252" viewBox="0 0 930 252" role="img" aria-label="The six-term local tree relation R(a,b,c) decomposed into three signed path-swap pairs.">
+<title>The six-term local tree relation R(a,b,c) decomposed into three signed path-swap pairs</title>
+<rect width="930" height="252" rx="14" fill="#f1f5f9"/>
+
+<!-- Card 1: +[c,a,b] - [a,c,b] -->
+<g transform="translate(10 10)">
+  <rect width="296" height="232" rx="10" fill="#ffffff"/>
+  <rect x="18" y="16" width="26" height="26" rx="7" fill="#153c59"/>
+  <text x="31" y="34" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-weight="bold" fill="#ffffff">I</text>
+  <text x="54" y="34" font-family="Arial,DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#153c59">Swap left pair</text>
+
+  <!-- Row 1: +[c,a,b] -->
+  <text x="24" y="92" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#13714f">+</text>
+  <line x1="66" y1="86" x2="148" y2="86" stroke="#628496" stroke-width="3"/>
+  <line x1="148" y1="86" x2="230" y2="86" stroke="#628496" stroke-width="3"/>
+  <circle cx="66" cy="86" r="16" fill="#d67a24"/>
+  <text x="66" y="91" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">c</text>
+  <circle cx="148" cy="86" r="16" fill="#153c59"/>
+  <text x="148" y="91" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">a</text>
+  <circle cx="230" cy="86" r="16" fill="#147969"/>
+  <text x="230" y="91" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">b</text>
+
+  <!-- Row 2: -[a,c,b] -->
+  <text x="24" y="160" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#ad4551">−</text>
+  <line x1="66" y1="154" x2="148" y2="154" stroke="#628496" stroke-width="3"/>
+  <line x1="148" y1="154" x2="230" y2="154" stroke="#628496" stroke-width="3"/>
+  <circle cx="66" cy="154" r="16" fill="#153c59"/>
+  <text x="66" y="159" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">a</text>
+  <circle cx="148" cy="154" r="16" fill="#d67a24"/>
+  <text x="148" y="159" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">c</text>
+  <circle cx="230" cy="154" r="16" fill="#147969"/>
+  <text x="230" y="159" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">b</text>
+
+  <text x="148" y="210" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="14" fill="#31546d">[c, a, b] − [a, c, b]</text>
+</g>
+
+<!-- Card 2: -[c,ι,ab] + [ι,c,ab] -->
+<g transform="translate(317 10)">
+  <rect width="296" height="232" rx="10" fill="#ffffff"/>
+  <rect x="18" y="16" width="26" height="26" rx="7" fill="#153c59"/>
+  <text x="31" y="34" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-weight="bold" fill="#ffffff">II</text>
+  <text x="54" y="34" font-family="Arial,DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#153c59">Merge a, b on right</text>
+
+  <!-- Row 1: -[c,ι,ab] -->
+  <text x="24" y="92" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#ad4551">−</text>
+  <line x1="66" y1="86" x2="148" y2="86" stroke="#628496" stroke-width="3"/>
+  <line x1="148" y1="86" x2="230" y2="86" stroke="#628496" stroke-width="3"/>
+  <circle cx="66" cy="86" r="16" fill="#d67a24"/>
+  <text x="66" y="91" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">c</text>
+  <circle cx="148" cy="86" r="11" fill="#ffffff" stroke="#628496" stroke-width="2.5"/>
+  <text x="148" y="90" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="13" font-style="italic" fill="#31546d">ι</text>
+  <rect x="208" y="70" width="44" height="32" rx="16" fill="#1d5f66"/>
+  <text x="230" y="91" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="14" font-style="italic" fill="#ffffff">ab</text>
+
+  <!-- Row 2: +[ι,c,ab] -->
+  <text x="24" y="160" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#13714f">+</text>
+  <line x1="66" y1="154" x2="148" y2="154" stroke="#628496" stroke-width="3"/>
+  <line x1="148" y1="154" x2="230" y2="154" stroke="#628496" stroke-width="3"/>
+  <circle cx="66" cy="154" r="11" fill="#ffffff" stroke="#628496" stroke-width="2.5"/>
+  <text x="66" y="158" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="13" font-style="italic" fill="#31546d">ι</text>
+  <circle cx="148" cy="154" r="16" fill="#d67a24"/>
+  <text x="148" y="159" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">c</text>
+  <rect x="208" y="138" width="44" height="32" rx="16" fill="#1d5f66"/>
+  <text x="230" y="159" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="14" font-style="italic" fill="#ffffff">ab</text>
+
+  <text x="148" y="210" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="14" fill="#31546d">− [c, ι, ab] + [ι, c, ab]</text>
+</g>
+
+<!-- Card 3: +[bc,ι,a] - [bc,a,ι] -->
+<g transform="translate(624 10)">
+  <rect width="296" height="232" rx="10" fill="#ffffff"/>
+  <rect x="18" y="16" width="26" height="26" rx="7" fill="#153c59"/>
+  <text x="31" y="34" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-weight="bold" fill="#ffffff">III</text>
+  <text x="54" y="34" font-family="Arial,DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#153c59">Merge b, c on left</text>
+
+  <!-- Row 1: +[bc,ι,a] -->
+  <text x="24" y="92" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#13714f">+</text>
+  <line x1="72" y1="86" x2="154" y2="86" stroke="#628496" stroke-width="3"/>
+  <line x1="154" y1="86" x2="232" y2="86" stroke="#628496" stroke-width="3"/>
+  <rect x="50" y="70" width="44" height="32" rx="16" fill="#7c6d3a"/>
+  <text x="72" y="91" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="14" font-style="italic" fill="#ffffff">bc</text>
+  <circle cx="154" cy="86" r="11" fill="#ffffff" stroke="#628496" stroke-width="2.5"/>
+  <text x="154" y="90" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="13" font-style="italic" fill="#31546d">ι</text>
+  <circle cx="232" cy="86" r="16" fill="#153c59"/>
+  <text x="232" y="91" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">a</text>
+
+  <!-- Row 2: -[bc,a,ι] -->
+  <text x="24" y="160" font-family="Arial,DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#ad4551">−</text>
+  <line x1="72" y1="154" x2="154" y2="154" stroke="#628496" stroke-width="3"/>
+  <line x1="154" y1="154" x2="232" y2="154" stroke="#628496" stroke-width="3"/>
+  <rect x="50" y="138" width="44" height="32" rx="16" fill="#7c6d3a"/>
+  <text x="72" y="159" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="14" font-style="italic" fill="#ffffff">bc</text>
+  <circle cx="154" cy="154" r="16" fill="#153c59"/>
+  <text x="154" y="159" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="15" font-style="italic" fill="#ffffff">a</text>
+  <circle cx="232" cy="154" r="11" fill="#ffffff" stroke="#628496" stroke-width="2.5"/>
+  <text x="232" y="158" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="13" font-style="italic" fill="#31546d">ι</text>
+
+  <text x="148" y="210" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="14" fill="#31546d">+ [bc, ι, a] − [bc, a, ι]</text>
+</g>
+</svg>
