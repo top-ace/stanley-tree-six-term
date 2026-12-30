@@ -52,11 +52,11 @@ $$
 R(a,b,c) = [c,a,b] - [a,c,b] - [c,\iota,ab] + [\iota,c,ab] + [bc,\iota,a] - [bc,a,\iota]
 $$
 
-over actual rooted trees with $|a|+|b|+|c| = n$, and put $B(a,b) = h(a)h^2(b) - h(b)h^2(a)$. For every $n \ge 1$ and every unital commutative ring $R$,
+over actual rooted trees with $\lvert a\rvert+\lvert b\rvert+\lvert c\rvert = n$, and put $B(a,b) = h(a)h^2(b) - h(b)h^2(a)$. For every $n \ge 1$ and every unital commutative ring $R$,
 
 $$
 2 K_n(R) \subseteq J_n(R) \subseteq K_n(R), \qquad
-K_n(R) = J_n(R) + \langle \pi(cB(a,b)) : |a|+|b|+|c|+1 = n \rangle_R.
+K_n(R) = J_n(R) + \langle \pi(cB(a,b)) : \lvert a\rvert+\lvert b\rvert+\lvert c\rvert+1 = n \rangle_R.
 $$
 
 Whenever $2$ is a unit in $R$ (in particular over $\mathbb{Q}$ and every field of characteristic $\neq 2$), the six-term family $R(a,b,c)$ alone generates $K_n(R)$.
@@ -65,7 +65,7 @@ Whenever $2$ is a unit in $R$ (in particular over $\mathbb{Q}$ and every field o
 
 Here $p$ is the partition function, with $p(0) = 1$ and $p(x) = 0$ for negative or nonintegral $x$, and $d_1 = 0$. The integer $d_n$ vanishes for $n \le 9$, satisfies $d_{10} = 2$ (giving index $4$ over $\mathbb{Z}$), and is strictly positive for every $n \ge 10$. Over $\mathbb{Z}$, the nonzero Smith invariant factors of the six-term matrix on $t_n$ trees consist of $d_n$ copies of $2$ and $t_n - p(n) + n - 1 - d_n$ copies of $1$.
 
-| Order $n$ | Trees $t_n$ | Cut rank $p(n)-n+1$ | $\operatorname{rank} K_n$ | Six-term binary rank | Exact defect $d_n$ |
+| Order $n$ | Trees $t_n$ | Cut rank $p(n)-n+1$ | Kernel rank | Six-term binary rank | Exact defect $d_n$ |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 7 | 11 | 9 | 2 | 2 | **0** |
 | 8 | 23 | 15 | 8 | 8 | **0** |
